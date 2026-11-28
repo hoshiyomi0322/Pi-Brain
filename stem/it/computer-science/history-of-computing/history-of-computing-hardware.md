@@ -120,7 +120,7 @@
 - ### [Peripheral Devices](../computer-hardware/computer-hardware.md#inputoutput-unit-io-unit-peripheral-devices)
 
 # Second Generation (1959~1965)
-- ### [Transistor](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/electronics.md#transistor)
+- ### [Transistor](../../../electrical-engineering/electronic-circuit/electronics/electronics.md#transistor)
     <img src="./image/transistor.png" width="20%">
 
     - #### type：electronic component
@@ -140,7 +140,7 @@
     - #### replaced [Magnetic Tape](#magnetic-tape)
 
 # Third Generation (1965~1971)
-- ### [Integrated Circuits (IC)](/stem/physics-and-chemistry/electricity/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md)
+- ### [Integrated Circuits (IC)](/stem/electrical-engineering/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md)
     <img src="./image/integrated-circuits.png" width="20%">
 
     - #### type：electronic component
@@ -150,15 +150,15 @@
    <img src="./image/semiconductor-memory.png" width="25%">
 
     - #### type：[Volatile Memory device](../computer-hardware/memory/volatile-memory.md)
-    - #### uses [transistors](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/electronics.md#transistor) and capacitors
+    - #### uses [transistors](../../../electrical-engineering/electronic-circuit/electronics/electronics.md#transistor) and capacitors
 - ### Terminal
     - #### type：input/output device
     - #### with a keyboard and screen
 - ### Moore's law
-    - #### ver.1：the number of [transistors](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/electronics.md#transistor) in an [integrated circuit](/stem/physics-and-chemistry/electricity/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md) doubles every year
+    - #### ver.1：the number of [transistors](../../../electrical-engineering/electronic-circuit/electronics/electronics.md#transistor) in an [integrated circuit](/stem/electrical-engineering/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md) doubles every year
 
 # Fourth Generation (1971~)
-- ### [Very Large-Scale Integration (VLSI)](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/semiconductor/semiconductor-manufacturing-process.md#very-large-scale-integration-vlsi)
+- ### [Very Large-Scale Integration (VLSI)](../../../electrical-engineering/electronic-circuit/electronics/semiconductor/semiconductor-manufacturing-process.md#very-large-scale-integration-vlsi)
     <img src="./image/vlsi.png" width="25%">
 
     - #### type：electronic component
@@ -172,8 +172,8 @@
     - #### new companies emerge：Apple, Sun, Dell…
 - ### Laptops, Tablet Computers, Smart Phones
 - ### Moore's law
-    - #### ver.2：the number of [transistors](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/electronics.md#transistor) in an [integrated circuit](/stem/physics-and-chemistry/electricity/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md) doubles every 18 months
-    - #### ver.3：the computer [chip](../../../physics-and-chemistry/electricity/electronic-circuit/electronics/semiconductor/semiconductor-manufacturing-process.md#integrated-circuits-ic-chip) performance double every 18 months, or the price drops by half
+    - #### ver.2：the number of [transistors](../../../electrical-engineering/electronic-circuit/electronics/electronics.md#transistor) in an [integrated circuit](/stem/electrical-engineering/electronic-circuit/electronics/semiconductor/integrated-circuits/integrated-circuits.md) doubles every 18 months
+    - #### ver.3：the computer [chip](../../../electrical-engineering/electronic-circuit/electronics/semiconductor/semiconductor-manufacturing-process.md#integrated-circuits-ic-chip) performance double every 18 months, or the price drops by half
 
 # [Parallel Computing](../concurrent-computing/parallel-computing/parallel-computing.md) and [Networking](../computer-networking/computer-networking.md)
 - ### [Parallel Computing](../concurrent-computing/parallel-computing/parallel-computing.md)

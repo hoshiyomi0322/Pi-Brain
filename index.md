@@ -9,6 +9,12 @@
     - ### [Machine Learning](stem/it/machine-learning/machine-learning.md)
     - ### [IT Tools](stem/it/it-tools/it-tools.md)
     - ### [Keyboard Shortcuts](stem/it/keyboard-shortcuts.md)
+- ## Electrical Engineering
+    - ### [Electronic Circuit](./stem/electrical-engineering/electronic-circuit/electronic-circuit.md)
+    - ### Electromagnetism
+    - ### [Signals and Systems](./stem/electrical-engineering/signals-and-systems/signals-and-systems.md)
+    - ### [Signal Processing](./stem/electrical-engineering/signal-processing/signal-processing.md)
+    - ### [Control System](./stem/electrical-engineering/control-system/control-system.md)
 - ## Math
     - ### [Numbers and Notation](stem/math/numbers-and-notations.md)
     - ### [Algebra](stem/math/algebra/algebra.md)
@@ -23,7 +29,6 @@
     - ### Particle
     - ### Mechanics
     - ### Thermodynamics
-    - ### [Electricity](stem/physics-and-chemistry/electricity/electricity.md)
     - ### Chemistry
     - ### Others (Physics and Chemistry)
 - ## Biology
