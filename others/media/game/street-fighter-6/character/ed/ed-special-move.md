@@ -10,7 +10,7 @@
 - ### 弱Blitz Combo
     - 弱Blitz + SA3
 - ### 中Blitz Combo
-    - 中Blitz + SA3
+    - 中Blitz + [39F OKI](ed.md#39f-oki)/SA3
 - ### 強Blitz Combo
     - 強Blitz + [40F OKI](ed.md#40f-oki)/SA3
 - ### OD Blitz Combo

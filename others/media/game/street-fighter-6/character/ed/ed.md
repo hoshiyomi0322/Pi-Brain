@@ -27,6 +27,7 @@
 
 # Medium Attack Combo
 - ### 5MP Combo
+    - (5MP + 5HP) + (強Blitz + [42F OKI](#42f-oki))
 - ### 2MK Combo
     - 2MK + [5MP Combo](#5mp-combo)
 
@@ -79,6 +80,11 @@
     - [5HK Combo](#5hk-combo)
 - ### 5HK 重ね (11F)
     - 5HK + [5HP Combo](#5hp-combo)
+    - 5HP + [5MP Combo](#5mp-combo)
+    - ガード(5HK) + [5MP OKI](#5mp-oki-5f8f)
+- ### DR 2MP 重ね (20F)
+    - (DR + 2MP) + [5MP Combo](#5mp-combo)
+    - [20F Spark OKI](#20f-spark-oki-20f22f)
 - ### DI OKI (25F/26F)
     - DI
 - ### Spark OKI
@@ -92,6 +98,8 @@
             - Spark + [5HP Combo](#5hp-combo)
             - ガード(Spark) + [5MP OKI](#5mp-oki-5f8f)
         - 消費(前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
+- ### 39F OKI
+    - 消費(前ステ) + [DR 2MP 重ね](#dr-2mp-重ね-20f)
 - ### 40F OKI
     - 消費(Forward-killrush) + [5HK OKI](#5hk-oki-7f10f)
     - 消費(2LP) + [23F Spark OKI](#23f-spark-oki-23f24f)
