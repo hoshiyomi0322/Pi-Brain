@@ -104,3 +104,7 @@
     - 安全飛び
     - 消費(前ステ) + [23F Spark OKI](#23f-spark-oki-23f24f)
     - 消費(Spark) + [5HK OKI](#5hk-oki-7f10f)
+
+# todo
+- [【Scarlet】現代艾德大師想上高分?? 讓台灣最強現代玩家教你怎麼超速上分](https://youtu.be/9awRo-HdSj0)
+
