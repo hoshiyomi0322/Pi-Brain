@@ -28,6 +28,7 @@
 # Medium Attack Combo
 - ### 5MP Combo
     - (5MP + 5HP) + (強Blitz + [42F OKI](#42f-oki))
+    - Corner：(5MP + 5HP) + 強繩子 + 消費(強昇竜) + OD昇竜/SA1/SA3
 - ### 2MK Combo
     - 2MK + [5MP Combo](#5mp-combo)
 
@@ -87,6 +88,7 @@
     - [20F Spark OKI](#20f-spark-oki-20f22f)
 - ### DI OKI (25F/26F)
     - DI
+    - 消費(前ステ) + [5MP OKI](#5mp-oki-5f8f)
 - ### Spark OKI
     - #### 20F Spark OKI (20F~22F)
         - Corner
@@ -112,6 +114,10 @@
     - 安全飛び
     - 消費(前ステ) + [23F Spark OKI](#23f-spark-oki-23f24f)
     - 消費(Spark) + [5HK OKI](#5hk-oki-7f10f)
+- ### 44F OKI
+    - 消費(前ステ) + [DI OKI](#di-oki-25f26f)
+- ### 47F OKI
+    - 消費(弱Blitz/9) + [5F打摔擇](#5f打摔擇-4f5f)
 
 # todo
 - [【Scarlet】現代艾德大師想上高分?? 讓台灣最強現代玩家教你怎麼超速上分](https://youtu.be/9awRo-HdSj0)
