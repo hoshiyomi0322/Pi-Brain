@@ -1,7 +1,7 @@
 # 昇竜 Combo
 - ### 弱昇竜 Combo
     - 弱昇竜 + SA3
-    - #### Corner 弱昇竜 Comb
+    - #### Corner 弱昇竜 Combo
         - 弱昇竜 + SA3
         - 弱昇竜 + [百鬼 OKI](../gouki.md#百鬼-oki-37f)
 - ### 強昇竜 Combo

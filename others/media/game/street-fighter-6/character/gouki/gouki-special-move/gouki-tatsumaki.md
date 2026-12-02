@@ -20,7 +20,7 @@
 - 中旋風腳
 - その場受け身/Corner：中旋風腳 + [45F OKI](../gouki.md#45f-oki)
 - ### Corner 中旋風腳 Air Combo
-    - 中旋風腳 + [Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-comb)
+    - 中旋風腳 + [Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-combo)
 
 # 強旋風腳 Air Combo
 - 強旋風腳 + [30F OKI](../gouki.md#30f-oki)
@@ -33,10 +33,10 @@
     - 中旋風腳 + [48F OKI](../gouki.md#48f-oki)
     - Near-wall：[Near-wall 中旋風腳 High-Air Combo](#near-wall-中旋風腳-high-air-combo)
 - ### Near-wall 中旋風腳 High-Air Combo
-    - 中旋風腳 + [強旋風腳 Air Combo]()/[Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-comb)
+    - 中旋風腳 + [強旋風腳 Air Combo]()/[Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-combo)
 
 # Corner OD旋風腳 High-Air Combo
-- OD旋風腳 + [強旋風腳 Air Combo](#強旋風腳-air-combo)/[Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-comb)
+- OD旋風腳 + [強旋風腳 Air Combo](#強旋風腳-air-combo)/[Corner 弱昇竜 Combo](gouki-special-move.md#corner-弱昇竜-combo)
 
 # Corner Extension 旋風腳 Combo
 - [Corner 中旋風腳 Air Combo](#corner-中旋風腳-air-combo)

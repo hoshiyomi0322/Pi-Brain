@@ -50,7 +50,9 @@
 
 # Heavy Attack Combo
 - ### 5HP Combo
-    - 5HP/2HP + [CDR Combo]()/[旋風腳 Combo]()/[灼火 Combo]()
+    - 5HP + [Heavy Cancel Combo](#heavy-cancel-combo)
+- ### 2HP Combo
+    - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)
 - ### 5HP Air Combo
     - 5HP + [中旋風腳 Air Combo]()/[強旋風腳 Combo]()/[Air OD灼火 Combo]()
     - 5HP + (強灼火派生 + SA3)
@@ -64,7 +66,7 @@
 - ### Corner 6HP Air Combo
     - 6HP*2 + [強旋風腳 Air Combo]()/SA1/[SA2 Combo]()/[Corner 弱昇竜 Combo]()
 - ### 5HK Combo
-    - 5HK + [5MP Combo]()/[Close 2MP Combo]()
+    - 5HK + [5MP Combo](#5mp-combo)/[Close 2MP Combo]()
 - ### 5HK Air Combo
     - 5HK + [中旋風 Combo]()/SA1/[SA2 Combo]()/SA3
     - 5HK + (DR + 2LP + [中旋風腳 Air Combo]())
@@ -80,44 +82,44 @@
     - Corner：2HK + 消費(2LP) + [6MP 重ね](#6mp-重ね-22f23f)
 - ### [4HK Combo](gouki-4hk-combo.md)
 - ### DR 5HP Combo
-    - DR + 5HP + [5MK Combo]()
+    - DR + 5HP + [5MK Combo](#5mk-combo)
 - ### DR 6HP Combo
-    - DR + 6HP + [2HP Combo]()
+    - DR + 6HP + [2HP Combo](#2hp-combo)
     - (DR + 6HP + 2HP) + (CDR + [DR6HP Combo]())
     - DR + 6HP + [5F打摔擇](#5f打摔擇-4f5f)
 
 # Medium Attack Combo
 - ### 5MP Combo
-    - 5MP*2 + [Medium Cancel Combo]()
+    - 5MP*2 + [Medium Cancel Combo](#medium-cancel-combo)
     - ガード
         - 5MP*2 + 弱弾
-        - 5MP + [2MP Combo]()
+        - 5MP + [2MP Combo](#2mp-combo)
 - ### 2MP Combo
-    - 2MP + [Medium Cancel Combo]()
+    - 2MP + [Medium Cancel Combo](#medium-cancel-combo)
     - #### Close 2MP Combo
-        - 2MP*2 + [Medium Cancel Combo]()
-        - ガード：2MP + 2MP + [Medium Cancel Combo]()
-    - 相打ち：2MP(相打ち) + [5HP Combo]()
+        - 2MP*2 + [Medium Cancel Combo](#medium-cancel-combo)
+        - ガード：2MP + 2MP + [Medium Cancel Combo](#medium-cancel-combo)
+    - 相打ち：2MP(相打ち) + [5HP Combo](#5hp-air-combo)
 - ### 5MK Combo
-    - 5MK + [Medium Cancel Combo]()
+    - 5MK + [Medium Cancel Combo](#medium-cancel-combo)
 - ### 2MK Combo
-    - 2MK + [Medium Cancel Combo]()
+    - 2MK + [Medium Cancel Combo](#medium-cancel-combo)
 - ### DR 5MP Combo
-    - (DR + 5MP) + [5MP Combo]()
+    - (DR + 5MP) + [5MP Combo](#5mp-combo)
     - ガード(DR + 5MP) + (前歩き + [5F打摔擇](#5f打摔擇-4f5f))
 - ### DR 2MP Combo
-    - (DR + 2MP) + [5HP Combo]()
-    - Close：(DR + 2MP) + [2HP Combo]()
+    - (DR + 2MP) + [5HP Combo](#5hp-air-combo)
+    - Close：(DR + 2MP) + [2HP Combo](#2hp-combo)
     - ガード(DR + 2MP) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### DR 5MK Combo
     - (DR + 5MK + 5HK) + [強旋風腳 Combo]()/SA1/[SA2 Combo](gouki.md#sa2-combo)/[弱昇竜 Combo]()
 - ### DR 2MK Combo
-    - (DR + 2MK) + [CDR Combo]()/[旋風腳 Combo]()/[灼火 Combo]()
+    - (DR + 2MK) + [Heavy Cancel Combo](#heavy-cancel-combo)
 - ### DR 6MP Combo
-    - (DR + 6MP) + [2MP Combo]()/[5MK Combo]()
-    - ガード：(DR + 6MP) + [2MP Combo]()
+    - (DR + 6MP) + [2MP Combo](#2mp-combo)/[5MK Combo](#5mk-combo)
+    - ガード：(DR + 6MP) + [2MP Combo](#2mp-combo)
 - ### DR 6MK Combo
-    - (DR + 6MK) + [2MP Combo]()/[5MK Combo]()
+    - (DR + 6MK) + [2MP Combo](#2mp-combo)/[5MK Combo](#5mk-combo)
 
 # Light Attack combo
 - ### 5LP Combo
@@ -131,40 +133,40 @@
 - ### 2LK Combo
     - (2LK + 5LP) + [Light Cancel Combo](#light-cancel-combo)
 - ### DR 2LP Combo
-    - DR + 2LP + [5HP Combo]()
-    - Close：DR + 2LP + [2HP Combo]()
+    - DR + 2LP + [5HP Combo](#5hp-air-combo)
+    - Close：DR + 2LP + [2HP Combo](#2hp-combo)
     - DR + ガード(2LP) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### DR 5LK/2LK combo
-    - (DR + 5LK/2LK) + [5MP Combo]()/[2MP Combo]()
+    - (DR + 5LK/2LK) + [5MP Combo](#5mp-combo)/[2MP Combo](#2mp-combo)
 
 # Counter Combo
 
 # PC Combo
-- 強灼火(PC) + [2HP Combo]()/[4HK Combo](gouki-4hk-combo.md#4hk-combo)
+- 強灼火(PC) + [2HP Combo](#2hp-combo)/[4HK Combo](gouki-4hk-combo.md#4hk-combo)
 - ### Light Attack PC Combo
     - ガード後可以Light Attack PC：[4F PC](../../street-fighter-6.md#4f-pc)
-    - 5LP/2LP(PC) + [5MP Combo]()/[2MP Combo]()
+    - 5LP/2LP(PC) + [5MP Combo](#5mp-combo)/[2MP Combo](#2mp-combo)
 - ### Medium Attack PC Combo
     - #### 2MP PC Combo
         - ガード後可以Medium Attack PC：[6F PC](../../street-fighter-6.md#6f-pc)、[8F PC](../../street-fighter-6.md#8f-pc)
-        - 2MP(PC) + [2HP Combo]()
+        - 2MP(PC) + [2HP Combo](#2hp-combo)
     - #### 5MK PC Combo
-        - Close：5MK(PC) + [2MP Combo]()
-        - Far：[5MK Combo]()
+        - Close：5MK(PC) + [2MP Combo](#2mp-combo)
+        - Far：[5MK Combo](#5mk-combo)
     - #### 6MK PC Combo
-        - Mid：6MK(PC) + [2HP Combo]()
-        - Far：6MK(PC) + [5HP Combo]()
+        - Mid：6MK(PC) + [2HP Combo](#2hp-combo)
+        - Far：6MK(PC) + [5HP Combo](#5hp-air-combo)
 - ### Heavy Attack PC Combo
     - #### 5HP PC Combo
         - ガード後可以Heavy Attack PC：[10F PC](../../street-fighter-6.md#10f-pc)
-        - Close：[5HP Combo]()(PC) + [2MP Combo]()
-        - Far：[5HP Combo]()(PC)
+        - Close：[5HP Combo](#5hp-air-combo)(PC) + [2MP Combo](#2mp-combo)
+        - Far：[5HP Combo](#5hp-air-combo)(PC)
     - #### 2HP PC Combo
         - ガード後可以Medium Attack PC：[8F PC](../../street-fighter-6.md#8f-pc)
         - 2HP(PC) + [Close OD溜め弾 Combo](./gouki-special-move/gouki-special-move.md#close-od溜め弾-combo)
     - #### 5HK PC Combo
-        - Mid：5HK(PC) + [2HP Combo]()
-        - Far：5HK(PC) + [5HP Combo]()
+        - Mid：5HK(PC) + [2HP Combo](#2hp-combo)
+        - Far：5HK(PC) + [5HP Combo](#5hp-air-combo)
     - #### 2HK PC Combo
         - ガード後可以Heavy Attack PC：[10F PC](../../street-fighter-6.md#10f-pc)
         - 2HK(PC) + [Close 47F OKI](#close-47f-oki)
@@ -181,16 +183,23 @@
     - DI(Stun) + 
 
 # Cancel Combo
+- ### Heavy Cancel Combo
+    - [CDR Combo](#cdr-combo)
+    - [旋風腳 Combo](./gouki-special-move/gouki-tatsumaki.md)/[灼火 Combo](./gouki-special-move/gouki-adamant-flame.md)
+    - ガード後
+        - 強灼火
+        - [百鬼襲 Combo(弱/中)]()
+        - CDR + [DR 5MP Combo](#dr-5mp-combo)/[DR 2MP Combo](#dr-2mp-combo)
 - ### Medium Cancel Combo
-    - [CDR Combo]()
-    - [旋風腳 Combo]()
+    - [CDR Combo](#cdr-combo)
+    - [旋風腳 Combo](./gouki-special-move/gouki-tatsumaki.md)
     - [中灼火 Combo]()/[OD灼火 Combo]()
     - ガード後
         - 中灼火
         - [百鬼襲 Combo(弱/中)]()
         - CDR + [DR 5MP Combo](#dr-5mp-combo)/[DR 2MP Combo](#dr-2mp-combo)
 - ### Light Cancel Combo
-    - [旋風腳 Combo]()
+    - [旋風腳 Combo](./gouki-special-move/gouki-tatsumaki.md)
     - [弱灼火 Combo]()
     - CDR + [DR 2LP Combo](#dr-2lp-combo)
 - ### CDR Combo
@@ -206,14 +215,14 @@
     - #### Corner JMP Air Combo
         - (9 + JMP + Air-SA1) + (弱灼火 + 中昇竜)/[Corner Air OD灼火 Combo]()
         - (9 + JMP + Air-SA1) + (delay + SA1/[SA2 Combo](gouki.md#sa2-combo))
-        - (9 + JMP + OD空弾) + [強旋風腳 Air Combo]()/[Corner Extension 旋風腳 Combo]()/[Corner Air OD灼火 Combo]()/[DR中腳 Combo]()/(DR + [5MP Combo]())
+        - (9 + JMP + OD空弾) + [強旋風腳 Air Combo]()/[Corner Extension 旋風腳 Combo]()/[Corner Air OD灼火 Combo]()/[DR中腳 Combo]()/(DR + [5MP Combo](#5mp-combo))
         - (9 + JMP + OD Air-旋風腳) + [強旋風腳 Air Combo]()/SA1/[SA2 Combo]()/[Corner 弱昇竜 Combo]()
 - ### JHP Combo
-    - 8/9 + JHP + [5HP Combo]()/[2HP Combo]()
+    - 8/9 + JHP + [5HP Combo](#5hp-air-combo)/[2HP Combo](#2hp-combo)
 - ### JHK Combo
-    - 8/9 + JHK + [5HP Combo]()/[2HP Combo]()
+    - 8/9 + JHK + [5HP Combo](#5hp-air-combo)/[2HP Combo](#2hp-combo)
 - ### JMP Combo
-    - 8/9 + JMK + [5MP Combo]()
+    - 8/9 + JMK + [5MP Combo](#5mp-combo)
 - ### J2MK Combo
     - 9 + J2MK + [2LP Combo]()
 
@@ -229,24 +238,27 @@
     - [投げ](#投げ)
     - [2LP Combo](#2lp-combo)
 - ### 5F打摔擇 (4F/5F)
-    - [5MP Combo]()/[Close 2MP Combo]()
+    - [5MP Combo](#5mp-combo)/[Close 2MP Combo](#close-2mp-combo)
     - [投げ]()/[瞬獄殺 OKI](#瞬獄殺-oki-4f12f)
 - ### 瞬獄殺 OKI (4F~12F)
     - 瞬獄殺
 - ### 5HP OKI (6F~8F)
-    - [5HP Combo]()
+    - [5HP Combo](#5hp-air-combo)
     - [瞬獄殺 OKI](#瞬獄殺-oki-4f12f)
 - ### 5HP 重ね
     - ### 9F 5HP 重ね
-        - [5HP Combo]()
+        - [5HP Combo](#5hp-air-combo)
         - [瞬獄殺 OKI](#瞬獄殺-oki-4f12f)
         - [4HK Combo](gouki-4hk-combo.md#4hk-combo)
     - ### 12F 5HP 重ね
         - [瞬獄殺 OKI](#瞬獄殺-oki-4f12f)
-        - 5HP + [2MP Combo]()
+        - 5HP + [2MP Combo](#2mp-combo)
         - [4HK Combo](gouki-4hk-combo.md#4hk-combo)
 - ### 6MP 重ね (22F/23F)
-    - 6MP + [2LP Combo]()
+    - 6MP + [2LP Combo](#2lp-combo)
+    - 弱弾 + [5MP Combo](#5mp-combo)/[2MP Combo](#2mp-combo)
+    - ガード(弱弾) + [5F打摔擇](#5f打摔擇-4f5f)
+    - 消費(5LK) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### DI OKI (25F/26F)
     - DI
     - 消費(5MP) + [5F打摔擇](#5f打摔擇-4f5f)
@@ -287,7 +299,7 @@
     - (DR + 6MP) + [5HP Combo](#5hp-combo)
     - Corner：消費(投げ) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### 百鬼 OKI (37F)
-    - 強百鬼-強空插 + [2MP Combo]()
+    - 強百鬼-強空插 + [2MP Combo](#2mp-combo)
     - ガード(強百鬼-強空插) + [3F打摔擇]()
     - その場受け身/Corner
         - 消費(DR + 5MP) + [5F打摔擇](#5f打摔擇-4f5f)
@@ -295,6 +307,7 @@
         - 消費(5MK) + [12F 5HP 重ね](#12f-5hp-重ね)
         - 消費(2HP) + [5F打摔擇](#5f打摔擇-4f5f)
         - 消費(5LP) + DI
+        - 消費(2LP) + [6MP 重ね](#6mp-重ね-22f23f)
     - DI(騙對手 DI) + 反DI
 - ### 42F OKI
     - 安全飛び
@@ -353,11 +366,11 @@
 
 # 近Mid 立ち回り
 
-- 6MK/[2MP Combo]()/[2MK Combo]()/[6HP Combo]()
+- 6MK/[2MP Combo](#2mp-combo)/[2MK Combo]()/[6HP Combo]()
 
 # ラッシュ止め Combo
 
-- [2MP Combo]()/[2MK Combo]()
+- [2MP Combo](#2mp-combo)/[2MK Combo]()
 
 # 裸DR Combo
 - [DR2LK Combo]()

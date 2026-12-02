@@ -3,6 +3,7 @@
 - OD放炸彈(弱中) + 投げ + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
 - OD放炸彈(弱中) + 投げ + 
 - 對手 パナシ：OD放炸彈(弱中) + 投げ + (前ステ + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
+- 存炸彈 + [投げ](../../kimberly.md#投げ)
 
 # Corner 炸彈5MP OKI (47F~53F)
 - 弱放炸彈 + (5MP + 5HP + 弱一文字) + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo)
@@ -22,9 +23,11 @@
     - OD放炸彈(弱中) + ガード(5MP + 5HP + 弱一文字 + 4HK) + [5HK OKI](../../kimberly.md#5hk-oki-9f15f)
 - OD放炸彈(弱中) + (2MK + 5LK + 弱一文字) + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
 - 對手 パナシ：OD放炸彈(弱中) + 5MP/2MK + (前ステ + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
+- 存炸彈 + [2MP OKI](../../kimberly.md#2mp-oki-4f9f)
 
 # Corner 炸彈5F打摔擇 OKI (47F~49F)
 - [Corner 炸彈投げ OKI](#corner-炸彈投げ-oki-46f49f)/[Corner 炸彈5MP OKI](#corner-炸彈5mp-oki-47f53f)
+- 存炸彈 + [5F打摔擇](../../kimberly.md#5f打摔擇-4f5f)
 
 # Corner 炸彈5HK OKI (54F/55F)
 - 弱放炸彈 + (5HK + 5MP + [強一文字 Combo](../kimberly-special-move.md#強一文字-combo))
@@ -45,20 +48,25 @@
     - OD放炸彈(弱中) + ガード(5HK + 5MP + 5HP + Sprint-下段) + [5HK OKI](../../kimberly.md#5hk-oki-9f15f)
     - OD放炸彈(弱中) + ガード(5HK + 5MP + 5HP) + [Sprint-中段 Combo](../kimberly-special-move.md#sprint-中段-combo)
     - OD放炸彈(弱中) + ガード(5HK + 5MP + 5HP) + 消費(Sprint-cancel) + [投げ](../../kimberly.md#投げ)
+- 存炸彈 + [5HK OKI](../../kimberly.md#5hk-oki-9f15f)
 
 # Corner 炸彈4HK OKI (64F/65F)
 - 弱放炸彈 + (4HK + 2LP) + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo)
 - 弱放炸彈 + ガード(4HK) + 2MK + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo)
+- 存炸彈 + [4HK OKI](../../kimberly.md#4hk-oki-20f22f)
 
 # Corner 炸彈DI OKI (68F~70F)
 - 弱放炸彈 + DI + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo)
+- 存炸彈 + [DI OKI](../../kimberly.md#di-oki-25f26f)
 
 # Corner 炸彈安全飛び OKI (86F/87F)
 - 弱放炸彈 + 安全飛び(9 + delay + JHK) + (9 + [F式](../../../../street-fighter-6.md#f式)(JLK))/2MK/3MK + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo)
 - OD放炸彈(弱中) + 安全飛び(9 + delay + JHK) + (9 + [F式](../../../../street-fighter-6.md#f式)(JLK))/2MK/3MK + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
 - 消費(Sprint-cancel) + [Corner 炸彈4HK OKI](#corner-炸彈4hk-oki-64f65f)
 - 消費(前ステ) + [Corner 炸彈DI OKI](#corner-炸彈di-oki-68f70f)
+- 存炸彈 + [42F OKI](../../kimberly.md#42f-oki-42f43f)
 
 # 炸彈Teleport OKI (98F)
-- 強放炸彈 + Teleport + 4HK/(delay + 3MK) + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
-- 強放炸彈 + Teleport + ガード(4HK) + [25F OKI](../../kimberly.md#25f-oki)
+- (強放炸彈 + Teleport) + 4HK/(delay + 3MK) + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
+- (強放炸彈 + Teleport) + ガード(4HK) + [25F OKI](../../kimberly.md#25f-oki)
+- (存炸彈 + Teleport) + [4HK Combo](../../kimberly.md#4hk-combo)

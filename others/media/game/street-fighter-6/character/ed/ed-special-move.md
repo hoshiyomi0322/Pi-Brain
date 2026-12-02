@@ -25,6 +25,6 @@
 - ### 強繩子 Combo
     - 強繩子 + [40F OKI](ed.md#40f-oki)/SA3
 - ### OD繩子 Combo
-    - (OD繩子 + 強繩子 + Break) + (強Blitz + [39F OKI](ed.md#39f-oki)/SA3)
-    - (OD繩子 + 強繩子 + Break) + (6HP + [44F OKI](ed.md#44f-oki))
+    - (OD繩子 + 強繩子/OD繩子 + Break) + (強Blitz + [39F OKI](ed.md#39f-oki)/SA1/SA3)
+    - (OD繩子 + 強繩子 + Break) + (6HP + [45F OKI](ed.md#45f-oki-44f45f))
 

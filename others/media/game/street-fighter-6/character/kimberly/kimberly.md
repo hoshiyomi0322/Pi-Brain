@@ -161,6 +161,9 @@
 - ### 2MP OKI (4F~9F)
     - 前歩き + [投げ](#投げ)
     - [2MP Combo](#2mp-combo)/[5MP Combo](#5mp-combo)
+- ### 2MK 重ね (7F/8F)
+    - 2MK + [2MP Combo](#2mp-combo)/[5MP Combo](#5mp-combo)
+    - ガード(2MK) + [2MP OKI](#2mp-oki-4f9f)
 - ### 5HK OKI (9F~15F)
     - [5HK Combo](#5hk-combo)/[2HP Combo](#2hp-combo)/[5HP Combo](#5hp-combo)
 - ### DR 2MP 重ね (17F)
@@ -185,6 +188,7 @@
     - DI
     - 消費(Sprint-cancel) + [5F打摔擇](#5f打摔擇-4f5f)
     - [6HK OKI](#6hk-oki-25f28f)
+    - 消費(前ステ) + [2MK 重ね](#2mk-重ね-7f8f)
 - ### 6HK OKI (25F~28F)
     - [6HK Combo](#6hk-combo)
     - Sprint-中段

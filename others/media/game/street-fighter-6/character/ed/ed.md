@@ -114,7 +114,7 @@
     - 安全飛び
     - 消費(前ステ) + [23F Spark OKI](#23f-spark-oki-23f24f)
     - 消費(Spark) + [5HK OKI](#5hk-oki-7f10f)
-- ### 44F OKI
+- ### 45F OKI (44F/45F)
     - 消費(前ステ) + [DI OKI](#di-oki-25f26f)
 - ### 47F OKI
     - 消費(弱Blitz/9) + [5F打摔擇](#5f打摔擇-4f5f)

@@ -46,6 +46,7 @@
         - OD放電 + 消費(前ステ + 2HK) + (構え-attack + [強昇竜 High-Air Combo](blanka-28p.md#強昇竜-high-air-combo))
         - OD放電 + 消費(2HK) + (7 + JMP + 中放炸彈 + 強昇竜) + [44F OKI](../blanka.md#44f-oki)
         - OD放電 + 消費(6MP*2) + [溜め放電 Air Combo](#溜め放電-air-combo)
+        - OD放電 + 消費(バクステ*2) + (強後翻滾 + DR + 5HK + [Close OD後翻滾 Highest-Air Combo](blanka-624k.md#close-od後翻滾-highest-air-combo))
         - ガード
             - ガード(OD放電) + 消費(前hop) + [5F打摔擇](../blanka.md#5f打摔擇-4f5f)
             - ガード(OD放電) + [弱コマ投げ Combo](blanka-special-move.md#弱コマ投げ-combo)/[ODコマ投げ Combo](blanka-special-move.md#odコマ投げ-combo)

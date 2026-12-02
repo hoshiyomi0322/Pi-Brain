@@ -127,12 +127,19 @@
     - [2MP Combo](#2mp-combo)
 - ### 5MP OKI (8F)
     - [5MP Combo](#5mp-combo)/[2HP Combo](#2hp-combo)
-- ### 5MP 重ね (9F)
-    - 5MP + [5MP Combo](#5mp-combo)
-    - 2MK + [2MP Combo](#2mp-combo)
-    - ガード(5MP) + [3F打摔擇](#3f打摔擇-2f3f)
-    - ガード(2MK) + [2LP Combo](#2lp-combo)
-    - [2HP Combo](#2hp-combo)
+    - delay + [投げ](#投げ)
+- ### 5MP 重ね
+    - #### 9F 5MP 重ね
+        - 5MP + [5MP Combo](#5mp-combo)
+        - 2MK + [2MP Combo](#2mp-combo)
+        - ガード(5MP) + [3F打摔擇](#3f打摔擇-2f3f)
+        - ガード(2MK) + [2LP Combo](#2lp-combo)
+        - [2HP Combo](#2hp-combo)
+        - delay + [投げ](#投げ)
+    - #### 10F 5MP 重ね
+        - 5MP + [2HP Combo](#2hp-combo)
+        - ガード(5MP) + [5F打摔擇](#5f打摔擇-4f5f)
+        - delay + [投げ](#投げ)
 - ### 中Thunder 重ね (16F~18F)
     - 中Thunder + [5F打摔擇](#5f打摔擇-4f5f)
     - 中Thunder-撞擊 + [中Thunder 重ね](#中thunder-重ね-18f)
@@ -152,11 +159,12 @@
     - [DI OKI](#di-oki-25f26f)
     - Corner：[Corner OD地波 重ね](#corner-od地波-重ね-24f25f)
 - ### 30F OKI
-    - 消費(前ステ) + [5MP 重ね](#5mp-重ね-9f)
+    - 消費(前ステ) + [9F 5MP 重ね](#9f-5mp-重ね)
     - 強火腿 + 安全飛び
         - ガード(強火腿) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### 37F OKI
     - 消費(前ステ) + [中Thunder 重ね](viper.md#中thunder-重ね-16f18f)
+    - 消費(地波-cancel) + [10F 5MP 重ね](#10f-5mp-重ね)
     - (DI(騙對手 DI) + 反DI)
     - Corner：消費(5LP) + [6MP 重ね](#6mp-重ね-23f)
 - ### OD Thunder OKI (40F)
@@ -164,7 +172,7 @@
         - ガード(OD Thunder) + [3F打摔擇](#3f打摔擇-2f3f)
     - Corner
         - 消費(5HP) + [5F打摔擇](#5f打摔擇-4f5f)
-        - 消費(2HP) + [5MP 重ね](#5mp-重ね-9f)
+        - 消費(2HP) + [9F 5MP 重ね](#9f-5mp-重ね)
 - ### 42F OKI
     - 安全飛び
 - ### 45F OKI
@@ -173,7 +181,7 @@
 - ### 46F OKI
     - 消費(前ステ) + [25F OKI](#25f-oki)
     - 消費(Thunder) + [5F打摔擇](#5f打摔擇-4f5f)
-    - 消費(2HK) + [5MP 重ね](#5mp-重ね-9f)
+    - 消費(2HK) + [9F 5MP 重ね](#9f-5mp-重ね)
     - 消費(中Thunder-cancel) + [DI OKI](#di-oki-25f26f)
     - その場受け身/Corner：消費(9) + [3F打摔擇](#3f打摔擇-2f3f)
     - Corner：消費(バクステ) + [6MP 重ね](#6mp-重ね-23f)
