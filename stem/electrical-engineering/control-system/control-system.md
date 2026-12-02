@@ -10,3 +10,11 @@
 
 # Proportional-Integral-Derivative Controller (PID Controller)
 
+# Linear-Quadratic Control
+- ### Linear-Quadratic Regulator (LQR)
+- ### Linear-Quadratic Gaussian (LQG)
+
+# Model Predictive Control (MPC)
+
+# Programmable Logic Controller (PLC)
+
