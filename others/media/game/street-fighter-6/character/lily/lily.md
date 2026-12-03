@@ -18,20 +18,26 @@
 
 # Heavy Attack Combo
 - ### 5HP Combo
-    - 5HP + [中蓄風 Combo]()
+    - 5HP + [Heavy Cancel Combo](#heavy-cancel-combo)
+- ### 2HP Combo
+    - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)
+- ### 4HP Combo
+    - 4HP + [Heavy Cancel Combo](#heavy-cancel-combo)/[強突刺 Combo](lily-special-move.md#強突刺-combo)/[強蓄風 Combo](lily-special-move.md#強蓄風-combo)
+- ### 6HP Combo
+    - 6HP + [Heavy Cancel Combo](#heavy-cancel-combo)/[強突刺 Combo](lily-special-move.md#強突刺-combo)/[強蓄風 Combo](lily-special-move.md#強蓄風-combo)
 
 # Medium Attack Combo
 - ### 5MK Combo
 
 # Light Attack combo
 - ### 5LP Combo
-    - 5LP*2 + [弱Cancel Combo]()
+    - 5LP*2 + [Light Cancel Combo](#light-cancel-combo)
 - ### 2LP Combo
-    - 2LP*2 + [弱Cancel Combo]()
+    - 2LP*2 + [Light Cancel Combo](#light-cancel-combo)
 - ### 5LK Combo
-    - (5LK + 5LP) + [弱Cancel Combo]()
+    - (5LK + 5LP) + [Light Cancel Combo](#light-cancel-combo)
 - ### 2LK Combo
-    - 2LK + [5LP Combo]()
+    - 2LK + [5LP Combo](#5lp-combo)
 
 # Jump Attack Combo
 
@@ -48,9 +54,16 @@
     - DI(Stun) + 
 
 # Cancel Combo
+- ### Heavy Cancel Combo
+    - [中突刺 Combo](lily-special-move.md#中突刺-combo)/[OD突刺 Combo](lily-special-move.md#od突刺-combo)
+    - [中蓄風 Combo](lily-special-move.md#中蓄風-combo)
+    - 帶風：[帶風強突刺 Combo](lily-special-move.md#帶風強突刺-combo)/[帶風OD突刺 Combo](lily-special-move.md#帶風od突刺-combo)
+- ### Medium Cancel Combo
+    - [弱突刺 Combo](lily-special-move.md#弱突刺-combo)/[OD突刺 Combo](lily-special-move.md#od突刺-combo)
+    - 帶風：[帶風強突刺 Combo](lily-special-move.md#帶風強突刺-combo)/[帶風OD突刺 Combo](lily-special-move.md#帶風od突刺-combo)
 - ### Light Cancel Combo
-    - [OD突刺 Combo]()
-    - 帶風：[帶風弱突刺 Combo]()/[帶風中突刺 Combo]()
+    - [OD突刺 Combo](lily-special-move.md#od突刺-combo)
+    - 帶風：[帶風中突刺 Combo](lily-special-move.md#帶風中突刺-combo)/[帶風OD突刺 Combo](lily-special-move.md#帶風od突刺-combo)
 
 # [投げ](../../street-fighter-6.md#throw)
 - ### 前投げ
@@ -65,6 +78,15 @@
 - ### 5F打摔擇 (4F/5F)
     - [投げ](#投げ)/コマ投げ
     - [5MK Combo](#5mk-combo)
+- ### DI OKI (25F/26F)
+    - 消費(前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
+- ### 46F OKI (46F/47F)
+    - 消費(前ステ) + [DI OKI](#di-oki-25f26f)
+- ### 50F OKI (49F/50F)
+    - 消費(9) + [5F打摔擇](#5f打摔擇-4f5f)
+- ### 52F OKI
+    - 消費(中突刺) + [3F打摔擇](#3f打摔擇-2f3f)
+    - 帶風：消費(前ステ + 2MP) + [3F打摔擇](#3f打摔擇-2f3f)
 
 # todo
 - https://youtu.be/Fslc3ub11YE
