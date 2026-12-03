@@ -7,6 +7,7 @@
     - #### SSH File Transfer Protocol (SFTP)
 - ### [File Transfer Protocol (FTP)](./application-layer/ftp.md)
     - #### FTP Secure (FTPS) = [FTP](./application-layer/ftp.md) + [TLS/SSL](./other-protocol/tls-ssl.md)
+- ### [Secure Copy Protocol (SCP)](./application-layer/scp.md)
 - ### Email Protocols
     - #### Simple Mail Transfer Protocol (SMTP)
     - #### Internet Message Access Protocol (IMAP)
@@ -22,7 +23,7 @@
 - ### Network Time Protocol (NTP)
 - ### Online Certificate Status Protocol (OCSP)
     - #### OCSP Stapling
-- ### Telnet：Remote login to hosts
+- ### [Telnet](./application-layer/telnet.md)
 - ### Remote Shell (rsh)
 - ### Remote Desktop
 - ### [Model Context Protocol (MCP)](/stem/it/machine-learning/deep-learning/llm.md#model-context-protocol-mcp)
@@ -73,8 +74,5 @@
 - ### Sliding Window Protocol
 - ### [Automatic Repeat-reQuest (ARQ)](/stem/it/computer-science/data-representation/encoding/error-detection-and-correction/error-detection-and-correction-in-networking.md#automatic-repeat-request-arq)
 - ### [Address Resolution Protocol (ARP)](./other-protocol/arp.md)
-    - #### [ARP Command](/stem/it/cli/bash/basic-command-in-bash/networking-command-in-bash/networking-command-in-bash.md#address-resolution-protocol-arp-command)
-    - #### [ARP Spoofing](./other-protocol/arp.md#arp-spoofing)
 - ### [Tunneling Protocol](../tunneling/tunneling.md#tunneling-protocol)
-    - #### [VPN Protocol](../tunneling/tunneling.md#vpn-protocol)
 - ### [RPC Protocols](/stem/it/computer-science/concurrent-computing/distributed-computing/distributed-computing-system-models/architectural-model/client-server/rpc.md#rpc-protocols)

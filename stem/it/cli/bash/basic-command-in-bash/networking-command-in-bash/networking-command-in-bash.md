@@ -17,13 +17,6 @@
     |`-i <interval>`|Interval between packets (seconds)|
     |`-s <size>`|Packet Size|
 
-# [Address Resolution Protocol (ARP)](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/other-protocol/arp.md) Command
-|Command|Description|
-|:---:|:---:|
-|`arp -a`||
-|`arp -s <IP> <MAC>`||
-|`arp -d <IP>`||
-
 # Client URL (cURL)
 |Command|Description|Example|
 |:---:|:---:|:---:|
@@ -136,19 +129,17 @@
 |:---:|:---:|
 |`dirb`|
 
-# [Secure Shell (SSH)](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/application-layer/ssh.md)
-|Command|Description|
-|:---:|:---:|
-|`ssh [options]`||
-- ### Options
-    |Options|Description|
-    |:---:|:---:|
-    |||
-
 # Interface Configuration (ifconfig)
 |Command|Description|
 |:---:|:---:|
 |`ifconfig`||
+
+# [Communication Protocol](/stem/it/computer-science/computer-networking/communication-protocol/communication-protocol.md)
+- ### [SSH Command](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/application-layer/ssh.md#ssh-command)
+- ### [FTP Command](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/application-layer/ftp.md#ftp-command)
+- ### [SCP Command](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/application-layer/scp.md#scp-command)
+- ### [Telnet Command](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/application-layer/telnet.md#telnet-command)
+- ### [ARP Command](/stem/it/computer-science/computer-networking/communication-protocol/protocol-layer/other-protocol/arp.md#arp-command)
 
 # Network Tools
 - ### [Tcpdump](/stem/it/computer-science/computer-networking/network-tools/packet-sniffer/tcpdump.md)

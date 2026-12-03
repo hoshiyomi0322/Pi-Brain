@@ -30,9 +30,7 @@
 - ### Metasploit
 - ### Burp Suite
 - ### dnSpy
-- ### Cybersecurity Labs
-    - #### [TryHackMe](https://tryhackme.com/)
-    - #### [HackTheBox](https://www.hackthebox.com/)
+- ### Hashcat
 
 # Web Crawler
 - ### Python Web Crawler
@@ -40,3 +38,7 @@
     - #### [Scrapy](./web-crawler/python-web-crawler/scrapy.md)
     - #### [Selenium](./web-crawler/python-web-crawler/selenium.md)
     - #### [BeautifulSoup](./web-crawler/python-web-crawler/beautifulsoup.md)
+
+# Cybersecurity Labs
+- ### [TryHackMe](https://tryhackme.com/)
+- ### [HackTheBox](https://www.hackthebox.com/)
