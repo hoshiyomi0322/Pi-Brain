@@ -106,6 +106,7 @@
     - 2MK + [Medium Cancel Combo](#medium-cancel-combo)
 - ### DR 5MP Combo
     - (DR + 5MP) + [5MP Combo](#5mp-combo)
+    - Close：(DR + 5MP) + 2MP*2 + delay(cancel) + (弱旋風腳 + [中旋風腳 Combo](./gouki-special-move/gouki-tatsumaki.md#中旋風腳-combo))
     - ガード(DR + 5MP) + (前歩き + [5F打摔擇](#5f打摔擇-4f5f))
 - ### DR 2MP Combo
     - (DR + 2MP) + [5HP Combo](#5hp-air-combo)
