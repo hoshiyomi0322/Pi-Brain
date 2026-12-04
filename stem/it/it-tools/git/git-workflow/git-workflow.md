@@ -44,6 +44,11 @@
 git commit -a
 git commit -m "message" # create a new commit with message
 ```
+- ### Amend
+    |Command|Description|Example|
+    |:---:|:---:|:---:|
+    |`git commit --amend -m "new message"`|||
+    |`git commit --amend --no-edit`|||
 
 # git stash
 ```bash
