@@ -40,6 +40,11 @@
     - #### Domain-incremental
     - #### Class-incremental
 
+# Graph Machine Learning (GML)
+- ### Node Classification
+- ### Label Propagation Algorithm (LPA)
+- ### Graph Neural Network (GNN)
+
 # Data Distribution
 - ### In-Distribution
 - ### Out-of-Distribution (OOD)
