@@ -19,10 +19,22 @@
 |`passwd`|
 
 # Viewing User Information
+- ### Who (who)
+    |Command|Description|
+    |:---:|:---:|
+    |`who`|display a list of all users currently logged into the system|
 - ### Who am I (whoami)
     |Command|Description|
     |:---:|:---:|
     |`whoami`|print the username of the current user|
+- ### Last
+    |Command|Description|
+    |:---:|:---:|
+    |`last`|
+    - #### Options
+        |Options|Description|
+        |:---:|:---:|
+        |`-a`||
 - ### users
     |Command|Description|
     |:---:|:---:|

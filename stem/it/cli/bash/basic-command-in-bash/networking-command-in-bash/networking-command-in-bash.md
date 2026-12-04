@@ -83,6 +83,7 @@
 - ### Example
     ```bash
     ss -tulpn # View all listening TCP/UDP ports with process names
+    ss -tunap
     ```
 
 # Route

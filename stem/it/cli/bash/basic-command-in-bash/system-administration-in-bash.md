@@ -29,8 +29,21 @@
 |:---:|:---:|
 |`systemctl`|
 
+# Journal Control (journalctl)
+|Command|Description|
+|:---:|:---:|
+|`journalctl`|
+- ### Options
+    |Options|Description|
+    |:---:|:---:|
+    |`-f`||
+    |`-u`||
+    |`-b`||
+    |`-k`||
+    |`--since`||
+
+
 # Free
 |Command|Description|
 |:---:|:---:|
 |`free`|
-
