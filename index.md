@@ -55,20 +55,17 @@
 
 # Language
 - ## Chinese
-    - ### Chinese
-    - ### Literature (Chinese)
+    - ### Chinese Literature
 - ## English
-    - ### English
-    - ### Categories (EN)
-    - ### Others (EN)
-- ## Japanese
-    - ### Japanese
-    - ### Categorie (JP)
-    - ### 動詞 (JP)
-    - ### 形容詞 (JP)
-    - ### Others (JP)
-    - ### Literature (JP)
-    - ### EJU (JP)
+    - ### English Words
+    - ### English Phrases
+- ## 日本語
+    - ### [日本語の単語](./language/japanese/japanese-words/japanese-words.md)
+    - ### [日本語のフレーズ](./language/japanese/japanese-phrases/japanese-phrases.md)
+    - ### [日本語の動詞](./language/japanese/japanese-verbs/japanese-verbs.md)
+    - ### [日本語の形容詞](./language/japanese/japanese-adjectives.md)
+    - ### [日本文学](./language/japanese/japanese-literature.md)
+    - ### EJU
 
 # Others
 - ## Commerce
@@ -81,9 +78,10 @@
     - ### [Geography of Europe](others/geography/geography-of-europe/geography-of-europe.md)
     - ### Others (Geography)
 - ## History
+    - ### [Cradles of Civilization](./others/history/cradles-of-civilization/cradles-of-civilization.md)
+    - ### [History of Europe](./others/history/history-of-europe/history-of-europe.md)
     - ### History of Japan
     - ### History of China
-    - ### Others (History)
 - ## Media
     - ### [Art](others/media/art/art.md)
     - ### [Audio](others/media/audio/audio.md)
