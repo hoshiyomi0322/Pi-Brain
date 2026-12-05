@@ -1,7 +1,7 @@
 # Abstract Data Type (ADT)
 
 # [Linear Data Structure](./linear-data-structure/linear-data-structure.md)
-- ### [Array](./linear-data-structure/linear-data-structure.md#array)
+- ### [Array](./linear-data-structure/array.md)
 - ### [Linked List](./linear-data-structure/linked-list.md)
 - ### [Queue](./linear-data-structure/queue.md)
 - ### [Stack](./linear-data-structure/stack.md)

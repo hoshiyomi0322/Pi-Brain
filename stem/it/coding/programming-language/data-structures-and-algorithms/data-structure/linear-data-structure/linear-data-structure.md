@@ -1,4 +1,5 @@
 # Array
+- ### [Array](array.md)
 
 # [Linked List](linked-list.md)
 - ### [Singly Linked List](linked-list.md#singly-linked-list)
