@@ -123,7 +123,7 @@
     - DI(PC) + (8 + JHP) + (DR + 5MP/2MP) + 跑步旋風腳
     - #### Midscreen 跑步旋風腳DI PC Combo
         - DI(PC) + (前ステ + 5MP + 跑步旋風腳) + [強昇竜 Air Combo](./ken-special-move/ken-special-move.md#強昇竜-air-combo)/[OD龍尾腳 Air Combo](./ken-special-move/ken-special-move.md#od龍尾腳-air-combo)/SA1/SA2/[SA3 Combo](#sa3-combo)
-            - DI(PC) + (バクステ + DR + 5MP + 跑步旋風腳) + 2HP + Reset([跑步旋風腳 Combo](./ken-special-move/ken-special-move.md#跑步旋風腳-combo))
+            - DI(PC) + (バクステ + DR + 5MP + 跑步旋風腳) + 2HP + Reset([跑步旋風腳 Combo](./ken-special-move/ken-special-move.md#跑步旋風腳-combo)/[跑步中段 Combo](./ken-special-move/ken-special-move.md#跑步中段-combo))
             - DI(PC) + (バクステ + DR + 5MP + 跑步旋風腳) + 5MP + 消費(跑步煞車) + [5F打摔擇](#5f打摔擇-4f5f)
             - DI(PC) + (バクステ + DR + 5MP + 跑步旋風腳) + (delay + 5LK) + Reset(DI)
         - DI(PC) + (8 + delay + JHK) + [Midscreen OD迅雷 High-Air Combo](./ken-special-move/ken-236k.md#midscreen-od迅雷-high-air-combo)
