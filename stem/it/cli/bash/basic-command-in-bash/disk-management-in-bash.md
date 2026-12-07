@@ -8,6 +8,11 @@
 |:---:|:---:|
 |`du`|
 
+# NCurses Disk Usage (ncdu)
+|Command|Description|
+|:---:|:---:|
+|`ncdu [path]`|
+
 # Block ID (blkid)
 |Command|Description|
 |:---:|:---:|
