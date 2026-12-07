@@ -1,6 +1,6 @@
-# Memory Management Scheme
-- ### [Contiguous Memory Management Scheme](./memory-management-scheme/contiguous-memory-management-scheme.md)
-- ### [Non-Contiguous Memory Management Scheme](./memory-management-scheme/non-contiguous-memory-management-scheme.md)
+# Memory Allocation
+- ### [Contiguous Allocation](./memory-management-scheme/contiguous-memory-management-scheme.md)
+- ### [Non-Contiguous Allocation](./memory-management-scheme/non-contiguous-memory-management-scheme.md)
 
 # Memory Hierarch
 - ### [Memory Hierarchy](../../computer-hardware/memory/memory.md#memory-hierarchy)
@@ -60,6 +60,11 @@
 - ### Virtual Address Space
     - #### User Space
     - #### Kernel Space
+- ### Page Fault
+    - Frame Allocation
+    - Page Replacement
+    - FIFO
+    - Optimal
 
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
