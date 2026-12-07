@@ -36,6 +36,7 @@
     - 5HK + delay(等5HK打完) + (大跳-cancel + OD火腿 + SA2/SA3)
     - 5HK + delay(等5HK打完) + (大跳-cancel + OD地波) + delay + (大跳-cancel + 中地波) + delay + (大跳-cancel + Air-強火腿 + [Air-火腿 Extension Combo](viper-special-move.md#air-火腿-extension-combo))
 - ### 5HK Air Combo
+    - 5HK + 消費(大跳-cancel + JHK) + [10F 5MP 重ね](#10f-5mp-重ね)
     - 5HK + delay(等5HK打完) + (大跳-cancel + SA1)
     - 5HK + delay(等5HK打完) + (大跳-cancel + OD火腿 + SA2/SA3)
     - 5HK + delay(等5HK打完) + (大跳-cancel + [Thunder High-Air Combo](viper-special-move.md#thunder-high-air-combo))
