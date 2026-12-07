@@ -66,6 +66,9 @@
         - First-In-First-Out (FIFO) Algorithm
         - Optimal Algorithm
         - Least Recently Used (LRU) Algorithm
+            - Second-Chance Algorithm (Clock Algorithm)
+        - Counter Algorithm
+        - Page Buffering Algorithm
 
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
