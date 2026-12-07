@@ -61,10 +61,11 @@
     - #### User Space
     - #### Kernel Space
 - ### Page Fault
-    - Frame Allocation
-    - Page Replacement
-    - FIFO
-    - Optimal
+    - #### Frame Allocation Algorithm
+    - #### Page Replacement Algorithm
+        - First-In-First-Out (FIFO) Algorithm
+        - Optimal Algorithm
+        - Least Recently Used (LRU) Algorithm
 
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
