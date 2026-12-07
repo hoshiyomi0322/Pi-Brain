@@ -67,7 +67,10 @@
         - Optimal Algorithm
         - Least Recently Used (LRU) Algorithm
             - Second-Chance Algorithm (Clock Algorithm)
+            - Enhanced Second-Chance Algorithm
         - Counter Algorithm
+            - Lease Frequently Used (LFU) Algorithm
+            - Most Frequently Used (MFU) Algorithm
         - Page Buffering Algorithm
 
 # Swapping
