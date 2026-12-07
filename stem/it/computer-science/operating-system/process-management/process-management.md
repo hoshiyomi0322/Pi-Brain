@@ -73,7 +73,7 @@
 - ### Soft Real-time
 
 # Time-sharing
-- ### [Virtual Memory](../memory-management/memory-management.md#virtual-memory)
+- ### [Virtual Memory](../memory-management/virtual-memory/virtual-memory.md)
 
 # Batch Processing
 - ### Batch File

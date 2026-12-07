@@ -1,7 +1,3 @@
-# Memory Allocation
-- ### [Contiguous Allocation](./memory-management-scheme/contiguous-memory-management-scheme.md)
-- ### [Non-Contiguous Allocation](./memory-management-scheme/non-contiguous-memory-management-scheme.md)
-
 # Memory Hierarch
 - ### [Memory Hierarchy](../../computer-hardware/memory/memory.md#memory-hierarchy)
 
@@ -54,27 +50,21 @@
 # Out of Memory (OOM)
 
 
-# Virtual memory
-- ### Thrashing
-    <img src="./image/thrashing.png" width="50%">
-- ### Virtual Address Space
-    - #### User Space
-    - #### Kernel Space
-- ### Page Fault
-    - #### Frame Allocation Algorithm
-    - #### Page Replacement Algorithm
-        - First-In-First-Out (FIFO) Algorithm
-        - Optimal Algorithm
-        - Least Recently Used (LRU) Algorithm
-            - Second-Chance Algorithm (Clock Algorithm)
-            - Enhanced Second-Chance Algorithm
-        - Counter Algorithm
-            - Lease Frequently Used (LFU) Algorithm
-            - Most Frequently Used (MFU) Algorithm
-        - Page Buffering Algorithm
-
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
+
+# [Memory Allocation](./memory-allocation/memory-allocation.md)
+- ### [Contiguous Allocation](./memory-allocation/memory-allocation.md#contiguous-allocation)
+    - #### [Single Contiguous](./memory-allocation/contiguous-allocation/single-contiguous.md)
+    - #### [Multiple Partitioning](./memory-allocation/contiguous-allocation/multiple-partitioning.md)
+- ### [Non-Contiguous Allocation](./memory-allocation/memory-allocation.md#non-contiguous-allocation)
+    - #### [Paging (fixed-size)](./memory-allocation/non-contiguous-allocation/paging.md)
+    - #### [Segmentation (variable-size)](./memory-allocation/non-contiguous-allocation/segmentation.md)
+
+# [Virtual Memory](./virtual-memory/virtual-memory.md)
+- ### [Page Fault](./virtual-memory/page-fault/page-fault.md)
+- ### [Thrashing](./virtual-memory/virtual-memory.md#thrashing)
+- ### [Virtual Address Space](./virtual-memory/virtual-memory.md#virtual-address-space)
 
 # Locality
 - ### Temporal Locality

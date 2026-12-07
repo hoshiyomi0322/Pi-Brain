@@ -35,7 +35,7 @@
     - #### Security：defends the system against unauthorized external access or malicious attacks {#security}
 
 # System Call (Syscall)
-- [User Space](./memory-management/memory-management.md#user-space) $\xrightarrow{\text{syscall}}$ [Kernel Space](./memory-management/memory-management.md#kernel-space)
+- [User Space](./memory-management/virtual-memory/virtual-memory.md#user-space) $\xrightarrow{\text{syscall}}$ [Kernel Space](./memory-management/virtual-memory/virtual-memory.md#kernel-space)
 - ### Parameter Passing
     |Parameter Passing|Definition|Number of Parameters|Execution speed|
     |:---:|:---:|:---:|:---:|
@@ -116,8 +116,8 @@
 - ### [Inter-Process Communication (IPC)](process-management/inter-process-communication.md)
 
 # [Memory Management](./memory-management/memory-management.md)
-- ### [Contiguous Memory Management Scheme](./memory-management/memory-management-scheme/contiguous-memory-management-scheme.md)
-- ### [Non-Contiguous Memory Management Scheme](./memory-management/memory-management-scheme/non-contiguous-memory-management-scheme.md)
+- ### [Memory Allocation](./memory-management/memory-allocation/memory-allocation.md)
+- ### [Virtual Memory](./memory-management/virtual-memory/virtual-memory.md)
 
 # File System
 - ### [File System](file-system.md)

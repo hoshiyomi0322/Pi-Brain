@@ -33,8 +33,8 @@
 <div align="center"><img src="./image/microkernel-structure.png" width="35%"></div>
 
 - ### Characteristics
-    - **Minimalist kernel**：Moves all non-essential components from [kernel space](./memory-management/memory-management.md#kernel-space) to [user space](./memory-management/memory-management.md#user-space)
-    - **High extensibility and portability**：Easy to extend the OS by adding new services directly to [user space](./memory-management/memory-management.md#user-space) without modifying the kernel
+    - **Minimalist kernel**：Moves all non-essential components from [kernel space](./memory-management/virtual-memory/virtual-memory.md#kernel-space) to [user space](./memory-management/virtual-memory/virtual-memory.md#user-space)
+    - **High extensibility and portability**：Easy to extend the OS by adding new services directly to [user space](./memory-management/virtual-memory/virtual-memory.md#user-space) without modifying the kernel
     - **Enhanced reliability**：If a service crashes, it does not affect the rest of the OS
     - **Performance overhead**：Slower performance due to increased system-call overhead from message passing between services
 - ### Example：Mach, QNX

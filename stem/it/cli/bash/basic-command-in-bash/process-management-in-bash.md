@@ -30,7 +30,7 @@
 |:---:|:---:|
 |`pgrep`|
 
-# [Virtual Memory](/stem/it/computer-science/operating-system/memory-management/memory-management.md#virtual-memory) Statistics (vmstat)
+# [Virtual Memory](/stem/it/computer-science/operating-system/memory-management/virtual-memory/virtual-memory.md) Statistics (vmstat)
 |Command|Description|
 |:---:|:---:|
 |`vmstat`|
