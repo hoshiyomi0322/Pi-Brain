@@ -10,7 +10,9 @@
 - ### [By Enforceability of Agreements](types-of-games.md#by-enforceability-of-agreements)
 - ### [By Symmetry](types-of-games.md#by-symmetry)
 
-# Combinatorial Game Theory
+# [Combinatorial Game Theory](combinatorial-game-theory.md)
+- ### [Impartial Game](combinatorial-game-theory.md#impartial-game)
+- ### [Partisan Game](combinatorial-game-theory.md#partisan-game)
 
 # [Stable Matching Problem (Stable Marriage Problem)](stable-matching-problem.md)
 - ### [Gale-Shapley Algorithm (Deferred Acceptance Algorithm)](stable-matching-problem.md#gale-shapley-algorithm)
