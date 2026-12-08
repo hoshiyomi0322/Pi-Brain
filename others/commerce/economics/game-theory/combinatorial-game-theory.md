@@ -1,12 +1,12 @@
 # Combinatorial Game Theory
 
-# Impartial Games
+# Impartial Game
 - ### Sprague–Grundy Theorem
     - #### Grundy Number
 - ### Example：Nim, Bash Game, Wythoff's Game
 
-# Partisan Games
-- ### Surreal Nubmers
+# Partisan Game
+- ### Surreal Nubmer
 - ### Example：Chess, Gomoku, Hackenbush
 
 # Nimber
