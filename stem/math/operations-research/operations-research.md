@@ -7,4 +7,5 @@
 
 # [Game Theory](/others/commerce/economics/game-theory/game-theory.md)
 - ### [Types of Games](/others/commerce/economics/game-theory/types-of-games.md)
+- ### [Combinatorial Game Theory](/others/commerce/economics/game-theory/combinatorial-game-theory.md)
 - ### [Stable Matching Problem (Stable Marriage Problem)](/others/commerce/economics/game-theory/stable-matching-problem.md)
