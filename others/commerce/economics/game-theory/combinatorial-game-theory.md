@@ -2,12 +2,15 @@
 
 # Impartial Games
 - ### Sprague–Grundy Theorem
-- ### Grundy Number
+    - #### Grundy Number
 - ### Example：Nim, Bash Game, Wythoff's Game
 
 # Partisan Games
 - ### Surreal Nubmers
-- ### Example：chess, gomoku, 
+- ### Example：Chess, Gomoku, Hackenbush
+
+# Nimber
+- ### Nim-heap
 
 # Disjunctive Sum
 
