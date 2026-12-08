@@ -3,3 +3,12 @@
 - ### Game of Chicken
 - ### Nash Equilibrium
 
+# [Types of Games](types-of-games.md)
+- ### [By Payoff Structure](types-of-games.md#by-payoff-structure)
+- ### [By Timing of Moves](types-of-games.md#by-timing-of-moves)
+- ### [By Information Availability](types-of-games.md#by-information-availability)
+- ### [By Enforceability of Agreements](types-of-games.md#by-enforceability-of-agreements)
+- ### [By Symmetry](types-of-games.md#by-symmetry)
+
+# Stable Matching Problem (Stable Marriage Problem)
+- ### Gale-Shapley Algorithm (Deferred Acceptance Algorithm)
