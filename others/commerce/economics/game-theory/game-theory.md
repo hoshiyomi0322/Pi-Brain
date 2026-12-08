@@ -11,4 +11,4 @@
 - ### [By Symmetry](types-of-games.md#by-symmetry)
 
 # [Stable Matching Problem (Stable Marriage Problem)](stable-matching-problem.md)
-- ### [Gale-Shapley Algorithm (Deferred Acceptance Algorithm)](stable-matching-problem.md)
+- ### [Gale-Shapley Algorithm (Deferred Acceptance Algorithm)](stable-matching-problem.md#gale-shapley-algorithm)
