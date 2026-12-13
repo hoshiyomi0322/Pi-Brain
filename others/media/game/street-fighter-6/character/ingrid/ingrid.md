@@ -7,6 +7,7 @@
         - OD溜め弾：236MPHP(Hold)
 - ### 214P
     - ### 集太陽：214LP
+        - 溜め集太陽：214LP(Hold)
     - ### Beam：214MP
         - Beam(1太陽)：214HP
         - Beam(2太陽)：214HP
@@ -23,18 +24,23 @@
     - #### 前Teleport：6 + KKK
     - #### 下Teleport：2 + KKK
     - #### 後Teleport：4 + KKK
+- ### SA1：214214P
+    - #### SA1(1太陽)：214214P(Hold 直到減1太陽)
+    - #### SA1(2太陽)：214214P(Hold)
 - ### SA2：214214P
     - #### 弱SA2：214214LP
     - #### 中SA2：214214MP
     - #### 強SA2：214214HP
+    - #### SA2(1太陽)：214214P(Hold 直到減1太陽)
+    - #### SA2(2太陽)：214214P(Hold)
 - ### 太陽：集太陽後的特殊狀態, 最多5個
 - ### Dark Ingrid：後嘲諷, 等Ingrid回來擊掌時，連按後嘲諷
     - ### Super Beam：22PPP
     - ### BO punch：214214K
     - ### Sun Octopus(SA2)：6248KK
 
-# SA2 Combo
-
+# [SA2 Combo](./ingrid-sa2/ingrid-sa2.md)
+- ### [Corner DI-SA2 OKI (38F)](./ingrid-sa2/ingrid-sa2.md#corner-di-sa2-oki-38f)
 
 # [必殺技 Combo](./ingrid-special-move/ingrid-special-move.md)
 - ### [Beam Combo](./ingrid-special-move/ingrid-beam.md)
@@ -44,25 +50,34 @@
 - ### 2HP Combo
     - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)
 - ### Corner 4HP Combo
-    - 4HP*2 + (Beam + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo))
-    - 4HP*2 + (Beam(1太陽) + 消費(5LP) + 強弾) + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)
-    - 4HP*2 + (Beam(2太陽)/OD Beam(1太陽) + 前Teleport) + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)
+    - 4HP*2 + (Beam + [集太陽5MP OKI](#集太陽5mp-oki-50f54f)/[中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)/SA1/SA3)
+    - 4HP*2 + (Beam(1太陽) + 消費(5LP) + 強弾) + [集太陽5MP OKI](#集太陽5mp-oki-50f54f)/[中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)/SA1
+    - 4HP*2 + Beam(1太陽) + 消費(前ステ) + (強弾 + SA3)
+    - 4HP*2 + (Beam(2太陽)/OD Beam(1太陽) + 前Teleport) + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)/SA1
+    - 4HP*2 + (Beam(2太陽)/OD Beam(1太陽) + [下Teleport Air Combo](./ingrid-special-move/ingrid-special-move.md#下teleport-air-combo))
+- ### Corner 4HP Air Combo
+    - 4HP*2 + (OD Beam + 前Teleport) + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)/SA1
+    - 4HP*2 + (Beam(2太陽) + [中昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#中昇竜-air-combo)/[OD昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-air-combo)/SA1)
 - ### 6HP Combo
     - (6HP + OD Air-beam(2太陽)) + (DR + 2HP) + [強昇竜 Air Combo](./ingrid-special-move/ingrid-special-move.md#強昇竜-air-combo)
     - (6HP + OD Air-beam(2太陽)) + [DR 2HP Air Combo](#dr-2hp-air-combo)
     - (6HP + OD Air-beam(2太陽))*2 + [DR 2HP Air Combo](#dr-2hp-air-combo)
+    - Corner：(6HP + OD Air-beam(2太陽)) + [Corner 4HP Air Combo](#corner-4hp-air-combo)
 - ### 6HP Air Combo
     - 6HP
 - ### 5HK Combo
     - 5HK + (2LP + [Light Cancel Combo](#light-cancel-combo))
+    - 5HK + SA1/SA3
 - ### DR 5HK Combo
     - DR + 5HK + [5MP Combo](#5mp-combo)
     - DR + ガード(5HK) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### DR 2HP Combo
     - (DR + 2HP) + [強昇竜 Combo](./ingrid-special-move/ingrid-special-move.md#強昇竜-combo)/[OD昇竜 Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-combo)
 - ### DR 2HP Air Combo
-    - (DR + 2HP) + SA1
-    - (DR + 2HP) + (Beam + SA3)
+    - (DR + 2HP) + SA1/(Beam + SA3)
+    - Corner：(DR + 2HP) + (CDR + delay + [Corner DR 4MK Air Combo](#corner-dr-4mk-air-combo))
+- ### DR 5HK Air Combo
+    - (DR + 5HK) + SA1/SA3
 
 # Medium Attack Combo
 - ### 5MP Combo
@@ -80,6 +95,9 @@
     - (DR + 5MK) + [強昇竜 Combo](./ingrid-special-move/ingrid-special-move.md#強昇竜-combo)/[OD昇竜 Combo](./ingrid-special-move/ingrid-special-move.md#od昇竜-combo)
 - ### DR 6MP Combo
     - (DR + 6MP) + [5MP Combo](#5mp-combo)
+- ### DR 5MP Air Combo
+    - (DR + 5MP + 5MK) + SA1/(Beam + SA3)
+    - (DR + 5MP + 5MK) + (CDR + [DR 2HP Air Combo](../ingrid.md#dr-2hp-air-combo))
 - ### Corner DR 4MK Air Combo
     - (DR + 4MK + 5HP) + [中昇竜 Combo](ingrid-special-move.md#中昇竜-combo)/[OD昇竜 Air Combo](ingrid-special-move.md#od昇竜-air-combo)/SA1
     - (DR + 4MK + 5HP) + (強弾 + SA3)
@@ -206,6 +224,7 @@
     - Corner
         - 消費(2LK) + [22F 6MP 重ね](#22f-6mp-重ね)
         - 消費(2HP) + [5F打摔擇](#5f打摔擇-4f5f)
+        - [Corner DI-SA2 OKI (38F)](./ingrid-sa2/ingrid-sa2.md#corner-di-sa2-oki-38f)
 - ### 40F OKI
     - 消費(2LP) + [DI OKI](#di-oki-25f26f)
     - [前ステDR 5HK OKI](#前ステdr-5hk-oki-37f49f)
@@ -232,10 +251,15 @@
 - ### 52F OKI
     - [弱弾 重ね](#弱弾-重ね-42f52f)
         - 對手 パナシ：弱弾 + 4
-    - 集太陽 + [5MP Combo](#5mp-combo)/(前歩き + [投げ](#投げ))
     - 消費(5MK) + [25F OKI](#25f-oki)
+    - [集太陽5MP OKI](#集太陽5mp-oki-50f54f)
     - Corner
         - 消費(4MK) + [23F 6MP 重ね](#23f-6mp-重ね)
+- ### 集太陽5MP OKI (50F~54F)
+    - 集太陽 + [5MP Combo](#5mp-combo)
+    - 集太陽 + (前歩き + [投げ](#投げ))
+- ### 集太陽5HK OKI (55F~63F)
+    - 集太陽 + [5HK OKI](#5hk-oki-7f15f)
 
 # Dリバ
 - Dリバ + 前ステ + [3F打摔擇](#3f打摔擇-2f3f)

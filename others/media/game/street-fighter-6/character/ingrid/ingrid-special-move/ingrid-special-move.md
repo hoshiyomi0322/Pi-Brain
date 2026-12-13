@@ -29,6 +29,11 @@
 - ### 下Teleport Combo
     - ガード(下Teleport) + [3F打摔擇](../ingrid.md#3f打摔擇-2f3f)
 
+# 下Teleport Air Combo
+- 下Teleport + [集太陽5HK OKI](../ingrid.md#集太陽5hk-oki-55f63f)/[中昇竜 Combo](#中昇竜-combo)/[OD昇竜 Combo](#od昇竜-combo)
+- 下Teleport + SA1/(強弾 + SA3)
+- 下Teleport + [DR 5MP Air Combo](../ingrid.md#dr-5mp-air-combo)
+
 # Corner 弱弾 Air Combo
 - 弱弾 + [50F OKI](../ingrid.md#50f-oki-50f51f)/[弱昇竜 Air Combo](#弱昇竜-air-combo)/SA3
 
