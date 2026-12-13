@@ -123,6 +123,8 @@
     - ### Corner OD裂縫2MK SA2 Reset
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + Reset(2MK) + (前ステ + delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + ガード(2MK) + (前ステ + [強TC Combo](../jp.md#強tc-combo))
+- ### 5LP弱裂縫2MK SA2 Reset
+    - SA2 + (5LP + 弱裂縫) + (前ステ + 5HK) + Reset(2MK) + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/(delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
 
 # 2HK SA2 Reset
 - SA2 + (2MK + 5HP*2) + OD裂縫(弱強) + 2HK + [2HK 傳送擇](#2hk-傳送擇)/[2HK 中下弾擇](#2hk-中下弾擇)

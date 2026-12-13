@@ -37,6 +37,7 @@
 - 旋轉SA2 + 前ステ + [3MP High-Air Combo](#3mp-high-air-combo)
 - 旋轉SA2 + [DR 6MK High-Air Combo](#dr-6mk-high-air-combo)
 - ### Corner SA2 Combo
+    - 旋轉SA2 + (前歩き + [J8HP Air Combo](#j8hp-air-combo))
     - 旋轉SA2 + (DR + 5HK) + [3MP High-Air Combo](#3mp-high-air-combo)
     - 旋轉SA2 + (delay + 5HK) + (delay + 9 + OD Air-コマ投げ)/SA1
     - 旋轉SA2 + (DR + 5HK + delay + 5LK) + Reset(DI)
@@ -93,12 +94,12 @@
     - 3MP + 消費(9) + [8F打摔擇](#8f打摔擇-6f9f)
 - ### 6MK Combo
     - 6MK + [5F打摔擇](#5f打摔擇-3f5f)
-- #### DR 6MK Air Combo
+- ### DR 6MK Air Combo
     - (DR + 6MK) + [3MP Air Combo](#3mp-air-combo)
     - (DR + 6MK) + [2LP Air Reset](#2lp-air-reset)
     - (DR + 6MK) + 5LK/2LP + Reset(DI)
     - (DR + 6MK) + 消費(6MK) + [10F打摔擇](#10f打摔擇)
-- #### DR 6MK High-Air Combo
+- ### DR 6MK High-Air Combo
     - (DR + 6MK) + 消費(2LP) + [2LP Air Reset](#2lp-air-reset)
     - (DR + 6MK) + 消費(2LP) + 2LP + Reset(DI)
     - (DR + 6MK)/前ステ + 6MK + [10F打摔擇](#10f打摔擇)
@@ -138,7 +139,7 @@
 - ### J2HP Air Combo
     - 8/9 + (J2HP + [6HP Combo](#6hp-combo))
 - ### J8HP Air Combo
-    - 8 + (J8HP + コマ投げ)
+    - 8 + (J8HP + Air-コマ投げ)
 
 # Counter Combo
 
@@ -166,7 +167,7 @@
 
 # DI Combo
 - ### DI PC Combo
-    - DI(PC) + (5HP + [コマ投げ Combo](#コマ投げ-combo)/SA3)
+    - DI(PC) + (5HP/5HK + 中コマ投げ/SA3)
     - DI(PC) + (前ステ + [3MP Air Combo](#3mp-air-combo)/[2HP Reset](#2hp-reset))
     - DI(PC) + (前ステ + 6MK) + 消費(6MK) + [8F打摔擇](#8f打摔擇-6f9f)
     - DI(PC) + [DR 6MK Air Combo](#dr-6mk-air-combo)
@@ -244,7 +245,7 @@
     - #### Far 26F DR 6MK 重ね (26F/27F)
         - [DR 6MK 重ね](#dr-6mk-重ね-26f29f)/[6HK 重ね](#6hk-重ね-26f27f)
         - DR + ガード(6MK) + [8F打摔擇](#8f打摔擇-6f9f)
-- #### 28F DR 6MK 重ね (28F/29F)
+- ### 28F DR 6MK 重ね (28F/29F)
     - [DR 6MK 重ね](#dr-6mk-重ね-26f29f)
     - DR + ガード(6MK) + [5F打摔擇](#5f打摔擇-3f5f)
     - Corner：前ステ + [8F打摔擇](#8f打摔擇-6f9f)

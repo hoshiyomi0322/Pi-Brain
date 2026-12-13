@@ -39,3 +39,5 @@
 - ### Remote Authentication Dial In User Service (RADIUS)
 - ### Terminal Access Controller Access-Control System (TACACS)
 - ### Biometrics
+
+# Privacy-Enhancing Technologies (PETs)

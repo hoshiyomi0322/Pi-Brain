@@ -27,6 +27,10 @@
 # Transfer Learning
 - ### [Fine-Tuning](./transfer-learning/fine-tuning.md)
 
+# Distributed Machine Learning
+- ### Distributed Training
+- ### Federated Learning
+
 # Multi-Task Learning (MTL)
 
 # Batch(Offline) Learning, Online Learning

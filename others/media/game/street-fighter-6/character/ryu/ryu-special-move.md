@@ -18,22 +18,34 @@
 
 
 # 波掌撃 Combo
-- 波掌撃 + SA3
+- ### 弱波掌撃 Combo
+    - 弱波掌撃 + SA3
+    - 弱波掌撃(Counter) + [波掌撃 Air Extension Combo](#波掌撃-air-extension-combo)
+    - ガード(弱波掌撃) + [-3 OKI](ryu.md#-3-oki)
+- ### 中波掌撃 Combo
+    - 中波掌撃 + SA3
 - ### 強波掌撃 Combo
-    - 強波掌撃 + [足刀 Air Combo](#足刀-air-combo)
-    - 強波掌撃 + SA1/SA2/SA3
-    - 強波掌撃 + 中旋風腳/強旋風腳
-        - 強波掌撃 + (DR + 4HP + 中旋風腳/強旋風腳)
+    - 強波掌撃 + [波掌撃 Air Extension Combo](#波掌撃-air-extension-combo)
     - ガード(強波掌撃) + [3F打摔擇](ryu.md#3f打摔擇-2f3f)
-    - #### Corner 強波掌撃 Combo
-        - (強波掌撃 + 強昇竜) + SA3
-        - (強波掌撃 + 強昇竜) + (前ステ + [6MP 重ね](ryu.md#6mp-重ね-21f22f))
-        - 強波掌撃 + [6HK Combo]()
     - #### 帶電強波掌撃 Combo
-        - 強波掌撃(帶電) + 中旋風腳/強旋風腳
-        - 強波掌撃(帶電) + (DR + 4HP + 中旋風腳/強旋風腳)
+        - ガード(強波掌撃(帶電)) + [3F打摔擇](ryu.md#3f打摔擇-2f3f)
+        - 強波掌撃(帶電) + [波掌撃 Air Extension Combo](#波掌撃-air-extension-combo)
 - ### OD波掌撃 Combo
+    - OD波掌撃 + SA3
     - #### 帶電OD波掌撃 Combo
+
+# 波掌撃 Air Extension Combo
+- 中旋風腳/強旋風腳/SA1/SA2/SA3
+- DR + [Air Combo](ryu.md#air-combo)
+- Midscreen
+    - [Midscreen OD足刀 Air Combo](#midscreen-od足刀-air-combo)
+    - (DR + 4HP) + (CDR + 5HP + 弱弾) + SA1
+    - (DR + 4HP) + (CDR + 5HP + 弱弾) + (DR + 2MK) + SA1/SA2/(強昇竜 + SA3)
+    - (DR + 4HP) + (CDR + 5HP + 弱弾) + (DR + 2MK) + (CDR + 4HK) + delay(等第二段打完) + SA1/SA2/(強昇竜 + SA3)
+    - (DR + 5HP) + 消費(CDR + 5HP) [6MP 重ね](ryu.md#6mp-重ね-21f22f)
+- Corner
+    - 弱波掌撃 + [弱昇竜 Combo](#弱昇竜-combo)
+    - 中波掌撃 + 消費(弱昇竜) + [-3 OKI](ryu.md#-3-oki)
 
 # 足刀 Combo
 - ### 弱足刀 Combo
@@ -43,11 +55,10 @@
     - 中足刀 + SA3
     - Corner：中足刀 + [40F OKI](ryu.md#40f-oki)
 - ### 強足刀 Combo
-    - 強足刀 + SA3
-    - 強足刀 + [45F OKI](ryu.md#45f-oki)
+    - 強足刀 + [45F OKI](ryu.md#45f-oki)/SA3
+    - ガード(強足刀) + [-3 OKI](ryu.md#-3-oki)
     - #### Corner 強足刀 Combo
-        - 強足刀 + 中昇竜 + SA3
-        - 強足刀 + 中昇竜 + (前ステ + [5HP 重ね](ryu.md#5hp-重ね-12f13f))
+        - 強足刀 + 中昇竜 + (前ステ + [5HP 重ね](ryu.md#5hp-重ね-12f13f))/SA3
 - ### OD足刀 Combo
     - #### Midscreen OD足刀 Combo
         - OD足刀 + [6HK Combo]()

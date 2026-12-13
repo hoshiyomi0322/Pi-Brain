@@ -70,3 +70,4 @@
 - (強放炸彈 + Teleport) + 4HK/(delay + 3MK) + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))
 - (強放炸彈 + Teleport) + ガード(4HK) + [25F OKI](../../kimberly.md#25f-oki)
 - (存炸彈 + Teleport) + [4HK Combo](../../kimberly.md#4hk-combo)
+- 強放炸彈 + 消費(3MK) + 4HK/3MK + (delay + [Air-コマ投げ Combo](../kimberly-special-move.md#air-コマ投げ-combo))

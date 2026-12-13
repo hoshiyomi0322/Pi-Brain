@@ -16,10 +16,11 @@
     - ガード(OD後翻滾) + [4MK OKI](../blanka.md#4mk-oki-6f7f)
 
 # Close OD後翻滾 Air Combo
-- OD後翻滾 + (delay + SA1/[SA3 Combo](../blanka.md#sa3-combo))
+- ### General Close OD後翻滾 Air Combo
+    - OD後翻滾 + (delay + SA1/[SA3 Combo](../blanka.md#sa3-combo))
+    - Corner：OD後翻滾 + [OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)
 - OD後翻滾 + (6HP + [DI OKI](../blanka.md#di-oki-25f26f))
 - OD後翻滾 + [58F OKI](../blanka.md#58f-oki-58f59f)
-- Corner：OD後翻滾 + [OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)
 
 # Close OD後翻滾 High-Air Combo
 - OD後翻滾 + 消費(2LP) + SA1/[SA3 Combo](../blanka.md#sa3-combo)
@@ -31,6 +32,7 @@
 - OD後翻滾 + 消費(2LP) + SA1/[SA3 Combo](../blanka.md#sa3-combo)
 - OD後翻滾 + [62F OKI](../blanka.md#62f-oki-61f62f)
 - Corner：OD後翻滾 + [OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)
+
 
 # 後翻滾 PC Combo
 - (弱後翻滾/中後翻滾/強後翻滾/OD後翻滾)(PC) + [5HP Combo](../blanka.md#5hp-combo)

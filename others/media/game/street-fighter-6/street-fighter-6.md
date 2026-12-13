@@ -94,6 +94,7 @@
         - 弾抜け (穿波)
     - #### 当身 (Atemi)：相手の攻撃を受け止めて自動で反撃する特殊な防御技
     - #### 竜巻旋風脚 (Tatsumaki Senpukyaku, Tatsumaki)：214K
+    - #### 急降下キック (Dive Kick, 空插)
 - ### 特殊技 (Unique Attack)
 - ### Super Art (SA, スーパーアーツ)
     - #### SA1, SA2, SA3

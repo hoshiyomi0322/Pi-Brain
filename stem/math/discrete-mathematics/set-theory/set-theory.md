@@ -63,8 +63,10 @@
 
 # Properties of Relations
 - ### Reflexive
+    - ### Irreflexive
 - ### Symmetric
     - ### Asymmetric
+    - ### Antisymmetric
 - ### Transitive
 
 # Properties of Sets

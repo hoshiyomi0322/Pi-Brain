@@ -56,7 +56,12 @@
                 - ガード(OD放電) + 6MP + 消費(前ステ) + (強後翻滾 + [OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)/[Close OD後翻滾 Air Combo](blanka-624k.md#close-od後翻滾-air-combo)/SA1/SA3)
                 - ガード(OD放電) + (2MK + 放電) + 消費(前ステ) + (強後翻滾 + [強昇竜 Combo](blanka-28p.md#強昇竜-combo)/[OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)/[Close OD後翻滾 Combo](blanka-624k.md#close-od後翻滾-combo)/SA1/SA3)
             - 前後擇
-                - ガード(OD放電) + 5HP + (前hop + 前hop) + (強後翻滾 + delay + [Close OD後翻滾 High-Air Combo](blanka-624k.md#close-od後翻滾-high-air-combo))
+                - ガード(OD放電) + (5HP + 前hop + 前hop) + (強後翻滾 + delay + [Close OD後翻滾 High-Air Combo](blanka-624k.md#close-od後翻滾-high-air-combo))
+                - ガード(OD放電) + (5MK + 前hop + 前hop) + (前ステ + 2HK) + (強後翻滾 + 強昇竜/[Close OD後翻滾 Air Combo](blanka-624k.md#close-od後翻滾-air-combo)/SA1/SA3)
+                    - ガード(OD放電) + (5MK + 前hop + 前hop) + (前ステ + 2HK) + (構え-attack + [強昇竜 High-Air Combo](blanka-28p.md#強昇竜-high-air-combo))
+                    - ガード(OD放電) + (5MK + 前hop + 前hop) + (前ステ + 2HK) + (弱放炸彈 + 放電) + [General Close OD後翻滾 Air Combo](blanka-624k.md#general-close-od後翻滾-air-combo)/SA1/SA3
+                    - ガード(OD放電) + (5MK + 前hop + 前hop) + (前ステ + 2HK) + (弱放炸彈 + OD放電) + (7 + Air-前翻滾 + SA1/SA3)
+                    - ガード(OD放電) + (5MK + 前hop + 前hop) + (前ステ + 2HK) + (弱放炸彈 + OD放電) + 消費(前ステ + 2HK) + [General Close OD後翻滾 Air Combo](blanka-624k.md#general-close-od後翻滾-air-combo)
             - 連ガ：ガード(OD放電 + 5HP + 放電 + [4MK OKI](../blanka.md#4mk-oki-6f7f)/[5HP Combo](../blanka.md#5hp-combo))
 
 # 溜め放電 Combo

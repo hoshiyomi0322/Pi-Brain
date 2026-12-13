@@ -1,0 +1,4 @@
+- ### Pin Bar
+- ### Engulfing
+- ### Inside Bar
+- ### False Breakout

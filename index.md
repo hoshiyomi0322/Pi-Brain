@@ -69,8 +69,8 @@
 
 # Others
 - ## Commerce
-    - ### Economics
-    - ### Investment
+    - ### [Economics](./others/commerce/economics/economics.md)
+    - ### [Investment and Trading](./others/commerce/investment-and-trading/investment-and-trading.md)
     - ### Marketing
     - ### Chart Patterns
 - ## Geography

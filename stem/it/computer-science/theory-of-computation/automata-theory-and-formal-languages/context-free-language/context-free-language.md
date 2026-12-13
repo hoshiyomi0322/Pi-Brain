@@ -11,7 +11,7 @@
     - $Q$ = a set of states
     - $Σ$ = Input <a href="../automata-theory-and-formal-languages.md#alphabet">Alphabet</a>
     - $Γ$ = Stack <a href="../automata-theory-and-formal-languages.md#alphabet">Alphabet</a>
-    - $*$ = [Kleene Star](../automata-theory-and-formal-languages.md#kleene-star)
+    - $*$ = <a href="../automata-theory-and-formal-languages.md#kleene-star">Kleene Star</a>
     - $δ$ = <a href="/stem/electrical-engineering/electronic-circuit/digital-electronics-and-logic-design/digital-electronics/sequential-logic/finite-state-machine/finite-state-machine.md#state-transition-function-">State Transition Function</a>
     - $ε$ = Empty <a href="../automata-theory-and-formal-languages.md#string">String</a>
     - $\mathcal{P}\left(\right)$ = <a href="/stem/math/discrete-mathematics/set-theory/family-of-sets.md#power-set">Power Set</a>

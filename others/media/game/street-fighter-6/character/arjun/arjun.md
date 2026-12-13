@@ -99,6 +99,7 @@
 # DI Combo
 - ### DI PC Combo
     - DI(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Cobmo](#5hp-cobmo))
+    - DI(PC) + (8 + delay + JMP + 強肩撞) + SA1/SA2
 - ### Wall Splat Combo
     - DI(Wall spalt) + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Cobmo](#5hp-cobmo)
     - #### 帶地刺 Wall Splat Combo
