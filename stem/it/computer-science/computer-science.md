@@ -33,6 +33,7 @@
 # [Concurrent Computing](./concurrent-computing/concurrent-computing.md)
 - ### [Parallel Computing](./concurrent-computing/parallel-computing/parallel-computing.md)
 - ### [Distributed Computing](./concurrent-computing/distributed-computing/distributed-computing.md)
+- ### [Deadlock](./concurrent-computing/deadlock/deadlock.md)
 
 # [Operating System](./operating-system/operating-system.md)
 - ### [Operating System Structures (OS Structures)](./operating-system/os-structures.md)
