@@ -4,6 +4,7 @@
     - ### [Symmetric Encryption](./encryption/symmetric-encryption/symmetric-encryption.md)
     - ### [Asymmetric Encryption](./encryption/asymmetric-encryption/asymmetric-encryption.md)
     - ### [Hybrid Encryption](./encryption/hybrid-encryption.md)
+    - ### Homomorphic Encryption
 - ### [Cryptographic Hash Function (CHF)](/stem/it/coding/programming-language/data-structures-and-algorithms/hashing/cryptographic-hash-function.md)
 
 # Kerckhoffs's Principle
@@ -33,3 +34,6 @@
 - ### Trusted Third Party (TTP)
 
 # Multi-Party Computation (MPC)
+- ### Secure Multi-Party Computation (SMPC)
+
+# Zero-Knowledge Proof (ZKP)

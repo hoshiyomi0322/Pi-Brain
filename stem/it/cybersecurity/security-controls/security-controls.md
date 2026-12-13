@@ -41,3 +41,5 @@
 - ### Biometrics
 
 # Privacy-Enhancing Technologies (PETs)
+
+# Differential Privacy
