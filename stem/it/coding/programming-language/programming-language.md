@@ -32,3 +32,7 @@
     - #### Generic Method
 - ### Short-circuit Evaluation
 - ### Exception Handling
+
+# Evaluation Strategy
+- ### Strict Evaluation (Eager Evaluation)
+- ### Lazy Evaluation

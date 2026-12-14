@@ -10,10 +10,29 @@
 - ### Address translation
     - #### [Logical address](../../memory-management.md#logical-address) = $p\times n + d$
     - #### [Physical address](../../memory-management.md#physical-address) = $f\times n + d$
-    - #### [Page offset (d)](#page-offset-d) = [Frame offset (d)](#frame-offset-d)
 - ### Page size (Frame size) = $n$
-- ### Page table
-    - #### [Page number (p)](#page-number-p) → [Frame number (f)](#frame-number-f)
+- ### Offset (d)
+    - [Page offset (d)](#page-offset-d) = [Frame offset (d)](#frame-offset-d)
+    - $0 \le d < n$
+
+# Page Table
+- ### [Page number (p)](#page-number-p) → [Frame number (f)](#frame-number-f)
+- ### Page Table Entry
+- ### Valid-Invalid Bit
+
+# Translation Lookaside Buffer (TLB)
+- ### TLB Hit
+- ### TLB Miss
+
+# Copy-on-Write (CoW)
+
+# Effective Access Time (EAT)
 
 # Demand Paging
+- ### Lazy Swapper (Pager)
 
+# [Page Fault](../../virtual-memory/page-fault/page-fault.md)
+- ### [Belady's Anomaly](../../virtual-memory/page-fault/page-fault.md#beladys-anomaly)
+- ### [Frame Allocation Algorithm](../../virtual-memory/page-fault/frame-allocation-algorithm.md)
+- ### [Page Replacement Algorithm](../../virtual-memory/page-fault/page-replacement-algorithm.md)
+- ### [Page Buffering Algorithm](../../virtual-memory/page-fault/page-fault.md#page-buffering-algorithm)

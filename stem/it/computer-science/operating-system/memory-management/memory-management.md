@@ -25,10 +25,6 @@
 - ### logical address < bound
 - ### bound = base + limit
 
-# Fragmentation
-- ### Internal Fragmentation (Fixed-size)
-- ### External Fragmentation (Variable-size)
-
 # Process Memory Layout
 <div align="center"><img src="./image/process-memory-layout.png" width="35%"></div>
 
@@ -47,9 +43,6 @@
     - Characteristics：Read-Only
     - Contents：Compiled Machine Instructions ([Executable Code](../../computer-organization-and-architecture/build-process/build-process.md#executable-code))
 
-# Out of Memory (OOM)
-
-
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
 
@@ -60,6 +53,8 @@
 - ### [Non-Contiguous Allocation](./memory-allocation/memory-allocation.md#non-contiguous-allocation)
     - #### [Paging (fixed-size)](./memory-allocation/non-contiguous-allocation/paging.md)
     - #### [Segmentation (variable-size)](./memory-allocation/non-contiguous-allocation/segmentation.md)
+- ### [Fragmentation](./memory-allocation/memory-allocation.md#fragmentation)
+- ### [Hole](./memory-allocation/memory-allocation.md#hole)
 
 # [Virtual Memory](./virtual-memory/virtual-memory.md)
 - ### [Page Fault](./virtual-memory/page-fault/page-fault.md)
@@ -74,6 +69,8 @@
 - ### Compulsory Miss
 - ### Capacity Miss
 - ### Conflict Miss
+
+# Out of Memory (OOM)
 
 # Memory Leak
 

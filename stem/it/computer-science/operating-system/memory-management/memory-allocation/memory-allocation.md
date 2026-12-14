@@ -9,3 +9,9 @@
     - #### [Demand Paging](./non-contiguous-allocation/paging.md#demand-paging)
 - ### [Segmentation (variable-size)](./non-contiguous-allocation/segmentation.md)
     - #### [Demand Segmentation](./non-contiguous-allocation/segmentation.md#demand-segmentation)
+
+# Fragmentation
+- ### Internal Fragmentation (fixed-size)
+- ### External Fragmentation (variable-size)
+
+# Hole
