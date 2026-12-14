@@ -56,3 +56,15 @@
     - [投げ](#投げ)
 - ### DI OKI (25F/26F)
     - DI
+
+# todo
+- [凹壓起身](https://bili2233.cn/I4FIuUC)
+- [騙DI套路](https://bili2233.cn/BV1ZHM96KE29)
+- [SA2](https://bili2233.cn/BV1yYM16dECA)
+- [F式擇](https://bili2233.cn/BV18qMk64Ehw)
+- [飛鏢打摔擇](https://bili2233.cn/BV1BqMD6bE3p)
+- [正逆擇1](https://bili2233.cn/BV1LrMD6dE53)
+- [正逆擇2](https://bili2233.cn/BV1rQM961Er4)
+- [中段reset1](https://bili2233.cn/BV1YVMR6hEty)
+- [中段reset2](https://bili2233.cn/BV1vbMy66E9E)
+- [SA2 中段reset](https://bili2233.cn/BV1HFuJ67EHj)

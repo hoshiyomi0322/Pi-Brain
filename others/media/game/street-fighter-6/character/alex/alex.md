@@ -174,3 +174,6 @@
 - ### 47F OKI (47F/48F)
     - 消費(前ステ) + [DI OKI](#di-oki-25f26f)
     - 消費(9/中Axe) + [5F打摔擇](#5f打摔擇-4f5f)
+
+# todo
+- [指令投消費](https://bili2233.cn/BV1gtdEBGERw)

@@ -283,3 +283,6 @@
     - https://youtu.be/oyg_L_D4nVU
     - https://youtu.be/RSpbLK9VoKg
     - https://youtube.com/playlist?list=PLM1duzeh1y2U
+    - [SA2擇](https://bili2233.cn/BV1B2Vd6xEiN)
+    - [SA2左右擇](https://bili2233.cn/BV17hVV6iECE)
+    - [SA2左右擇](https://bili2233.cn/BV1VyVS6YEqH)
