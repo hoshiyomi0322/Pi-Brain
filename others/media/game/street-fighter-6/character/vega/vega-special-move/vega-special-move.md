@@ -18,9 +18,15 @@
     - Corner：OD剪刀腳 + [Corner 6HP Air Combo](../vega.md#corner-6hp-air-combo)
 
 # OD剪刀腳 Air Combo
+- OD剪刀腳 + [Psycho-crusher Air Combo](vega-psycho-crusher.md#psycho-crusher-air-combo)
 - OD剪刀腳 + [5HP Air Combo](../vega.md#5hp-air-combo)
 - OD剪刀腳 + [6HP High-Air Combo](../vega.md#6hp-high-air-combo)
+
+# OD剪刀腳 High-Air Combo
 - OD剪刀腳 + [Psycho-crusher Air Combo](vega-psycho-crusher.md#psycho-crusher-air-combo)
+- OD剪刀腳 + (delay + [5HP Air Combo](../vega.md#5hp-air-combo))
+- OD剪刀腳 + [6HP High-Air Combo](../vega.md#6hp-high-air-combo)
+- OD剪刀腳 + (6HP + [埋炸彈 Air Combo](vega-214p.md#埋炸彈-air-combo))
 
 # 剪刀腳 Counter Combo
 - 剪刀腳 + [2LP Combo](../vega.md#2lp-combo)

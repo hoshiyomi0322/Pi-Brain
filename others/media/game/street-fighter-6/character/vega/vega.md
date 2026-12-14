@@ -27,12 +27,13 @@
 # Heavy Attack Combo
 - ### 5HP Combo
     - 5HP + [2LP Combo](#2lp-combo)
+    - ガード(5HP) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### 5HP Air Combo
     - 5HP + SA1/SA2/SA3
 - ### 2HP Combo
     - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)
 - ### 2HP Air Combo
-    - 2HP + [埋炸彈 High-Air Combo](./vega-special-move/vega-214p.md#埋炸彈-high-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)
+    - 2HP + [埋炸彈 High-Air Combo](./vega-special-move/vega-214p.md#埋炸彈-high-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)/[Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-air-combo)
 - ### 5HK Combo
     - 5HK + [2MP Combo](#2mp-combo)
 - ### 4HK Combo
@@ -47,7 +48,7 @@
     - 6HP + [Close 3HK Combo](#close-3hk-combo)/[OD埋炸彈 Air Combo](./vega-special-move/vega-214p.md#od埋炸彈-air-combo)
     - #### Corner 6HP High-Air Combo
         - 6HP + [埋炸彈 Air Combo](./vega-special-move/vega-214p.md#埋炸彈-air-combo)
-        - 6HP + (中剪刀腳 + 5MP + [3F打摔擇](vega.md#3f打摔擇-2f3f))
+        - 6HP + (中剪刀腳 + 消費(5MP) + [3F打摔擇](#3f打摔擇-2f3f))
 - ### DR 6HP Combo
     - (DR + 6HP) + [2MP Combo](#2mp-combo)
 
@@ -144,7 +145,7 @@
     - DI
     - 消費(前ステ) + [5MP OKI](#5mp-oki-6f9f)
 - ### 27F OKI (27F/28F)
-    - 消費(5MP) + [3F打摔擇](vega.md#3f打摔擇-2f3f)
+    - 消費(5MP) + [3F打摔擇](#3f打摔擇-2f3f)
     - 消費(前ステ) + [5MP OKI](#5mp-oki-6f9f)
 - ### 30F OKI (29F/30F)
     - 消費(前ステ) + [5HK OKI](#5hk-oki-10f13f)

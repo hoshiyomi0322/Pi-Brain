@@ -1,28 +1,25 @@
 # Psycho-crusher Combo
 - ### 弱Psycho-crusher Combo
-    - 弱Psycho-crusher + SA3
-    - 弱Psycho-crusher + [24F OKI](../vega.md#24f-oki)
+    - 弱Psycho-crusher + [24F OKI](../vega.md#24f-oki)/SA3
 - ### 中Psycho-crusher Combo
-    - 中Psycho-crusher + SA3
-    - 中Psycho-crusher + [24F OKI](../vega.md#24f-oki)
+    - 中Psycho-crusher + [24F OKI](../vega.md#24f-oki)/SA3
 - ### 強Psycho-crusher Combo
-    - 強Psycho-crusher + SA3
+    - 強Psycho-crusher + [5HP OKI](../vega.md#5hp-oki-16f19f)/SA3
     - 帶炸彈：[帶炸彈 強Psycho-crusher Combo](#帶炸彈-強psycho-crusher-combo)
 - ### OD Psycho-crusher Combo
-    - OD Psycho-crusher + [35F OKI](../vega.md#35f-oki)
+    - OD Psycho-crusher + [35F OKI](../vega.md#35f-oki)/SA3
     - 帶炸彈：[帶炸彈 OD Psycho-crusher Combo](#帶炸彈-od-psycho-crusher-combo)
 
 # Psycho-crusher Air Combo
 - ### 弱Psycho-crusher Air Combo
     - 弱Psycho-crusher + SA3
-    - 弱Psycho-crusher + [30F OKI](../vega.md#30f-oki-29f30f)
-    - 弱Psycho-crusher + (前ステ + [5F打摔擇](../vega.md#5f打摔擇-4f5f))
 - ### 中Psycho-crusher Air Combo
     - 中Psycho-crusher + SA3
-    - 中Psycho-crusher + [DI OKI](../vega.md#di-oki-25f26f)
-    - 中Psycho-crusher + (前ステ + [5F打摔擇](../vega.md#5f打摔擇-4f5f))
+- ### 強Psycho-crusher Combo
+    - 強Psycho-crusher + SA3
+    - 帶炸彈：[帶炸彈 強Psycho-crusher Combo](#帶炸彈-強psycho-crusher-combo)
 - ### OD Psycho-crusher Air Combo
-    - OD Psycho-crusher + [37F OKI](../vega.md#37f-oki)
+    - OD Psycho-crusher + SA3
     - 帶炸彈：[帶炸彈 OD Psycho-crusher Combo](#帶炸彈-od-psycho-crusher-combo)
 
 # 帶炸彈 Psycho-crusher Combo
