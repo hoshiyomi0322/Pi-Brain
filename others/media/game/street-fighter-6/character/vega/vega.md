@@ -5,6 +5,7 @@
         - Shadowrise-踩頭派生：(2(溜め) + 8K) + (K + P)
             - Shadowrise-踩頭前派生：(2(溜め) + 8K) + (K + 6P)
             - Shadowrise-踩頭後派生：(2(溜め) + 8K) + (K + 4P)
+        - Shadowrise-踩頭delay派生：(2(溜め) + 8K) + (K + delay + P)
         - Shadowrise-delay-踩頭：(2(溜め) + 8K) + (delay + K)
     - #### Shadowrise-OD踩頭：(2(溜め) + 8K) + KK
         - Shadowrise-delay-OD踩頭：(2(溜め) + 8K) + (delay + KK)
@@ -38,6 +39,7 @@
     - 5HK + [2MP Combo](#2mp-combo)
 - ### 4HK Combo
     - 4HK + [Heavy Cancel Combo](#heavy-cancel-combo)/[2LP Combo](#2lp-combo)
+    - ガード(4HK) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### Close 3HK Combo
     - 3HK + [DI OKI](#di-oki-25f26f)
 - ### Corner 6HP Air Combo
@@ -51,6 +53,8 @@
         - 6HP + (中剪刀腳 + 消費(5MP) + [3F打摔擇](#3f打摔擇-2f3f))
 - ### DR 6HP Combo
     - (DR + 6HP) + [2MP Combo](#2mp-combo)
+- ### DR 5HK Combo
+    - (DR + 5HK) + [4HK Combo](#4hk-combo)
 
 # Medium Attack Combo
 - ### 5MP Combo
@@ -66,14 +70,20 @@
     - 相打ち(2MP) + [2MP Combo](#2mp-combo)
 - ### 2MK Combo
     - 2MK + [Medium Cancel Combo](#medium-cancel-combo)
+- ### DR 5MP Combo
+    - (DR + 5MP) + [2HP Combo](#2hp-combo)
 - ### DR 5MP Air Combo
     - (DR + 5MP + 6HP) + [埋炸彈 Air Combo](./vega-special-move/vega-214p.md#埋炸彈-air-combo)/SA1
+- ### DR 2MK Combo
+    - (DR + 2MK) + [埋炸彈 Combo](./vega-special-move/vega-214p.md)/[剪刀腳 Combo](./vega-special-move/vega-special-move.md#剪刀腳-combo)
 
 # Light Attack Combo
 - ### 5LP Combo
     - 5LP + [Light Cancel Combo](#light-cancel-combo)/[OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#od-psycho-crusher-combo)
 - ### 2LP Combo
     - 2LP + [Light Cancel Combo](#light-cancel-combo)
+- ### DR 2LK Combo
+    - (DR + 2LK) + [5MP Combo](#5mp-combo)
 
 # Jump Attack Combo
 - ### JMP Air Combo
@@ -98,10 +108,12 @@
 # Cancel Combo
 - ### Heavy Cancel Combo
     - [Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-combo)/[埋炸彈 Combo](./vega-special-move/vega-214p.md)/[剪刀腳 Combo](./vega-special-move/vega-special-move.md#剪刀腳-combo)
+    - CDR + [DR 5HK Combo](#dr-5hk-combo)
 - ### Medium Cancel Combo
     - [中埋炸彈 Combo](./vega-special-move/vega-214p.md#中埋炸彈-combo)/[OD埋炸彈 Combo](./vega-special-move/vega-214p.md#od埋炸彈-combo)
     - [中Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#中psycho-crusher-combo)/[OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#od-psycho-crusher-combo)
     - [中剪刀腳 Combo](./vega-special-move/vega-special-move.md#中剪刀腳-combo)/[OD剪刀腳 Combo](./vega-special-move/vega-special-move.md#od剪刀腳-combo)
+    - CDR + [DR 5MP Combo](#dr-5mp-combo)
 - ### Light Cancel Combo
     - [弱埋炸彈 Combo](./vega-special-move/vega-214p.md#弱埋炸彈-combo)/[OD埋炸彈 Combo](./vega-special-move/vega-214p.md#od埋炸彈-combo)
     - [弱Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#弱psycho-crusher-combo)
@@ -130,13 +142,16 @@
     - 帶炸彈：[帶炸彈 前投げ](#帶炸彈-前投げ)
 - ### 5MP OKI (6F~9F)
     - [5MP Combo](#5mp-combo)
-- ### 5HK OKI (10F~13F)
-    - [5HK Combo](#5hk-combo)
+- ### 4HK OKI (10F)
+    - [4HK Combo](#4hk-oki-10f13f)
+- ### 4HK 重ね (11F~12F)
+    - 4HK + [2MP Combo](#2mp-combo)
+    - ガード(4HK) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### 5HP OKI (16F~19F)
     - [5HP Combo](#5hp-combo)
 - ### 20F OKI (20F/21F)
     - Corner：消費(2LK) + [5F打摔擇](#5f打摔擇-4f5f)
-- ### 6HP 重ね (22F)
+- ### 6HP 重ね (22F/23F)
     - 6HP + [5LP Combo](#5lp-combo)
 - ### 24F OKI
     - 消費(前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
@@ -148,15 +163,18 @@
     - 消費(5MP) + [3F打摔擇](#3f打摔擇-2f3f)
     - 消費(前ステ) + [5MP OKI](#5mp-oki-6f9f)
 - ### 30F OKI (29F/30F)
-    - 消費(前ステ) + [5HK OKI](#5hk-oki-10f13f)
-- ### 35F OKI
+    - 消費(前ステ) + [4HK OKI](#4hk-oki-10f)
+- ### 35F OKI (35F/36F)
     - 消費(前ステ) + [5HP OKI](#5hp-oki-16f19f)
 - ### 37F OKI
     - 消費(前ステ) + [5HP OKI](#5hp-oki-16f19f)
-    - Corner：消費(5LK) + [6HP 重ね](#6hp-重ね-22f)
+    - Corner：消費(5LK) + [6HP 重ね](#6hp-重ね-22f23f)
 - ### 42F OKI
     - 安全飛び
     - 消費(前ステ + 前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
+- ### 31F OKI
+    - 消費(前ステ) + [4HK 重ね](#4hk-重ね-11f12f)
+    - [DR 6HP Combo](#dr-6hp-combo)
 - ### 帶炸彈 Corner OD踩頭 OKI (31F)
     - OD Shadowrise-踩頭
     - 連ガ(OD Shadowrise-踩頭 + 2MP) + [帶炸彈 中埋炸彈 Combo](./vega-special-move/vega-214p.md#帶炸彈-中埋炸彈-combo)/[帶炸彈 OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#帶炸彈-od-psycho-crusher-combo)
@@ -166,4 +184,5 @@
     - Corner：前歩き + [帶炸彈 前投げ](#帶炸彈-前投げ)
 
 # todo
+- ### [Year4対応！ベガの厳選18コンボとセットプレイ集](https://youtu.be/VJszLSj6Ykc)
 - ### https://steamcommunity.com/sharedfiles/filedetails/?id=3278075787

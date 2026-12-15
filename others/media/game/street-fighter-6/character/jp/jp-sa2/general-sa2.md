@@ -40,9 +40,16 @@
 - sa2 + (4MP + 強裂縫 + 弱地刺) + 2HP + 消費(CDR + delay(等DR換邊) + 2MK) + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/[2HP Reset](../jp-heavy-attack-combo/jp-hp-combo.md#2hp-reset)
     - 裂縫ガード：sa2 + (4MP + 強裂縫 + 弱地刺) + 2HP + 消費(CDR + delay(等DR換邊) + 2MK) + [強TC Combo](../jp.md#強tc-combo)
 
+# Midscreen 中裂縫F式 SA2 Reset
+- SA2 + (5MK + 中裂縫) + 前ステ*2 + (9 + [F式](../jp.md#f式)) + [中裂縫F式 中下弾擇](#中裂縫f式-中下弾擇)/[中裂縫F式 DIコマ投げ Reset](#中裂縫f式-diコマ投げ-reset)
+- ### 中裂縫F式 中下弾擇
+    - OD裂縫(弱強) + 2MP + Reset(中弾/強弾) + 前ステ*2 + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)(214HP)/[2HP Reset](../jp-heavy-attack-combo/jp-hp-combo.md#2hp-reset)
+    - OD裂縫(弱強) + 2MP + ガード(中弾/強弾) + 前ステ*2 + [強TC Combo](../jp.md#強tc-combo)
+- ### 中裂縫F式 DIコマ投げ Reset
+    - (前歩き + 2LP) + Reset(DI/コマ投げ)
+
 # DI コマ投げ SA2 Reset
-- SA2 + (5MK + 弱裂縫) + 前ステ*2 + (9 + [F式](../jp.md#f式)) + (前ステ + 2LP) + Reset(DI/コマ投げ)
-- SA2 + (5MK + 5LP + 弱裂縫) + 9 + (5HP + 中弾 + 5LK) + Reset(DI/コマ投げ)
+- SA2 + (5MK + 5LP + 弱裂縫) + 9 + (5HP + 中弾) + (前ステ + 5LK) + Reset(DI/コマ投げ)
 - ### Midscreen DI コマ投げ SA2 Reset
     - SA2 + (5MK + 強裂縫) + [強TC擇 Reset](../jp-special-move/jp-departure/jp-departure-mix-up.md#強tc擇-reset)
     - SA2 + (5MK + 弱裂縫) + (前ステ*2 + 9 + [F式](../jp.md#f式)) + (前ステ + 前歩き + 2LP) + Reset(DI/コマ投げ)
@@ -63,6 +70,8 @@
         - SA2 + (5MK*2 + 2MK + 弱裂縫) + [Midscreen 裂縫 Shimmy (バクステ)](../shimmy.md#midscreen-裂縫-shimmy-バクステ)
 
 # Midscreen 弱風神 SA2 Reset
+- SA2 + (5MK + 弱風神 + OD裂縫(弱強)) + 消費(2LP) + 2HP + [弱風神 左右擇](#弱風神-左右擇)/[弱風神 前跳擇](#弱風神-前跳擇)/[弱風神 中下弾擇](#弱風神-中下弾擇)
+- SA2 + (5MK + 弱風神 + OD裂縫(弱中)) + 消費(2LP) + 2HP + [弱風神 左右擇](#弱風神-左右擇)/[弱風神 前跳擇](#弱風神-前跳擇)/[弱風神 DR Switch 擇](#弱風神-dr-switch-擇)
 - ### 弱風神 SA2擇
     - #### 弱風神 左右擇
         - 裂縫傳送(弱)
@@ -85,8 +94,6 @@
         - 裂縫ガード
             - Switch 傳送擇：CDR + delay(等DR換邊) + 裂縫傳送 + [JLK Combo](../jp.md#jlk-combo)/[投げ](../jp.md#投げ)/Reset(DI/コマ投げ)
             - Switch 中下擇：CDR + delay(等DR換邊) + 6MK/2MK + [6HK Air Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#6hk-air-combo)
-- SA2 + (5MK + 弱風神 + OD裂縫(弱強)) + 消費(2LP) + 2HP + [弱風神 左右擇](#弱風神-左右擇)/[弱風神 前跳擇](#弱風神-前跳擇)/[弱風神 中下弾擇](#弱風神-中下弾擇)
-- SA2 + (5MK + 弱風神 + OD裂縫(弱中)) + 消費(2LP) + 2HP + [弱風神 左右擇](#弱風神-左右擇)/[弱風神 前跳擇](#弱風神-前跳擇)/[弱風神 DR Switch 擇](#弱風神-dr-switch-擇)
 
 # Corner OD裂縫 SA2 Reset
 - SA2 + (2MK + 5HP + 裂縫) + (前ステ + 5HP + 地刺) + [Corner OD裂縫 Air Reset](../jp-special-move/jp-departure/jp-od-departure-air-combo.md#corner-od裂縫-air-reset)(without first delay)
@@ -114,13 +121,13 @@
     - SA2 + (5MK + 強裂縫) + 2HK + 前ステ + Reset(2MK) + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/(delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
     - SA2 + (5MK + 強裂縫) + 2HK + 前ステ + ガード(2MK) + [強TC Combo](../jp.md#強tc-combo)
 - ### OD裂縫2MK SA2 Reset
-    - ### Midscreen OD裂縫2MK SA2 Reset
+    - #### Midscreen OD裂縫2MK SA2 Reset
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + Reset(2MK) + (バクステ + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/[2HP Reset](../jp-heavy-attack-combo/jp-hp-combo.md#2hp-reset))
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + ガード(2MK) + (バクステ + [強TC Combo](../jp.md#強tc-combo))
-    - ### C-Switch OD裂縫2MK SA2 Reset
+    - #### C-Switch OD裂縫2MK SA2 Reset
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + Reset(2MK) + (前ステ + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/[2HP Reset](../jp-heavy-attack-combo/jp-hp-combo.md#2hp-reset))
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + ガード(2MK) + (前ステ + [強TC Combo](../jp.md#強tc-combo))
-    - ### Corner OD裂縫2MK SA2 Reset
+    - #### Corner OD裂縫2MK SA2 Reset
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + Reset(2MK) + (前ステ + delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
         - SA2 + (2MK + OD裂縫(中強)) + (前ステ + 2LP) + ガード(2MK) + (前ステ + [強TC Combo](../jp.md#強tc-combo))
 - ### 5LP弱裂縫2MK SA2 Reset
@@ -128,19 +135,19 @@
 
 # 2HK SA2 Reset
 - SA2 + (2MK + 5HP*2) + OD裂縫(弱強) + 2HK + [2HK 傳送擇](#2hk-傳送擇)/[2HK 中下弾擇](#2hk-中下弾擇)
-    - ### 2HK 傳送擇
-        - #### 裂縫傳送(中)：その場受け身/Corner
+    - #### 2HK 傳送擇
+        - 裂縫傳送(中)：その場受け身/Corner
             - Midscreen：裂縫傳送(中) + JMK + [Mid-far Midscreen 裂縫引爆 Combo](../jp-special-move/jp-departure/jp-departure-shadow.md#mid-far-midscreen-裂縫引爆-combo)
             - Corner：裂縫傳送(中) + JMK + (delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
             - 裂縫ガード：裂縫傳送(中) + JMK + [Heavy Attack Combo](../jp.md#heavy-attack-combo)
             - 裂縫傳送(中) + ガード(JMK) + [2MP Combo](../jp.md#2mp-combo)/(delay + [投げ](../jp.md#投げ))
-        - #### 裂縫傳送(弱)：後方受け身/Corner
+        - 裂縫傳送(弱)：後方受け身/Corner
             - Midscreen：裂縫傳送(弱) + JMK + [Mid-close Midscreen 裂縫引爆 Combo](../jp-special-move/jp-departure/jp-departure-shadow.md#mid-close-midscreen-裂縫引爆-combo)
             - Corner
                 - 裂縫傳送(弱) + JMK + delay(等裂縫引爆) + [Close Corner 裂縫引爆 Combo](../jp-special-move/jp-departure/jp-departure-shadow.md#close-corner-裂縫引爆-combo)
                 - 裂縫傳送(弱) + JMK + 2MP + Reset(DI)
             - 裂縫傳送(弱) + ガード(JMK) + [強TC Combo](../jp.md#強tc-combo)/(delay + [投げ](../jp.md#投げ))
-    - ### 2HK 中下弾擇
+    - #### 2HK 中下弾擇
         - Reset(中弾/強弾) + [強風神 Combo](../jp-special-move/jp-stribog.md#強風神-combo)/(delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
         - ガード(中弾/強弾) + [強TC Combo](../jp.md#強tc-combo)
 - ### Corner 2HK SA2 Reset

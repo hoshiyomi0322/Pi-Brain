@@ -18,7 +18,8 @@
     - Corner：OD剪刀腳 + [Corner 6HP Air Combo](../vega.md#corner-6hp-air-combo)
 
 # OD剪刀腳 Air Combo
-- OD剪刀腳 + [Psycho-crusher Air Combo](vega-psycho-crusher.md#psycho-crusher-air-combo)
+- OD剪刀腳 + [強埋炸彈 Highest-Air Combo](vega-214p.md#強埋炸彈-highest-air-combo)/[Psycho-crusher Air Combo](vega-psycho-crusher.md#psycho-crusher-air-combo)
+- OD剪刀腳 + (delay + [OD埋炸彈 High-Air Combo](vega-214p.md#od埋炸彈-high-air-combo))
 - OD剪刀腳 + [5HP Air Combo](../vega.md#5hp-air-combo)
 - OD剪刀腳 + [6HP High-Air Combo](../vega.md#6hp-high-air-combo)
 
@@ -46,3 +47,7 @@
 - ### Shadowrise-踩頭 Combo
     - Shadowrise-踩頭派生/Shadowrise-踩頭前派生 + [5MP Combo](../vega.md#5mp-combo)
     - ガード(Shadowrise-踩頭派生/Shadowrise-踩頭前派生) + [5F打摔擇](../vega.md#5f打摔擇-4f5f)
+
+# Shadowrise-踩頭delay派生 Combo
+- 強Shadowrise-踩頭delay派生 + [弱埋炸彈 Combo](vega-214p.md#弱埋炸彈-combo)
+- Switch：強Shadowrise-踩頭delay前派生 + [弱埋炸彈 Combo](vega-214p.md#弱埋炸彈-combo)
