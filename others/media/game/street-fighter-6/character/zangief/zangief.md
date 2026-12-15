@@ -36,6 +36,9 @@
 # SA2 Combo
 - 旋轉SA2 + 前ステ + [3MP High-Air Combo](#3mp-high-air-combo)
 - 旋轉SA2 + [DR 6MK High-Air Combo](#dr-6mk-high-air-combo)
+- #### Midscreen 前旋風手 Reset
+    - その場受け身/Corner：旋轉SA2 + (DR + 6MK) + (3MP + 前旋風手) + 消費(6MK) + [俄式背摔 Combo](#俄式背摔-combo)/[8F打摔擇](#8f打摔擇-6f9f)
+    - 後方受け身：旋轉SA2 + (DR + 6MK) + (3MP + 前旋風手) + 消費(6MK) + [西伯利亞 Combo](#西伯利亞-combo)
 - ### Corner SA2 Combo
     - 旋轉SA2 + (前歩き + [J8HP Air Combo](#j8hp-air-combo))
     - 旋轉SA2 + (DR + 5HK) + [3MP High-Air Combo](#3mp-high-air-combo)
@@ -71,27 +74,18 @@
 - ### 3MP Combo
     - 3MP + [Medium Cancel Combo](#medium-cancel-combo)
 - ### 3MP Air Combo
-    - 3MP + SA1/[SA2 Air Combo](#sa2-air-combo)
-    - 3MP + 消費(9) + [5F打摔擇](#5f打摔擇-3f5f)
+    - 3MP + [48F OKI](#48f-oki-48f49f)/SA1/[SA2 Air Combo](#sa2-air-combo)
     - (3MP + 旋風手) + [28F DR 6MK 重ね](#28f-dr-6mk-重ね-28f29f)
     - #### Corner 3MP Air Combo
         - [3MP Air Combo](#3mp-air-combo)
         - (3MP + OD旋風手) + (delay + 9 + OD Air-コマ投げ)
-        - (3MP + OD旋風手) + [51F OKI](#51f-oki)
-        - (3MP + OD旋風手) + 消費(9 + JLP/JMP/JHP/JLK/JMK/JHK) + [5F打摔擇](#5f打摔擇-3f5f)
-        - (3MP + OD旋風手) + 消費(9/5HP) + [8F打摔擇](#8f打摔擇-6f9f)
-        - (3MP + OD旋風手) + 消費(6HP) + [16F OKI](#16f-oki-16f17f)
-        - (3MP + OD旋風手) + 消費(2MP) + [DI OKI](#di-oki-25f26f)
-        - (3MP + OD旋風手) + 消費(2HP/6HK) + SA3
+        - (3MP + OD旋風手) + [52F OKI](#52f-oki-51f52f)
 - ### 3MP High-Air Combo
     - 9 + Air-コマ投げ/OD Air-コマ投げ
+    - 3MP + (delay + 9 + OD Air-コマ投げ)
     - (3MP + 旋風手) + [DR 6HK 重ね](#dr-6hk-重ね-38f)
     - (3MP + OD旋風手) + [SA2 Air Combo](#sa2-air-combo)
-    - (3MP + OD旋風手) + 消費(9 + Air-コマ投げ) + [5F打摔擇](#5f打摔擇-3f5f)
-    - 3MP + SA1
-    - 3MP + (delay + 9 + OD Air-コマ投げ)
-    - 3MP + [51F OKI](#51f-oki)
-    - 3MP + 消費(9) + [8F打摔擇](#8f打摔擇-6f9f)
+    - 3MP + [52F OKI](#52f-oki-51f52f)/SA1
 - ### 6MK Combo
     - 6MK + [5F打摔擇](#5f打摔擇-3f5f)
 - ### DR 6MK Air Combo
@@ -224,12 +218,6 @@
     - 前ステ + [5F打摔擇](#5f打摔擇-3f5f)
 - ### 16F OKI (16F/17F)
     - [6HP Combo](#6hp-combo)
-    - #### Midscreen 前旋風手 Reset
-        - その場受け身/Corner：(SA2 + 手) + (DR + 6MK) + (3MP + 前旋風手) + 消費(6MK) + [俄式背摔 Combo](#俄式背摔-combo)/[8F打摔擇](#8f打摔擇-6f9f)
-        - 後方受け身：(SA2 + 手) + (DR + 6MK) + (3MP + 前旋風手) + 消費(6MK) + [西伯利亞 Combo](#西伯利亞-combo)
-- ### 51F OKI
-    - 消費(5HP) + [8F打摔擇](#8f打摔擇-6f9f)
-    - その場受け身/Corner：消費(delay + 9 + Air-コマ投げ) + [5F打摔擇](#5f打摔擇-3f5f)
 - ### 6HK 重ね (26F/27F)
     - 6HK
 - ### DR 6MK 重ね (26F~29F)
@@ -256,6 +244,19 @@
     - Corner
         - 消費(6MK) + [5F打摔擇](#5f打摔擇-3f5f)
         - 消費(5MP) + [8F打摔擇](#8f打摔擇-6f9f)
+- ### 48F OKI (48F/49F)
+    - 消費(9) + [5F打摔擇](#5f打摔擇-3f5f)
+    - 消費(DR + 6MK) + [5F打摔擇](#5f打摔擇-3f5f)
+- ### 52F OKI (51F/52F)
+    - 消費(9 + JLP/JMP/JHP/JLK/JMK/JHK) + [5F打摔擇](#5f打摔擇-3f5f)
+    - 消費(9/5HP) + [8F打摔擇](#8f打摔擇-6f9f)
+    - 消費(5HP) + [8F打摔擇](#8f打摔擇-6f9f)
+    - 消費(DR + 6MK) + [8F打摔擇](#8f打摔擇-6f9f)
+    - 消費(2HP/6HK) + SA3
+    - 消費(2MP) + [DI OKI](#di-oki-25f26f)
+    - その場受け身/Corner
+        - 消費(9 + Air-コマ投げ) + [5F打摔擇](#5f打摔擇-3f5f)
+        - 消費(6HP) + [16F OKI](#16f-oki-16f17f)
 
 # 生ラッシュ Combo
 - DR + [5LK Combo](#5lk-combo)/[コマ投げ Combo](#コマ投げ-combo)

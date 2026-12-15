@@ -26,7 +26,7 @@
 
 # Heavy Attack Combo
 - ### 5HP Combo
-    - 5HP + [2LP Combo](#2lp-combo)
+    - 5HP + [5LP Combo](#5lp-combo)
     - ガード(5HP) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### 5HP Air Combo
     - 5HP + SA1/SA2/SA3
@@ -137,7 +137,7 @@
 - ### 20F OKI (20F/21F)
     - Corner：消費(2LK) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### 6HP 重ね (22F)
-    - 6HP + [2LP Combo](#2lp-combo)
+    - 6HP + [5LP Combo](#5lp-combo)
 - ### 24F OKI
     - 消費(前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
     - DI

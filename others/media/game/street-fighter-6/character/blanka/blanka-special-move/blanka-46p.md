@@ -9,6 +9,8 @@
             - ガード(中前翻滾) + 翻滾Cancel(3P + 3P) + [4MK OKI](../blanka.md#4mk-oki-6f7f)
 - ### 強前翻滾 Combo
     - 強前翻滾 + [SA3 Combo](../blanka.md#sa3-combo)
+    - ### 帶電 強前翻滾 Combo
+        - Corner：強前翻滾 + 翻滾Cancel(6P + 9P + 9P) + [62F OKI](../blanka.md#62f-oki-61f62f)
     - その場受け身/Corner：強前翻滾 + [ODコマ投げ OKI](../blanka.md#odコマ投げ-oki-29f31f)
 - ### OD前翻滾 Combo
     - OD前翻滾 + [中昇竜 Air Combo](blanka-28p.md#中昇竜-air-combo)/[OD昇竜 Air Combo](blanka-28p.md#od昇竜-air-combo)/[DR 5HP Air Combo](../blanka.md#dr-5hp-air-combo)

@@ -20,15 +20,19 @@
 # 酔拳 Combo
 - ### 弱酔拳 Combo
     - 弱醉拳二派生 + [SA3 Combo](jamie.md#sa3-combo)/[31F OKI](jamie.md#31f-oki-31f32f)
+    - 弱醉拳派生 + [コマ投げ Combo](#コマ投げ-combo-1)/[ODコマ投げ Combo](#odコマ投げ-combo)
     - 弱醉腳二派生
 - ### 中酔拳 Combo
     - 中醉拳二派生 + [SA3 Combo](jamie.md#sa3-combo)/[31F OKI](jamie.md#31f-oki-31f32f)
+    - 中醉拳派生 + [コマ投げ Combo](#コマ投げ-combo-1)/[ODコマ投げ Combo](#odコマ投げ-combo)
     - 中醉腳二派生
 - ### 強酔拳 Combo
     - 強醉拳二派生 + [SA3 Combo](jamie.md#sa3-combo)/[31F OKI](jamie.md#31f-oki-31f32f)
+    - 強醉拳派生 + [コマ投げ Combo](#コマ投げ-combo-1)/[ODコマ投げ Combo](#odコマ投げ-combo)
     - 強醉腳二派生
 - ### OD酔拳 Combo
     - OD醉拳二派生 + [SA3 Combo](jamie.md#sa3-combo)/[34F OKI](jamie.md#34f-oki-33f34f)
+    - OD醉拳派生 + [コマ投げ Combo](#コマ投げ-combo-1)/[ODコマ投げ Combo](#odコマ投げ-combo)
     - OD醉腳二派生 + [3F打摔擇](jamie.md#3f打摔擇-2f3f)
 
 # 強酔拳 Air Combo

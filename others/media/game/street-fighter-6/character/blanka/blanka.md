@@ -32,6 +32,9 @@
 - ### [構え-attack Combo](./blanka-special-move/blanka-stance.md)
 
 # SA Combo
+- ### SA2 Combo
+    - #### SA2-5HP Combo
+        - SA2 + (5HP + [帶電 強前翻滾 Combo](./blanka-special-move/blanka-46p.md#帶電-強前翻滾-combo)/[帶電 中昇竜 Combo](./blanka-special-move/blanka-28p.md#帶電-中昇竜-combo))
 - ### SA3 Combo
     - SA3 + [50F OKI](#50f-oki)
 
@@ -64,10 +67,12 @@
 # Medium Attack Combo
 - ### 2MP Combo
     - 2MP + [Medium Cancel Combo](#medium-cancel-combo)
+- ### 5MP Combo
+    - 5MP + [SA2-5HP Combo](#sa2-5hp-combo)
 - ### 5MK Combo
-    - 5MK + [Medium Cancel Combo](#medium-cancel-combo)
+    - 5MK + [Medium Cancel Combo](#medium-cancel-combo)/[SA2-5HP Combo](#sa2-5hp-combo)
 - ### 2MK Combo
-    - 2MK + [Medium Cancel Combo](#medium-cancel-combo)
+    - 2MK + [Heavy Cancel Combo](#heavy-cancel-combo)
 - ### 4MK Combo
     - 4MK + [2MK Combo](#2mk-combo)/[5MK Combo](#5mk-combo)
     - 4MK + [Heavy Cancel Combo](#heavy-cancel-combo)
@@ -133,6 +138,8 @@
 - ### Heavy Cancel Combo
     - [Medium Cancel Combo](#medium-cancel-combo)
     - [前翻滾 Combo](./blanka-special-move/blanka-46p.md#前翻滾-combo)
+    - [SA2-5HP Combo](#sa2-5hp-combo)
+    - 帶電：[帶電 強前翻滾 Combo](./blanka-special-move/blanka-46p.md#帶電-強前翻滾-combo)/[帶電 中昇竜 Combo](./blanka-special-move/blanka-28p.md#帶電-中昇竜-combo)
     - #### ガード後 Heavy Cancel Combo
         - 連ガ：DR + [5HP Combo](#5hp-combo)
         - [ガード後 Medium Cancel Combo](#ガード後-medium-cancel-combo)
@@ -141,7 +148,7 @@
     - [中前翻滾 Combo](./blanka-special-move/blanka-46p.md#中前翻滾-combo)/[OD前翻滾 Combo](./blanka-special-move/blanka-46p.md#od前翻滾-combo)
     - [Close OD後翻滾 Combo](./blanka-special-move/blanka-624k.md#close-od後翻滾-combo)
     - CDR + [DR 5HK Combo](#dr-5hk-combo)
-    - 帶電：[帶電 中前翻滾 Combo](./blanka-special-move/blanka-46p.md#帶電-中前翻滾-combo)
+    - 帶電：[帶電 中前翻滾 Combo](./blanka-special-move/blanka-46p.md#帶電-中前翻滾-combo)/[帶電 中昇竜 Combo](./blanka-special-move/blanka-28p.md#帶電-中昇竜-combo)
     - #### ガード後 Medium Cancel Combo
         - 連ガ
             - [放電 Combo](./blanka-special-move/blanka-214p.md#放電-combo)/[OD放電 Combo](./blanka-special-move/blanka-214p.md#od放電-combo)
@@ -319,17 +326,24 @@
     - 消費(5HK) + [DI OKI](#di-oki-25f26f)
     - Corner：[Corner 溜め放電 OKI](#corner-溜め放電-oki-24f60f)
 - ### 60F OKI
+    - 帶電：[Corner 帶電 防凹炸彈 OKI](#corner-帶電-防凹炸彈-oki-60f64f)
     - 弱放炸彈 + [10F 5HK 重ね](#10f-5hk-重ね-10f14f)
     - 消費(前ステ) + [41F OKI](#41f-oki)
     - Corner：[Corner 溜め放電 OKI](#corner-溜め放電-oki-24f60f)
 - ### 62F OKI (61F/62F)
+    - 帶電：[Corner 帶電 防凹炸彈 OKI](#corner-帶電-防凹炸彈-oki-60f64f)
     - 弱放炸彈 + [10F 5HK 重ね](#10f-5hk-重ね-10f14f)
     - 消費(前ステ) + [42F OKI](#42f-oki)
     - Corner：[Corner 溜め放電 OKI](#corner-溜め放電-oki-24f60f)
 - ### 64 OKI
+    - 帶電：[Corner 帶電 防凹炸彈 OKI](#corner-帶電-防凹炸彈-oki-60f64f)
     - 消費(前hop) + [37F OKI](#37f-oki)
     - 消費(中前翻滾) + [24F OKI](#24f-oki-23f24f)
     - 消費(弱前翻滾) + [弱コマ投げ OKI](#弱コマ投げ-oki-33f36f)
+- ### Corner 帶電 防凹炸彈 OKI (60F~64F)
+    - 弱放炸彈 + (強昇竜 + 翻滾Cancel(2P) + 強昇竜 + delay + 翻滾Cancel(3P)) + [ODコマ投げ Combo](./blanka-special-move/blanka-special-move.md#odコマ投げ-combo)/[帶電 OD昇竜 Air Combo](./blanka-special-move/blanka-28p.md#帶電-od昇竜-air-combo)/(delay + SA1)
+    - 弱放炸彈 + (強昇竜 + 翻滾Cancel(2P)) + (delay + OD後翻滾) + (delay + [帶電 OD昇竜 Air Combo](./blanka-special-move/blanka-28p.md#帶電-od昇竜-air-combo)/SA1)
+    - 弱放炸彈 + ガード(強昇竜 + 翻滾Cancel(2P)) + [5HP Combo](#5hp-combo)
 
 # 対空
 - [昇竜 Combo](./blanka-special-move/blanka-28p.md#昇竜-combo)

@@ -52,7 +52,7 @@
     - Corner：強埋炸彈(帶炸彈) + [弱埋炸彈 Air Combo](#弱埋炸彈-air-combo)
     - ガード(強埋炸彈(帶炸彈)) + [帶炸彈 埋炸彈 ガード後 Combo](#帶炸彈-埋炸彈-ガード後-combo)
 - ### 帶炸彈 OD埋炸彈 combo
-    - OD埋炸彈(帶炸彈) + [中Psycho-crusher Air Combo](vega-psycho-crusher.md#中psycho-crusher-air-combo)/[OD Psycho-crusher Air Combo](vega-psycho-crusher.md#od-psycho-crusher-air-combo)
+    - OD埋炸彈(帶炸彈) + [中Psycho-crusher Air Combo](vega-psycho-crusher.md#中psycho-crusher-air-combo)/[OD Psycho-crusher Air Combo](vega-psycho-crusher.md#od-psycho-crusher-air-combo)/SA1/SA2
     - OD埋炸彈(帶炸彈) + [OD剪刀腳 High-Air Combo](vega-special-move.md#od剪刀腳-high-air-combo)
     - OD埋炸彈(帶炸彈) + (DR + delay + [DR 5MP Air Combo](../vega.md#dr-5mp-air-combo))
     - Corner

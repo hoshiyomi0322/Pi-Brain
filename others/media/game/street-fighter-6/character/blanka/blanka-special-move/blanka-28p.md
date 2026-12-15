@@ -6,9 +6,8 @@
     - #### 帶電 中昇竜 Combo
         - 中昇竜 + 翻滾Cancel(6P + 8P + 8P) + [58F OKI](../blanka.md#58f-oki-58f59f)
         - Corner
-            - 中昇竜 + 翻滾Cancel(2P) + [ODコマ投げ Combo](blanka-special-move.md#odコマ投げ-combo)
-            - 中昇竜 + 翻滾Cancel(2P) + (delay + [帶電 OD昇竜 Air Combo](blanka-28p.md#帶電-od昇竜-air-combo)/SA1)
-            - 中昇竜 + 翻滾Cancel(2P) + (delay + OD後翻滾) + (delay + [帶電 OD昇竜 Air Combo](blanka-28p.md#帶電-od昇竜-air-combo)/SA1)
+            - (中昇竜 + 翻滾Cancel(3P) + 中昇竜 + delay + 翻滾Cancel(3P)) + [ODコマ投げ Combo](blanka-special-move.md#odコマ投げ-combo)/[帶電 OD昇竜 Air Combo](blanka-28p.md#帶電-od昇竜-air-combo)/(delay + SA1)
+            - (中昇竜 + 翻滾Cancel(2P)) + (delay + OD後翻滾) + (delay + [帶電 OD昇竜 Air Combo](blanka-28p.md#帶電-od昇竜-air-combo)/SA1)
 - ### 強昇竜 Combo
     - 強昇竜 + [42F OKI](../blanka.md#42f-oki)
     - #### 帶電 強昇竜 Combo
