@@ -28,4 +28,9 @@
 # Volatile, Non-Volatile
 - ### [Volatile Memory](volatile-memory.md)
 - ### [Non-Volatile Memory (NVM)](./non-volatile-memory/non-volatile-memory.md)
-
+    - #### [Non-Volatile RAM (NVRAM)](./non-volatile-memory/non-volatile-memory.md#non-volatile-ram-nvram)
+    - #### [Read Only Memory (ROM)](./non-volatile-memory/non-volatile-memory.md#read-only-memory-rom)
+    - #### [Solid-State Storage](./non-volatile-memory/non-volatile-memory.md#solid-state-storage)
+    - #### [Magnetic Storage](./non-volatile-memory/magnetic-storage.md)
+    - #### [Disk Storage](./non-volatile-memory/non-volatile-memory.md#disk-storage)
+    - #### [3D XPoint](./non-volatile-memory/non-volatile-memory.md#3d-xpoint)

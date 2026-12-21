@@ -22,6 +22,10 @@
 |`Ctrl + Shift + V`|Paste selected item in terminal|
 |`Ctrl + L`|Clear the terminal screen|
 |`↑/↓`|Navigate through command history (previous/next command)|
+|`←/→`|Move the cursor left/right by one character|
+|`Ctrl + ←/→`|Move the cursor left/right by one word|
+|`Tab`|Autocomplete command, file, or directory name|
+|`Shift + Tab`|Cycle backward through autocomplete suggestions|
 
 # Command Format
 |Notation Syntax|Definition|Example|

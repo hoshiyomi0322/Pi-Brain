@@ -2,6 +2,10 @@
 |Shortcuts|Function|
 |:---:|:---:|
 |`Ctrl + R`|Search the command history as you type|
+|`Ctrl + U/K`|Cut text from the cursor to the beginning (U) or end (K) of the line|
+|`Ctrl + W`|Cut the word before the cursor|
+|`Ctrl + Y`|Paste the most recently cut text (Yank)|
+
 - ### [CLI Shortcuts](../cli.md#cli-shortcuts)
 
 # Operator

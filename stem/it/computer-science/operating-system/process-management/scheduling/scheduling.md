@@ -20,8 +20,8 @@
 - ### Dispatch Latency
 
 # [CPU Scheduling](cpu-scheduling.md)
-- ### [First Come, First Serve scheduling (FCFS)](cpu-scheduling.md#first-come-first-serve-scheduling-fcfs)
-- ### [Shortest Job First scheduling (SJF)](cpu-scheduling.md#shortest-job-first-scheduling-sjf)
+- ### [First-Come, First-Served scheduling (FCFS)](cpu-scheduling.md#fcfs)
+- ### [Shortest Job First scheduling (SJF)](cpu-scheduling.md#sjf)
 - ### [Round-Robin scheduling (RR)](cpu-scheduling.md#round-robin-scheduling-rr)
 - ### [Priority scheduling](cpu-scheduling.md#priority-scheduling)
 - ### [Multilevel Queue scheduling](cpu-scheduling.md#multilevel-queue-scheduling)

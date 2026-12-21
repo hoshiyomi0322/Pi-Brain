@@ -40,12 +40,6 @@
     |**Vertex**|Elements of a single set $A$<br>$\left( A=\set{a_1 ,~ \cdots ,~ a_m} \right)$|Partitioned into two disjoint sets $A$ (up) and $B$ (down)<br>$\left( A=\set{a_1 ,~ \cdots ,~ a_m},~B=\set{b_1 ,~ \cdots ,~ b_n} \right)$|
     |**Edge**|Directed edge from $a_i$ to $a_j$ for $(a_i,~a_j) \in R$|Directed edge from $a_i$ to $b_j$ for $(a_i,~b_j) \in R$|
     |**[Self-loops (Loop)](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop)**|Represent $(a_i,~a_i) \in R$|None (edges only go from $A$ to $B$)|
-    - #### Vertex
-        - Represents each element in the set(s) ($A$, or partitioned into two disjoint sets $A$ and $B$)
-        - Directed Bipartite Graph：Represents each element in the set(s)
-    - #### Edge
-        - A directed edge (arc) from $x$ to $y$ represents an ordered pair $(x,~y) \in R$
-        - ：$(x,~x)$ only occur in a Directed Graph when $R \subseteq A \times A$
 - ### Example
     - $A=\set{x,~y},~B=\set{1,~2,~3}$
     - **Set of Ordered Pairs**

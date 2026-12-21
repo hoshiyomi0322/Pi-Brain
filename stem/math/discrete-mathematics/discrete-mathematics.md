@@ -9,7 +9,7 @@
 # [Set Theory](./set-theory/set-theory.md)
 - ### [Sequence](./set-theory/sequence.md)
 - ### [Family of Sets](./set-theory/family-of-sets.md)
-- ### [Binary Relation](binary-relation.md)
+- ### [Binary Relation](./set-theory/binary-relation.md)
 
 # Combinatorics
 - ### [Combinatorics](./combinatorics/combinatorics.md)

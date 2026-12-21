@@ -22,5 +22,6 @@
 - ### [Floppy Disk](magnetic-storage.md#floppy-disk)
 - ### [Optical Disc](optical-disc.md)
 - ### [Redundant Array of Independent Disks (RAID)](raid.md)
+- ### [Disk Scheduling Algorithms](disk-scheduling-algorithms.md)
 
 # 3D XPoint
