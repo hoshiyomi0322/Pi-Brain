@@ -70,10 +70,12 @@
     - 相打ち(2MP) + [2MP Combo](#2mp-combo)
 - ### 2MK Combo
     - 2MK + [Medium Cancel Combo](#medium-cancel-combo)
+- ### DR 2MP Combo
+    - (DR + 2MP) + [5MP Combo](#5mp-combo)
 - ### DR 5MP Combo
     - (DR + 5MP) + [2HP Combo](#2hp-combo)
 - ### DR 5MP Air Combo
-    - (DR + 5MP + 6HP) + [埋炸彈 Air Combo](./vega-special-move/vega-214p.md#埋炸彈-air-combo)/SA1
+    - (DR + 5MP + 6HP) + [埋炸彈 Air Combo](./vega-special-move/vega-214p.md#埋炸彈-air-combo)/[Close 3HK Combo](#close-3hk-combo)/SA1
 - ### DR 2MK Combo
     - (DR + 2MK) + [埋炸彈 Combo](./vega-special-move/vega-214p.md)/[剪刀腳 Combo](./vega-special-move/vega-special-move.md#剪刀腳-combo)
 
@@ -89,12 +91,30 @@
 - ### JMP Air Combo
     - (JMP + delay + JMP) + (強埋炸彈 + SA3)
     - (JMP + delay + JMP) + (中Psycho-crusher + SA3)
+    - (JMP + delay + JMP) + [5HP Air Combo](#5hp-air-combo)
+    - Corner：(JMP + delay + JMP) + [Corner 6HP Air Combo](#corner-6hp-air-combo)
 
 # Counter Combo
 - [剪刀腳 Counter Combo](./vega-special-move/vega-special-move.md#剪刀腳-counter-combo)
 
 # PC Combo
-- 5HK(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo))
+- ### Light Attack PC Combo
+    - ガード後可以 Light Attack PC：[4F PC](../../street-fighter-6.md#4f-pc)
+    - 5LP(PC)/2LP(PC) + [5MP Combo](#5mp-combo)
+- ### Medium Attack PC Combo
+    - ガード後可以Medium Attack PC：[6F PC](../../street-fighter-6.md#6f-pc)、[8F PC](../../street-fighter-6.md#8f-pc)
+    - 2MP(PC) + [2MP Combo](#2mp-combo)
+- ### Heavy Attack PC Combo
+    - 5HK(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo))
+    - 5HP(PC) + [DR 2MP Combo](#dr-2mp-combo)
+    - ### 2HP PC Combo
+        - 2HP(PC) + delay(cancel) + [強埋炸彈 Combo](./vega-special-move/vega-214p.md#強埋炸彈-combo)/[中Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#中psycho-crusher-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)/[DR 5MP Air Combo](#dr-5mp-air-combo)
+        - 2HP(PC) + [5HP Air Combo](#5hp-air-combo)
+        - Corner
+            - 2HP(PC) + [Corner 6HP Air Combo](#corner-6hp-air-combo)
+            - 帶炸彈
+                - 2HP(PC) + 強Psycho-crusher + [5HP Air Combo](#5hp-air-combo)/[Corner 6HP Air Combo](#corner-6hp-air-combo)
+                - 2HP(PC) + (OD Shadowrise-惡魔倒轉 + [5HP Air Combo](#5hp-air-combo))
 - [剪刀腳 PC Combo](./vega-special-move/vega-special-move.md#剪刀腳-pc-combo)
 
 # DI Combo
@@ -175,6 +195,21 @@
 - ### 31F OKI
     - 消費(前ステ) + [4HK 重ね](#4hk-重ね-11f12f)
     - [DR 6HP Combo](#dr-6hp-combo)
+    - (DR + 5HP) + [2HP Combo](#2hp-combo)
+    - ガード(DR + 5HP) + [2HP Combo](#2hp-combo)
+- ### 強埋炸彈後 OKI (31F)
+    - [帶炸彈 前投げ OKI](#帶炸彈-前投げ-oki)
+    - (DR + 5HP) + (2HP + OD剪刀腳 + [炸彈引爆後-DR5MP Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-dr5mp-air-combo))
+        - (DR + 5HP) + (5MP + 2MP + OD剪刀腳 + [炸彈引爆後-強剪刀腳 Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-強剪刀腳-air-combo))
+        - ガード(DR + 5HP) + 2HP/(5MP + 2MP) + [帶炸彈 中埋炸彈 Combo](./vega-special-move/vega-214p.md#帶炸彈-中埋炸彈-combo)/[帶炸彈 OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#帶炸彈-od-psycho-crusher-combo)
+    - (DR + 6HP) + (2MP + OD剪刀腳 + [炸彈引爆後-DR5MP Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-dr5mp-air-combo))
+    - (DR + delay + 2LK/4HK) + (5MP + 2MP + OD剪刀腳 + [炸彈引爆後-強剪刀腳 Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-強剪刀腳-air-combo))
+        - ガード(DR + delay + 2LK/4HK) + 2MP + [帶炸彈 中埋炸彈 Combo](./vega-special-move/vega-214p.md#帶炸彈-中埋炸彈-combo)/[帶炸彈 OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#帶炸彈-od-psycho-crusher-combo)
+    - 對手 パナシ：5HK(PC) + (前ステ + 2HP + [炸彈引爆後-強剪刀腳 Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-強剪刀腳-air-combo))
+    - Corner
+        - [帶炸彈 Corner OD踩頭 OKI](#帶炸彈-corner-od踩頭-oki-31f)
+        - 消費(前ステ) + 4HK + (2MP + OD剪刀腳 + [炸彈引爆後-6HP Air Combo](./vega-special-move/vega-214p.md#炸彈引爆後-6hp-air-combo))
+        - 消費(前ステ) + ガード(4HK) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### 帶炸彈 Corner OD踩頭 OKI (31F)
     - OD Shadowrise-踩頭
     - 連ガ(OD Shadowrise-踩頭 + 2MP) + [帶炸彈 中埋炸彈 Combo](./vega-special-move/vega-214p.md#帶炸彈-中埋炸彈-combo)/[帶炸彈 OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#帶炸彈-od-psycho-crusher-combo)

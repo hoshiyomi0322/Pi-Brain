@@ -2,9 +2,9 @@
 - ### [Bash](/stem/it/cli/bash/bash.md)
 
 # GNU Compiler Collection (GCC)
-- ### [Ahead-Of-Time Compilation (AOT Compilation)](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#ahead-of-time-compilation-aot-compilation)
-    - #### Source code $\xrightarrow{\text{Preprocessor}}$ Preprocessed Source code $\xrightarrow{\text{Compiler}}$ [Assembly Language](/stem/it/computer-science/computer-organization-and-architecture/isa/isa.md#assembly-language) $\xrightarrow{\text{Assembler}}$ [Object code](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#object-code) $\xrightarrow{\text{Linker}}$ [Executable code](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#executable-code) $\xrightarrow{\text{Execute}}$ [Loader](/stem/it/computer-science/computer-organization-and-architecture/build-process/loader.md)
-- ### Preprocessor + Compiler + Assembler + [Linker](/stem/it/computer-science/computer-organization-and-architecture/build-process/linker.md)
+- ### [Ahead-Of-Time Compilation (AOT Compilation)](/stem/it/software-development/software-engineering/build-process/build-process.md#ahead-of-time-compilation-aot-compilation)
+    - #### Source code $\xrightarrow{\text{Preprocessor}}$ Preprocessed Source code $\xrightarrow{\text{Compiler}}$ [Assembly Language](/stem/it/computer-science/computer-organization-and-architecture/isa/isa.md#assembly-language) $\xrightarrow{\text{Assembler}}$ [Object code](/stem/it/software-development/software-engineering/build-process/build-process.md#object-code) $\xrightarrow{\text{Linker}}$ [Executable code](/stem/it/software-development/software-engineering/build-process/build-process.md#executable-code) $\xrightarrow{\text{Execute}}$ [Loader](/stem/it/software-development/software-engineering/build-process/loader.md)
+- ### Preprocessor + Compiler + Assembler + [Linker](/stem/it/software-development/software-engineering/build-process/linker.md)
     - #### [GNU C Compiler (gcc)](#gnu-c-compiler-gcc-1)
     - #### [GNU C++ Compiler (g++)](#gnu-c-compiler-g-1)
 - ### Execute：`<executable code>`
@@ -22,12 +22,12 @@
     |:---:|:---:|
     |`-E`|Preprocessing only<br>no output file|
     |`-S`|Preprocessing, Compilation only<br>output file is [Assembly Language](/stem/it/computer-science/computer-organization-and-architecture/isa/isa.md#assembly-language)(`.s`)|
-    |`-c`|Preprocessing, Compilation, Assembly only<br>output file is [Object code](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#object-code)(`.o`)|
+    |`-c`|Preprocessing, Compilation, Assembly only<br>output file is [Object code](/stem/it/software-development/software-engineering/build-process/build-process.md#object-code)(`.o`)|
 
-# GNU C Compiler (gcc)
+# GNU C [Compiler](/stem/it/software-development/software-engineering/build-process/build-process.md#compiler) (gcc)
 |Command|Description|
 |:---:|:---:|
-|`gcc [source_code...] [options...]`|Compiles C `source_code` into [Executable code](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#executable-code)<br>By default, it performs Preprocessing, Compilation, Assembly, and Linking|
+|`gcc [source_code...] [options...]`|Compiles C `source_code` into [Executable code](/stem/it/software-development/software-engineering/build-process/build-process.md#executable-code)<br>By default, it performs Preprocessing, Compilation, Assembly, and Linking|
 - ### [Options](#options)
 - ### example
     ```bash
@@ -36,10 +36,10 @@
     gcc main.c -o main # output filename is `main`
     ```
 
-# GNU C++ Compiler (g++)
+# GNU C++ [Compiler](/stem/it/software-development/software-engineering/build-process/build-process.md#compiler) (g++)
 |Command|Description|
 |:---:|:---:|
-|`g++ [source_code...] [options...]`|Compiles C++ `source_code` into [Executable code](/stem/it/computer-science/computer-organization-and-architecture/build-process/build-process.md#executable-code)<br>By default, it performs Preprocessing, Compilation, Assembly, and Linking|
+|`g++ [source_code...] [options...]`|Compiles C++ `source_code` into [Executable code](/stem/it/software-development/software-engineering/build-process/build-process.md#executable-code)<br>By default, it performs Preprocessing, Compilation, Assembly, and Linking|
 - ### [Options](#options)
 - ### example
     ```bash

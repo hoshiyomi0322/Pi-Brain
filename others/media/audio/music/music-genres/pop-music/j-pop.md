@@ -106,6 +106,7 @@
 - ### supercell
 - ### EGOIST
 - ### MAN WITH A MISSION
+- ### SEKAI NO OWARI
 - ### BUMP OF CHICKEN
 - ### 藍空と月
 - ### 羊文学

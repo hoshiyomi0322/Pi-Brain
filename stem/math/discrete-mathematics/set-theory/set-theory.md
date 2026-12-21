@@ -61,14 +61,6 @@
     |Equal Sets ($A=B$)|contain the exact same elements<br>$\forall x\left(x\in A\iff x\in B\right)$|$A=\set{1,~2,~3},~B=\set{3,~1,~2}$|
     |Equivalent Sets ($A \sim B$)|contain the same [cardinality](#set)<br>$|A|=|B|$|$A=\set{1,~2,~3},~B=\set{4,~6,~5}$|
 
-# Properties of Relations
-- ### Reflexive
-    - ### Irreflexive
-- ### Symmetric
-    - ### Asymmetric
-    - ### Antisymmetric
-- ### Transitive
-
 # Properties of Sets
 - ### [Logical Equivalences](../mathematical-logic/mathematical-logic.md#logical-equivalences)
 - ### Commutative Laws
@@ -113,7 +105,21 @@
 # Cartesian Product
 <div align="center"><img src="./image/cartesian-product.png" width="30%"></div>
 
-- $A\times B = \left\{\left(a,~b\right) \mid a\in A \text{ and } b\in B \right\}$
+- ### Cartesian Product：the set of all [ordered pairs](sequence.md#ordered-pair)
+    - $A=\set{a_1 ,~ \cdots ,~ a_m},~B=\set{b_1 ,~ \cdots ,~ b_n}$
+    - $A\times B = \left\{\left(a,~b\right) \mid a\in A \text{ and } b\in B \right\}$
+    - $A^2 = \left\{\left(x,~y\right) \mid x\in A \text{ and } y\in A \right\}$
+- ### Example
+    - $A=\set{x,~y},~B=\set{1,~2,~3}$
+    - $A \times B = \set{ (x,~1),~(x,~2),~(x,~3),~(y,~1),~(y,~2),~(y,~3) }$
+    - $A^2 = A \times A = \set{ (x,~x),~(x,~y),~(y,~x),~(y,~y) }$
+
+# [Binary Relation](binary-relation.md)
+- ### [Representation of Relations](binary-relation.md#representation-of-relations)
+- ### [Operations on Relations](binary-relation.md#operations-on-relations)
+- ### [Properties of Relations](binary-relation.md#properties-of-relations)
+- ### [Equivalence Relation](binary-relation.md#equivalence-relation)
+- ### [Partially Ordered Set](binary-relation.md#partially-ordered-set)
 
 # Number Set
 <div align="center"><img src="./image/number-set.png" width="40%"></div>

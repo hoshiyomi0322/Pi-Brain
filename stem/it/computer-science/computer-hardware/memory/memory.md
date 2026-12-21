@@ -2,7 +2,7 @@
 <div align="center"><img src="./image/memory-hierarchy.png" width="30%"></div>
 
 - ### [Register](../../computer-organization-and-architecture/isa/isa.md#register)
-- ### Cache (L1 Cache → L2 Cache → L3 Cache → L4 Cache)
+- ### CPU [Cache](../../computer-organization-and-architecture/cache/cache.md) (L1 Cache → L2 Cache → L3 Cache → L4 Cache)
     - #### [SRAM](volatile-memory.md#static-ram-sram)：L1 Cache, L2 Cache, L3 Cache
     - #### [DRAM](volatile-memory.md#dynamic-ram-dram)：L4 Cache
 - ### Main Memory

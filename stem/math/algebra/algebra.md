@@ -10,7 +10,7 @@
 - ### Differential Equation
 
 # Linear Algebra
-- ### Matrix and Determinant
+- ### [Matrix and Determinant](./linear-algebra/matrix-and-determinant/matrix-and-determinant.md)
 - ### Vector
 - ### System of Linear Equations
 

@@ -32,7 +32,8 @@
 - ### 強旋風腳 Combo
     - 強旋風腳
 - ### OD旋風腳 Combo
-    - OD旋風腳 + [跑步中段 OKI](../ken.md#跑步中段-oki-27f28f)
+    - OD旋風腳 + [跑步中段 OKI](../ken.md#跑步中段-oki-27f28f)/SA2
+    - Corner：OD旋風腳 + SA3
 
 # 跑步 Combo
 - ### General 跑步 Combo

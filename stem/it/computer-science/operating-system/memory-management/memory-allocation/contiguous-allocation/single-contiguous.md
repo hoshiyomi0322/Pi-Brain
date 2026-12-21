@@ -4,5 +4,5 @@
 # Base and Limit Registers (Base and Bound Registers)
 <div align="center"><img src="./image/base-and-limit.png" width="40%"></div>
 
-- ### Base register
-- ### Limit register (Bound register)
+- ### Base Register
+- ### Limit Register (Bound Register)

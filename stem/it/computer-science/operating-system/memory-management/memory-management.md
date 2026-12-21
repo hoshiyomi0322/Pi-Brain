@@ -41,7 +41,7 @@
     - Content：Global Variables, Static Variables
 - ### Text Segment (Code Segment)
     - Characteristics：Read-Only
-    - Contents：Compiled Machine Instructions ([Executable Code](../../computer-organization-and-architecture/build-process/build-process.md#executable-code))
+    - Contents：Compiled Machine Instructions ([Executable Code](../../../software-development/software-engineering/build-process/build-process.md#executable-code))
 
 # Swapping
 <div align="center"><img src="./image/swapping.png" width="50%"></div>
@@ -61,14 +61,12 @@
 - ### [Thrashing](./virtual-memory/virtual-memory.md#thrashing)
 - ### [Virtual Address Space](./virtual-memory/virtual-memory.md#virtual-address-space)
 
+# [Cache](../../computer-organization-and-architecture/cache/cache.md)
+- ### [Cache Replacement Policies](../../computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md)
+
 # Locality
 - ### Temporal Locality
 - ### Spatial Locality
-
-# Cache Miss
-- ### Compulsory Miss
-- ### Capacity Miss
-- ### Conflict Miss
 
 # Out of Memory (OOM)
 

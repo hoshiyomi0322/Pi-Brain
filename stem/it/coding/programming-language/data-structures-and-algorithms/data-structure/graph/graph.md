@@ -23,11 +23,11 @@
 - ### `G(V,E)`
 - ### Vertex
 - ### Edge
-    - ### Multiple Edges
+    - #### Multiple Edges
 
-    - ### Cycle
+    - #### Cycle
 
-    - ### Loop
+    - #### Loop
 
 - ### Edge Weight
 - ### Neighbor
@@ -42,7 +42,6 @@
 - ### Adjacency List
 - ### Adjacency Multilist
 - ### Index Table
-
 
 # Graph Algorithms
 - ### [Graph Traversal](./graph-algorithms/graph-traversal.md)

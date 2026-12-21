@@ -42,7 +42,7 @@
     - (DR + 4HP) + (CDR + 5HP + 弱弾) + SA1
     - (DR + 4HP) + (CDR + 5HP + 弱弾) + (DR + 2MK) + SA1/SA2/(強昇竜 + SA3)
     - (DR + 4HP) + (CDR + 5HP + 弱弾) + (DR + 2MK) + (CDR + 4HK) + delay(等第二段打完) + SA1/SA2/(強昇竜 + SA3)
-    - (DR + 5HP) + 消費(CDR + 5HP) [6MP 重ね](ryu.md#6mp-重ね-21f22f)
+    - (DR + 5HP) + 消費(CDR + 5HP) + [6MP 重ね](ryu.md#6mp-重ね-21f22f)
 - Corner
     - 弱波掌撃 + [弱昇竜 Combo](#弱昇竜-combo)
     - 中波掌撃 + 消費(弱昇竜) + [-3 OKI](ryu.md#-3-oki)

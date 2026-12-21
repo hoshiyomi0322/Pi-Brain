@@ -18,11 +18,6 @@
 - ### Retrieve
 - ### Process
 
-# [Build Process](./build-process/build-process.md)
-- ### [Linker](./build-process/linker.md)
-- ### [Loader](./build-process/loader.md)
-- ### [Executable and Linkable Format (ELF)](./build-process/executable-and-linkable-format.md)
-
 # Modes of Data Transfer
 - ### Direct Memory Access (DMA)
 - ### Programmed Input/Output (PIO)
@@ -36,6 +31,9 @@
     - #### Single-cycle Processor
     - #### Multi-cycle Processor
 - ### [Parallel Computing (Parallel Processing)](../concurrent-computing/parallel-computing/parallel-computing.md)
+
+# [Cache](./cache/cache.md)
+- ### [Cache Replacement Policies](./cache/cache-replacement-policies/cache-replacement-policies.md)
 
 # Virtualization
 - ### [Virtualization](./virtualization/virtualization.md)

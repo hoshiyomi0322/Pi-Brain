@@ -3,9 +3,6 @@
 - ### [Binary Tree](./types-of-trees/binary-tree/binary-tree.md)
 - ### [Search Tree](./types-of-trees/search-tree/search-tree.md)
 - ### [Spanning Tree](./types-of-trees/spanning-tree/spanning-tree.md)
-- ### Abstract Syntax Tree (AST)
-- ### Decision Tree
-    - ### Game Tree
 - ### Disjoint Set Union (DSU, Union-Find, Merge-Find Set)
 
 # Elements of Tree

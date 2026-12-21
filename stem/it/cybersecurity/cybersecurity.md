@@ -23,6 +23,12 @@
 # Security Controls
 - ### [Security Controls](security-controls/security-controls.md)
 
+# Penetration Testing (Pen Test)
+
+# Google Dorking (Google Hacking)
+- ### Search Operators
+- ### Google Hacking Database (GHDB)
+
 # Cybersecurity Tools
 - ### [Network Tools](/stem/it/computer-science/computer-networking/computer-networking.md#network-tools)
     - #### [Packet Sniffer](/stem/it/computer-science/computer-networking/computer-networking.md#packet-sniffer)

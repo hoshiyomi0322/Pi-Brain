@@ -10,7 +10,7 @@
 
 - ### [Machine Language](../computer-organization-and-architecture/isa/isa.md#machine-language)
 - ### [Assembly Language](../computer-organization-and-architecture/isa/isa.md#assembly-language)
-    - #### [Assembler](../computer-organization-and-architecture/build-process/build-process.md#assembler)
+    - #### [Assembler](../../software-development/software-engineering/build-process/build-process.md#assembler)
         - translate assembly language into machine language
 - ### Computer Users
     - #### systems programmers
@@ -28,19 +28,19 @@
     - #### Lisp
         - for artificial intelligence
         - is Functional Language
-- ### [Compiler](../computer-organization-and-architecture/build-process/build-process.md#compiler)
+- ### [Compiler](../../software-development/software-engineering/build-process/build-process.md#compiler)
 
 # Third-Generation Software (1965~1971)
 <div align="center"><img src="./image/third-generation-software.png" width="60%"></div>
 
 - ### Systems Software
     - #### Utility Program
-        - [Loader](../computer-organization-and-architecture/build-process/loader.md)
-        - [Linker](../computer-organization-and-architecture/build-process/linker.md)
+        - [Loader](../../software-development/software-engineering/build-process/loader.md)
+        - [Linker](../../software-development/software-engineering/build-process/linker.md)
     - #### [Operating System](../operating-system/operating-system.md)
-    - #### [Translators](../computer-organization-and-architecture/build-process/build-process.md#translator)
-        - [Assemblers](../computer-organization-and-architecture/build-process/build-process.md#assembler)
-        - [Compilers](../computer-organization-and-architecture/build-process/build-process.md#compiler)
+    - #### [Translators](../../software-development/software-engineering/build-process/build-process.md#translator)
+        - [Assemblers](../../software-development/software-engineering/build-process/build-process.md#assembler)
+        - [Compilers](../../software-development/software-engineering/build-process/build-process.md#compiler)
 - ### Computer Users
     - #### non-programmers became computer users
 

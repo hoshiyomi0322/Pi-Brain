@@ -13,7 +13,7 @@
 
 # Diffusion Model
 
-# Feature Learning
+# Feature Learning (Representation Learning)
 
 # State-Space Model (SSM)
 - ### State-Space Representation

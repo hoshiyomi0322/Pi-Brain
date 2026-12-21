@@ -68,4 +68,4 @@
 # Service record (SRV record)
 
 
-# DNS Spoofing (DNS Cache Poisoning)
+# DNS Spoofing (DNS [Cache](/stem/it/computer-science/computer-organization-and-architecture/cache/cache.md) Poisoning)

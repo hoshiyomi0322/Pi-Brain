@@ -26,7 +26,7 @@
 # Server-Side Request Forgery (SSRF)
 
 # Side-Channel Attack
-- ### Cache Attack
+- ### [Cache](/stem/it/computer-science/computer-organization-and-architecture/cache/cache.md) Attack
 - ### Timing Attack
 - ### [DMA](../../computer-science/computer-organization-and-architecture/computer-organization-and-architecture.md#direct-memory-access-dma) Attack
 

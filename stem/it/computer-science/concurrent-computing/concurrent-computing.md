@@ -21,31 +21,19 @@
 # Multiprogramming
 
 # Multitasking
-- ### preemptive
-- ### nonpreemptive
+- ### [Preemptive](../operating-system/process-management/process-management.md#preemption) Multitasking
+- ### Nonpreemptive Multitasking (Cooperative Multitasking)
 
-# Critical Section
-- ### Requirements for a Solution
-    - #### Mutual Exclusion
-    - #### Progress
-    - #### Bounded Waiting
-- ### Peterson's Solution
+# Concurrency Control
+- ### [Process Synchronization](./concurrency-control/process-synchronization/process-synchronization.md)
 
 # Race Condition
 
 # [Deadlock](./deadlock/deadlock.md)
-- ### [Deadlock Avoidance](./deadlock/methods-for-handling-deadlocks/deadlock-avoidance.md)
+- ### [Deadlock Characterization](./deadlock/deadlock.md#deadlock-characterization)
+- ### [Methods for Handling Deadlocks](./deadlock/deadlock.md#methods-for-handling-deadlocks)
 
-# Concurrency Control Mechanisms
-- ### Mutex Locks
-- ### Semaphores
-- ### Monitors
+# Livelock
 
 # Starvation
 - ### Aging
-
-# Producer-Consumer Problem
-- ### Unbounded Buffer
-- ### Bounded Buffer
-
-# Atomic Operation

@@ -15,7 +15,7 @@
     - 弱Psycho-crusher + SA3
 - ### 中Psycho-crusher Air Combo
     - 中Psycho-crusher + SA3
-- ### 強Psycho-crusher Combo
+- ### 強Psycho-crusher Air Combo
     - 強Psycho-crusher + SA3
     - 帶炸彈：[帶炸彈 強Psycho-crusher Combo](#帶炸彈-強psycho-crusher-combo)
 - ### OD Psycho-crusher Air Combo

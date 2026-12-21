@@ -76,15 +76,13 @@
 - ### [Convex Hull](./computational-geometry/convex-hull.md)
 - ### [Closest Pair of Points](./computational-geometry/computational-geometry.md#closest-pair-of-points)
 
-# [Knapsack Problem](knapsack-problem.md)
-- ### [0/1 Knapsack Problem](knapsack-problem.md#01-knapsack-problem)
-- ### [Bounded Knapsack Problem](knapsack-problem.md#bounded-knapsack-problem)
-- ### [Unbounded Knapsack Problem](knapsack-problem.md#unbounded-knapsack-problem)
-- ### [Fractional Knapsack Problem](knapsack-problem.md#fractional-knapsack-problem)
-- ### [Sum of Subsets (Subset Sum Problem)](knapsack-problem.md#sum-of-subsets-subset-sum-problem)
-
-# [Stable Matching Problem (Stable Marriage Problem)](/others/commerce/economics/game-theory/stable-matching-problem.md)
-- ### [Gale-Shapley Algorithm (Deferred Acceptance Algorithm)](/others/commerce/economics/game-theory/stable-matching-problem.md#gale-shapley-algorithm)
+# [Cache Replacement Policies](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md)
+- ### [Queue-based Policies](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md#queue-based-policies)
+- ### [Recency-based Policies](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/recency-based-policies/recency-based-policies.md)
+- ### [Frequency-based Policies](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/frequency-based-policies/frequency-based-policies.md)
+- ### [Optimal Algorithm (Bélády's Algorithm)](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md#optimal-algorithm-béládys-algorithm)
+- ### [Random Replacement](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md#random-replacement)
+- ### [Adaptive Policies](/stem/it/computer-science/computer-organization-and-architecture/cache/cache-replacement-policies/cache-replacement-policies.md#adaptive-policies)
 
 # Other Algorithm
 - ### Randomized Algorithm

@@ -1,8 +1,8 @@
 # Language
-- ### [High-Level Programming Language](../../../coding/programming-language/programming-language.md)
+- ### [High-Level Programming Language](/stem/it/coding/programming-language/programming-language.md)
 - ### Low-level Programing Language
-    - ### [Assembly Language](../isa/isa.md#assembly-language)
-    - ### [Machine Language](../isa/isa.md#machine-language)
+    - ### [Assembly Language](/stem/it/computer-science/computer-organization-and-architecture/isa/isa.md#assembly-language)
+    - ### [Machine Language](/stem/it/computer-science/computer-organization-and-architecture/isa/isa.md#machine-language)
 - ### Intermediate Language
     - #### Register Transfer Language (RTL)
 
@@ -28,6 +28,11 @@
 - ### Interpreter
     - #### executes [Source code](#source-code) without compiling it to [Object code](#object-code)
     - #### example：Python, JavaScript, Ruby
+
+# [Compiler Design](./compiler-design/compiler-design.md)
+- ### [Front-end (Analysis)](./compiler-design/compiler-design.md#front-end-analysis)
+- ### [Intermediate Code Generation](./compiler-design/intermediate-code-generation.md)
+- ### [Back-end (Synthesis)](./compiler-design/compiler-design.md#back-end-synthesis)
 
 # Linker, Loader
 - ### [Linker](linker.md)

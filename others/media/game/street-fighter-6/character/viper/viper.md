@@ -7,6 +7,8 @@
     - #### 火腿-踢擊：236K + KK
 - ### Air-火腿：8/9 + 236K
 - ### 当身：214K
+    - 溜め当身：214K(Hold)
+    - 溜め当身-cancel：214K(Hold) + 66
 - ### 地波：623P
     - #### 地波-cancel：623P + K
 - ### 大跳：28
@@ -40,6 +42,7 @@
     - 5HK + delay(等5HK打完) + (大跳-cancel + SA1)
     - 5HK + delay(等5HK打完) + (大跳-cancel + OD火腿 + SA2/SA3)
     - 5HK + delay(等5HK打完) + (大跳-cancel + [Thunder High-Air Combo](viper-special-move.md#thunder-high-air-combo))
+    - 5HK + 消費(大跳-cancel + 溜め当身-cancel) + [25F OKI](#25f-oki)
 - ### DR 5HP Combo
     - (DR + 5HP) + [2MP Combo](#2mp-combo)
     - (DR + 5HP) + (大跳-cancel + 強Thunder-cancel + [2HP Combo](#2hp-combo))

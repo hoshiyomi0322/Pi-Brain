@@ -1,10 +1,11 @@
 # Queue
-- ### First In, First Out (FIFO)
 - ### pointer
     - ### front
     - ### rear
 - ### `add(item)`
 - ### `delete()`
+
+# First In, First Out (FIFO)
 
 # Double-Ended Queue (Deque)
 

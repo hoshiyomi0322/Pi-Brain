@@ -32,6 +32,7 @@
 - ### [Software Development Life Cycle (SDLC)](./software-engineering/sdlc/sdlc.md)
 - ### [Software Architecture](./software-engineering/software-architecture/software-architecture.md)
 - ### [Data Engineering](../computer-science/data-management/data-engineering.md)
+- ### [Build Process](./software-engineering/build-process/build-process.md)
 
 # Database System
 - ### [Database System](../computer-science/data-management/database-system/database-system.md)

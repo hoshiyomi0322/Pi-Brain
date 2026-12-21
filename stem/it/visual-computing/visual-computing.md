@@ -16,3 +16,8 @@
 - ### Virtual Reality
 - ### Augmented Reality
 - ### Mixed Reality
+
+# Image Quality Assessment (IQA)
+- ### [Full Reference Image Quality Assessment (FR-IQA)](./image-quality-assessment/fr-iqa.md)
+- ### Reduced Reference Image Quality Assessment (RR-IQA)
+- ### No Reference Image Quality Assessment (NR-IQA)

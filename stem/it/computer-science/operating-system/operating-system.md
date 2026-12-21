@@ -59,12 +59,12 @@
 - ### File Modification
 - ### [Communication](#communication)
 - ### Programming Language Support
-    - [Compiler](../computer-organization-and-architecture/build-process/build-process.md#compiler)
-    - [Interpreter](../computer-organization-and-architecture/build-process/build-process.md#interpreter)
-    - [Assembler](../computer-organization-and-architecture/build-process/build-process.md#assembler)
+    - [Compiler](../../software-development/software-engineering/build-process/build-process.md#compiler)
+    - [Interpreter](../../software-development/software-engineering/build-process/build-process.md#interpreter)
+    - [Assembler](../../software-development/software-engineering/build-process/build-process.md#assembler)
 - ### Program Loading and Execution
-    - [Loader](../computer-organization-and-architecture/build-process/loader.md)
-    - [linker](../computer-organization-and-architecture/build-process/linker.md)
+    - [Loader](../../software-development/software-engineering/build-process/loader.md)
+    - [linker](../../software-development/software-engineering/build-process/linker.md)
 
 # Dual Mode
 - ### User Mode

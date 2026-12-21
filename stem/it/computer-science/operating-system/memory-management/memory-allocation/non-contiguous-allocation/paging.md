@@ -16,9 +16,16 @@
     - $0 \le d < n$
 
 # Page Table
+<div align="center"><img src="./image/page-table-entry.png" width="45%"></div>
+
 - ### [Page number (p)](#page-number-p) → [Frame number (f)](#frame-number-f)
 - ### Page Table Entry
-- ### Valid-Invalid Bit
+    - #### Frame Number
+    - #### Valid/Invalid Bit (Present/Absent Bit)
+    - #### Protection Bits
+    - #### Reference Bit (Accessed Bit)
+    - #### Caching Bits
+    - #### Dirty Bit (Modified Bit)
 
 # Translation Lookaside Buffer (TLB)
 - ### TLB Hit

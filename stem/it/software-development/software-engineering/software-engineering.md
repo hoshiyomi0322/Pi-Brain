@@ -28,6 +28,12 @@
 - ### [JavaScript Object Notation (JSON)](/stem/it/coding/data-serialization/json.md)
 - ### [YAML](/stem/it/coding/data-serialization/yaml.md)
 
+# [Build Process](./build-process/build-process.md)
+- ### [Linker](./build-process/linker.md)
+- ### [Loader](./build-process/loader.md)
+- ### [Executable and Linkable Format (ELF)](./build-process/executable-and-linkable-format.md)
+- ### [Compiler Design](./compiler-design/compiler-design.md)
+
 # Package Manager
 - ### [OS](../../computer-science/operating-system/operating-system.md) Package Managers
     - #### [LINUX](../../computer-science/operating-system/linux/linux.md)

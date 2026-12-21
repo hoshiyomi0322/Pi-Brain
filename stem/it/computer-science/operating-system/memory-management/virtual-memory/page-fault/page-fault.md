@@ -14,7 +14,7 @@
     |$p=0$|No page faults|
     |$p=1$|Every reference causes a fault|
 
-# Belady's Anomaly
+# Belady's Anomaly (Bélády's Anomaly)
 
 # [Frame Allocation Algorithm](frame-allocation-algorithm.md)
 - ### [Fixed Allocation](frame-allocation-algorithm.md#fixed-allocation)
@@ -27,7 +27,7 @@
 
 # [Page Replacement Algorithm](page-replacement-algorithm.md)
 - ### [First-In-First-Out (FIFO) Algorithm](page-replacement-algorithm.md#first-in-first-out-fifo-algorithm)
-- ### [Optimal Algorithm](page-replacement-algorithm.md#optimal-algorithm)
+- ### [Optimal Algorithm (Bélády's Algorithm)](page-replacement-algorithm.md#optimal-algorithm-béládys-algorithm)
 - ### [Least Recently Used (LRU) Algorithm](page-replacement-algorithm.md#least-recently-used-lru-algorithm)
 - ### [LRU Approximation Algorithm](page-replacement-algorithm.md#lru-approximation-algorithm)
     - #### [Second-Chance Algorithm (Clock Algorithm)](page-replacement-algorithm.md#second-chance-algorithm-clock-algorithm)

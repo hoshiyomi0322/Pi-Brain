@@ -1,6 +1,6 @@
 # Types of Machine Learning
-- ### [Supervised Learning](./types-of-machine-learning/supervised-learning.md)
-- ### [Unsupervised Learning](./types-of-machine-learning/unsupervised-learning.md)
+- ### [Supervised Learning](./types-of-machine-learning/supervised-learning/supervised-learning.md)
+- ### [Unsupervised Learning](./types-of-machine-learning/unsupervised-learning/unsupervised-learning.md)
 - ### Self-Supervised Learning
 - ### [Reinforcement Learning (RL)](./types-of-machine-learning/reinforcement-learning/reinforcement-learning.md)
 
@@ -67,3 +67,5 @@
 - ### Tree of Thoughts (ToT)
 
 # Ablation Study
+
+# Decoupling

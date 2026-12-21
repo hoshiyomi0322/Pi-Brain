@@ -10,7 +10,6 @@
 # [Computer Organization and Architecture](./computer-organization-and-architecture/computer-organization-and-architecture.md)
 - ### [Computer Architecture](./computer-hardware/computer-hardware.md#computer-architecture)
 - ### [Instruction Set Architecture (ISA)](./computer-organization-and-architecture/isa/isa.md)
-- ### [Build Process](./computer-organization-and-architecture/build-process/build-process.md)
 - ### [System Clock](./computer-organization-and-architecture/system-clock.md)
 - ### [Virtualization](./computer-organization-and-architecture/virtualization/virtualization.md)
 
@@ -33,6 +32,7 @@
 # [Concurrent Computing](./concurrent-computing/concurrent-computing.md)
 - ### [Parallel Computing](./concurrent-computing/parallel-computing/parallel-computing.md)
 - ### [Distributed Computing](./concurrent-computing/distributed-computing/distributed-computing.md)
+- ### [Concurrency Control](./concurrent-computing/concurrent-computing.md#concurrency-control)
 - ### [Deadlock](./concurrent-computing/deadlock/deadlock.md)
 
 # [Operating System](./operating-system/operating-system.md)
