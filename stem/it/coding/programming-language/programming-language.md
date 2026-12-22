@@ -4,6 +4,8 @@
     - #### [Graph](./data-structures-and-algorithms/data-structure/graph/graph.md)
 - ### [Algorithm](./data-structures-and-algorithms/algorithm/algorithm.md)
     - #### [Complexity](./data-structures-and-algorithms/algorithm/complexity/complexity.md)
+    - #### [Algorithm Design Techniques](./data-structures-and-algorithms/algorithm/algorithm.md#algorithm-design-techniques)
+    - #### [Computational Problem](/stem/it/computer-science/theory-of-computation/computational-problem/computational-problem.md)
 - ### [Hashing](./data-structures-and-algorithms/hashing/hashing.md)
     - #### [Cryptographic Hash Function (CHF)](./data-structures-and-algorithms/hashing/cryptographic-hash-function.md)
 

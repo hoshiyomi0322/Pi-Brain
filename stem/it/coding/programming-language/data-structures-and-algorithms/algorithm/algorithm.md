@@ -32,6 +32,7 @@
 # Sorting and Search Algorithm
 - ### [Sorting Algorithm](./sorting-and-search-algorithm/sorting-algorithm/sorting-algorithm.md)
 - ### [Search Algorithm](./sorting-and-search-algorithm/search-algorithm/search-algorithm.md)
+- ### [String Matching Algorithm (String Searching Algorithm)](./sorting-and-search-algorithm/string-matching-algorithm.md)
 
 # [Euclidean Algorithm](euclidean-algorithm.md)
 - ### [Greatest Common Divisor (GCD)](euclidean-algorithm.md#greatest-common-divisor-gcd)

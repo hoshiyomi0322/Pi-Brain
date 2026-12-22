@@ -18,8 +18,10 @@
 - ### Polynomial Time (P)
 - ### Nondeterministic Polynomial Time (NP)
 - ### NP-Hard
-- ### NP-Complete
+    - NP-Hard problem：[Halting Problem](../computability-theory/computability-theory.md#halting-problem)
+- ### NP-Complete (NPC)
     - $\text{NP-Complete}=\text{NP}\cap \text{NP-Hard}$
+    - NP-Complete problem：[Boolean Satisfiability Problem (SAT)](/stem/math/discrete-mathematics/mathematical-logic/propositional-logic.md#sat), [Travelling Salesman Problem (TSP)](/stem/it/computer-science/theory-of-computation/computational-problem/combinatorial-problem/combinatorial-optimization-problem.md#travelling-salesman-problem-tsp)
 - ### P versus NP problem
 
 # Space Complexity Classes
@@ -37,7 +39,7 @@
 # Savitch's Theorem
 - $\text{NSPACE}\Bigl( f\left(n\right) \Bigr) \subseteq \text{DSPACE}\Bigl( f\left(n\right)^2 \Bigr)$
 
-# [Polynomial-time Reduction](polynomial-time-reduction.md)
+# [Polynomial-time Reduction (Karp Reduction)](polynomial-time-reduction.md)
 - ### [Many-one Reduction](polynomial-time-reduction.md#many-one-reduction)
 - ### [Truth-table Reduction](polynomial-time-reduction.md#truth-table-reduction)
 - ### [Turing Reduction](polynomial-time-reduction.md#turing-reduction)

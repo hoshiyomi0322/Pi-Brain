@@ -33,7 +33,7 @@
     - $M_R = \begin{bmatrix} r_{ij} \end{bmatrix}_{m×n} = \begin{bmatrix} r_{11}  & \cdots & r_{1n} \\ \vdots & \ddots & \vdots \\ r_{m1} & \cdots & r_{mn} \end{bmatrix}$
     - $r_{ij}=\begin{cases} 1 & \text{if }(a_i,~b_j) \in R \\ 0 & \text{if }(a_i,~b_j) \not\in R \end{cases}$
 - ### [Directed Graph](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#directed-graph)
-    ||Directed Graph|Directed Bipartite Graph|
+    ||Directed Graph|Directed [Bipartite Graph](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/bipartite-graph/bipartite-graph.md)|
     |:---:|:---:|:---:|
     |**Graph**|<img src="./image/directed-graph.png" width="33%">|<img src="./image/directed-bipartite-graph.png" width="30%">|
     |**Relation**|Relation on a Set<br>($R \subseteq A \times A$)|Binary Relation<br>($R \subseteq A \times B$)|

@@ -9,5 +9,7 @@
 - ### [Fractional Knapsack Problem](knapsack-problem.md#fractional-knapsack-problem)
 - ### [Sum of Subsets (Subset Sum Problem)](knapsack-problem.md#sum-of-subsets-subset-sum-problem)
 
-# [Stable Matching Problem (Stable Marriage Problem)](/others/commerce/economics/game-theory/stable-matching-problem.md)
-- ### [Gale-Shapley Algorithm (Deferred Acceptance Algorithm)](/others/commerce/economics/game-theory/stable-matching-problem.md#gale-shapley-algorithm)
+# [Bipartite Matching](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/bipartite-graph/bipartite-matching/bipartite-matching.md)
+- ### [Maximum Bipartite Matching](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/bipartite-graph/bipartite-matching/maximum-bipartite-matching.md)
+- ### [Assignment Problem](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/bipartite-graph/bipartite-matching/bipartite-matching.md#assignment-problem)
+- ### [Stable Matching Problem (Stable Marriage Problem)](/others/commerce/economics/game-theory/stable-matching-problem.md)

@@ -9,7 +9,8 @@
 - ### [Regular Graph](#regular-graph-1)
     - ### Complete Graph
 - ### Weighted Graph：edges have edge weight
-
+- ### [Bipartite Graph](./bipartite-graph/bipartite-graph.md)
+- ### [Network Flow](./network-flow/network-flow.md)
 
 # Regular Graph
 - ### Regular Graph(undirected)：every vertex has the same degree
@@ -54,3 +55,6 @@
 - ### [Hamiltonian Graph](./graph-problems/hamiltonian-graph.md)
 - ### [Graph Coloring Problem](./graph-problems/graph-coloring-problem.md)
 - ### [Travelling Salesman Problem (TSP)](/stem/it/computer-science/theory-of-computation/computational-problem/combinatorial-problem/combinatorial-optimization-problem.md#travelling-salesman-problem-tsp)
+
+# Connectivity
+- ### Menger's Theorem
