@@ -105,8 +105,11 @@
     - ガード後可以Medium Attack PC：[6F PC](../../street-fighter-6.md#6f-pc)、[8F PC](../../street-fighter-6.md#8f-pc)
     - 2MP(PC) + [2MP Combo](#2mp-combo)
 - ### Heavy Attack PC Combo
-    - 5HK(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo))
-    - 5HP(PC) + [DR 2MP Combo](#dr-2mp-combo)
+    - ### 5HK PC Combo
+        - 5HK(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo))
+        - 5HK(PC) + 消費(5LK) + (4HK + [Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-air-combo))
+    - ### 5HP PC Combo
+        - 5HP(PC) + [DR 2MP Combo](#dr-2mp-combo)
     - ### 2HP PC Combo
         - 2HP(PC) + delay(cancel) + [強埋炸彈 Combo](./vega-special-move/vega-214p.md#強埋炸彈-combo)/[中Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#中psycho-crusher-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)/[DR 5MP Air Combo](#dr-5mp-air-combo)
         - 2HP(PC) + [5HP Air Combo](#5hp-air-combo)

@@ -1,5 +1,5 @@
 # Binary Relation
-<div align="center"><img src="./image/binary-relation.png" width="40%"></div>
+<div align="center"><img src="./image/binary-relation.png" width="20%"></div>
 
 - ### Binary Relation：a subset of a [cartesian product](set-theory.md#cartesian-product)
     - $A=\set{a_1 ,~ \cdots ,~ a_m},~B=\set{b_1 ,~ \cdots ,~ b_n}$
@@ -25,7 +25,7 @@
 - ### Set of Ordered Pairs
     - List every pair $(x,~y)$ that satisfies the relation directly.
 - ### Arrow Diagram
-    <img src="./image/arrow-diagram.png" width="20%">
+    <img src="./image/arrow-diagram.png" width="10%">
 
     - Draw two disjoint ovals representing sets $A$ (on the left) and $B$ (on the right)
     - Draw a directed arrow from $a_i \in A$ to $b_j \in B$ if and only if $(a_i,~b_j) \in R$
@@ -46,26 +46,26 @@
         - $R=\set{ (x,~2),~(y,~1),~(y,~3) }$
     - **Arrow Diagram**
 
-        <img src="./image/arrow-diagram-example.png" width="20%">
+        <img src="./image/arrow-diagram-example.png" width="10%">
     - **Relation Matrix (Zero-One Matrix)**
         - $M_R = \begin{bmatrix} r_{ij} \end{bmatrix}_{2×3} = \begin{bmatrix} 0&1&0 \\ 1&0&1 \end{bmatrix}$
     - **Directed Graph**
 
-        <img src="./image/directed-graph-example.png" width="20%">
+        <img src="./image/directed-graph-example.png" width="10%">
 
 # Operations on Relations
 - ### Converse Relation (Inverse Relation)
     - $R^{-1} = \Set{ (b,~a) \mid (a,~b) \in R }$
-    - **[Relation Matrix](#relation-matrix)**：$M_{R^{-1}} = (M_R)^T$
+    - [**Relation Matrix**](#relation-matrix)：$M_{R^{-1}} = (M_R)^T$
     - **Example**
         - $R = \set{ (1,~2),~(1,~3) }$
         - $R^{-1} = \set{ (2,~1),~(3,~1) }$
 - ### Composition of Relations
-    <img src="./image/composition-of-relations.png" width="25%">
+    <img src="./image/composition-of-relations.png" width="15%">
 
     - $S \circ R = R;S = \set{(a,~c) \in A \times C \mid \exists b \in B ,~ (a,~b) \in R \land (b,~c)\in S}$
         - $R \subseteq A \times B,~S \subseteq B \times C$
-    - **[Relation Matrix](#relation-matrix)**：$M_{S \circ R} = M_R \odot M_S$
+    - [**Relation Matrix**](#relation-matrix)：$M_{S \circ R} = M_R \odot M_S$
     - **Properties**
         - $(S \circ R) \circ T = S \circ (R \circ T)$
     - **Example**
@@ -81,12 +81,12 @@
 # Properties of Relations
 |Properties of Relations|Definition<br>($R \subseteq A \times A ,~ \forall a,b,c \in A$)|Relation Matrix|Directed Graph|Example|
 |:---:|:---:|:---:|:---:|:---:|
-|**Reflexive**|$(a,~a) \in R$|$M_R = \begin{bmatrix} 1  & \cdots & r_{1n} \\ \vdots & \ddots & \vdots \\ r_{n1} & \cdots & 1 \end{bmatrix}$<br>(All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 1)|<img src="./image/reflexive.png" width="50%"><br>Every vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop)|$=,~\le,~\ge$|
-|**Irreflexive**|$(a,~a) \not\in R$|$M_R = \begin{bmatrix} 0  & \cdots & r_{1n} \\ \vdots & \ddots & \vdots \\ r_{n1} & \cdots & 0 \end{bmatrix}$<br>(All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 0)|<img src="./image/irreflexive.png" width="50%"><br>No vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop)|$\ne,~<,~>$|
-|**Symmetric**|$\text{If }(a,~b) \in R ,~\text{then } (b,~a) \in R$|$M_R=(M_R)^T$<br>($r_{ij}=r_{ji} \text{ for all } i,j$)|<img src="./image/symmetric.png" width="50%"><br>Every edge between two distinct vertices goes in both directions|$=,~\ne,~\equiv \pmod{m}$|
-|**Antisymmetric**|$\text{If }(a,~b) \in R \text{ and } (b,~a) \in R ,~\text{then } a=b$|$\text{If } i \ne j ,~\text{then }r_{ij} \cdot r_{ji} = 0$|<img src="./image/antisymmetric.png" width="50%"><br>No edges in both directions between two distinct vertices (Loops are allowed)|$\le,~\ge,~\subseteq$|
-|**Asymmetric**|$\text{If }(a,~b) \in R ,~\text{then } (b,~a) \not\in R$<br>(Antisymmetric + Irreflexive)|All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 0<br>$r_{ij} \cdot r_{ji} = 0$|<img src="./image/asymmetric.png" width="50%"><br>No edges in both directions between two distinct vertices (No vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop))|$<,~>,~\subset$|
-|**Transitive**|$\text{If }(a,~b) \in R \text{ and } (b,~c) \in R ,~\text{then } (a,~c) \in R$|$(M_R)^2 \le M_R$<br>(Boolean Product)|<img src="./image/transitive.png" width="50%"><br>Whenever there is a directed path of length 2 from $a$ to $c$, there is a direct edge from $a$ to $c$|$=,~<,~>,~\subseteq$|
+|**Reflexive**|$(a,~a) \in R$|$M_R = \begin{bmatrix} 1  & \cdots & r_{1n} \\ \vdots & \ddots & \vdots \\ r_{n1} & \cdots & 1 \end{bmatrix}$<br>(All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 1)|<img src="./image/reflexive.png" width="25%"><br>Every vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop)|$=,~\le,~\ge$|
+|**Irreflexive**|$(a,~a) \not\in R$|$M_R = \begin{bmatrix} 0  & \cdots & r_{1n} \\ \vdots & \ddots & \vdots \\ r_{n1} & \cdots & 0 \end{bmatrix}$<br>(All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 0)|<img src="./image/irreflexive.png" width="25%"><br>No vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop)|$\ne,~<,~>$|
+|**Symmetric**|$\text{If }(a,~b) \in R ,~\text{then } (b,~a) \in R$|$M_R=(M_R)^T$<br>($r_{ij}=r_{ji} \text{ for all } i,j$)|<img src="./image/symmetric.png" width="25%"><br>Every edge between two distinct vertices goes in both directions|$=,~\ne,~\equiv \pmod{m}$|
+|**Antisymmetric**|$\text{If }(a,~b) \in R \text{ and } (b,~a) \in R ,~\text{then } a=b$|$\text{If } i \ne j ,~\text{then }r_{ij} \cdot r_{ji} = 0$|<img src="./image/antisymmetric.png" width="25%"><br>No edges in both directions between two distinct vertices (Loops are allowed)|$\le,~\ge,~\subseteq$|
+|**Asymmetric**|$\text{If }(a,~b) \in R ,~\text{then } (b,~a) \not\in R$<br>(Antisymmetric + Irreflexive)|All entries on the [main diagonal](/stem/math/algebra/linear-algebra/matrix-and-determinant/square-matrix-and-determinant/square-matrix-and-determinant.md#main-diagonal) = 0<br>$r_{ij} \cdot r_{ji} = 0$|<img src="./image/asymmetric.png" width="25%"><br>No edges in both directions between two distinct vertices (No vertex has a [loop](/stem/it/coding/programming-language/data-structures-and-algorithms/data-structure/graph/graph.md#loop))|$<,~>,~\subset$|
+|**Transitive**|$\text{If }(a,~b) \in R \text{ and } (b,~c) \in R ,~\text{then } (a,~c) \in R$|$(M_R)^2 \le M_R$<br>(Boolean Product)|<img src="./image/transitive.png" width="25%"><br>Whenever there is a directed path of length 2 from $a$ to $c$, there is a direct edge from $a$ to $c$|$=,~<,~>,~\subseteq$|
 
 # Equivalence Relation
 - ### Definition：a binary relation that is Reflexive, Symmetric, and Transitive

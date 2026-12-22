@@ -3,8 +3,10 @@
 # Computer Graphics (CG)
 - ### [Computer Graphics (CG)](./computer-graphics/computer-graphics.md)
 
-# Computer Vision (CV)
-- ### Open Source Computer Vision Library (OpenCV)
+# [Computer Vision (CV)](./computer-vision/computer-vision.md)
+- ### [Open Source Computer Vision Library (OpenCV)](./computer-vision/computer-vision.md#open-source-computer-vision-library-opencv)
+- ### [Image Recognition](./computer-vision/computer-vision.md#image-recognition)
+- ### [Object Detection](./computer-vision/computer-vision.md#object-detection)
 
 # Digital Image Processing (DIP)
 - ### Gaussian Blur
