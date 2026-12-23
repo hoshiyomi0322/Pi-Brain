@@ -102,6 +102,50 @@
 
             plugins: [
                 function(hook, vm) {
+                    function piCopyText(text) {
+                        if (navigator.clipboard && window.isSecureContext) {
+                            return navigator.clipboard.writeText(text);
+                        }
+                        return new Promise(function (resolve, reject) {
+                            var ta = document.createElement('textarea');
+                            ta.value = text;
+                            ta.style.position = 'fixed';
+                            ta.style.opacity = '0';
+                            document.body.appendChild(ta);
+                            ta.select();
+                            try {
+                                if (document.execCommand('copy')) resolve(); else reject();
+                            } catch (e) {
+                                reject(e);
+                            }
+                            document.body.removeChild(ta);
+                        });
+                    }
+
+                    document.addEventListener('click', function (event) {
+                        var btn = event.target.closest && event.target.closest('.pi-code-copy');
+                        if (!btn) return;
+                        var wrap = btn.parentElement;
+                        var pre = wrap && wrap.querySelector('pre');
+                        if (!pre) return;
+                        var code = pre.querySelector('code');
+                        var text = (code || pre).textContent.replace(/\n$/, '');
+                        var tip = btn.querySelector('.pi-code-copy-tip');
+                    
+                        piCopyText(text).then(function () {
+                            tip.textContent = 'Copied!';
+                        }, function () {
+                            tip.textContent = 'Copy failed';
+                        }).then(function () {
+                            btn.classList.add('is-copied');
+                            clearTimeout(btn._piTimer);
+                            btn._piTimer = setTimeout(function () {
+                                btn.classList.remove('is-copied');
+                                tip.textContent = 'Copy code to clipboard';
+                            }, 1500);
+                        });
+                    });
+
                     hook.beforeEach(function(content) {
                         content = content.replace(
                             /^([ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?#{1,6}[ \t]+)(.*?)[ \t]*(?:\{:[ \t]*#([A-Za-z][A-Za-z0-9_-]*)\}|\{#([A-Za-z][A-Za-z0-9_-]*)\})[ \t]*$/gm,
@@ -282,6 +326,30 @@
                                     currentLink
                                 );
                             }
+                        });
+
+                        document.querySelectorAll('.markdown-section pre').forEach(function (pre) {
+                            if (pre.parentElement && pre.parentElement.classList.contains('pi-code-wrap')) {
+                                return;
+                            }
+                            var wrap = document.createElement('div');
+                            wrap.className = 'pi-code-wrap';
+                            pre.parentNode.insertBefore(wrap, pre);
+                            wrap.appendChild(pre);
+                        
+                            var btn = document.createElement('button');
+                            btn.type = 'button';
+                            btn.className = 'pi-code-copy';
+                            btn.setAttribute('aria-label', 'Copy code to clipboard');
+                            btn.innerHTML =
+                                '<span class="pi-code-copy-tip">Copy code to clipboard</span>' +
+                                '<span class="pi-code-copy-icon">' +
+                                '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+                                'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+                                '<rect x="9" y="9" width="12" height="12" rx="2"></rect>' +
+                                '<path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg>' +
+                                '</span>';
+                            wrap.appendChild(btn);
                         });
 
                         setTimeout(function () {

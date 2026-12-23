@@ -72,6 +72,7 @@
 - ### 音葉文庫 (浅夏レイ)
 
 # バンド
+- ### back number
 - ### Mrs. GREEN APPLE (ミセス)
 - ### ヨルシカ (n-buna)
 - ### ZUTOMAYO
@@ -87,10 +88,10 @@
 - ### Omoinotake
 - ### Official髭男dism
 - ### Da-iCE
-- ### back number
 - ### King Gnu
 - ### ONE OK ROCK
 - ### MY FIRST STORY
+- ### Indigo la End
 - ### UVERworld
 - ### sumika
 - ### Saucy Dog
@@ -111,6 +112,7 @@
 - ### 藍空と月
 - ### 羊文学
 - ### 緑黄色社会
+- ### 離婚伝説
 - ### 神はサイコロを振らない
 - ### 凛として時雨
 - ### 月詠み

@@ -596,3 +596,60 @@ mjx-container::-webkit-scrollbar-thumb {
 .markdown-section table td br {
     display: inline !important;
 }
+
+.pi-code-wrap {
+    position: relative;
+    margin: 1.2em 0;
+}
+.pi-code-wrap > pre {
+    margin: 0 !important;
+}
+.pi-code-copy {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.pi-code-copy-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #2b3a52;
+    color: #cbd5e1;
+    opacity: 0.75;
+    transition: opacity 0.15s, color 0.15s, background-color 0.15s;
+}
+.pi-code-copy:hover .pi-code-copy-icon,
+.pi-code-copy:focus-visible .pi-code-copy-icon,
+.pi-code-copy.is-copied .pi-code-copy-icon {
+    opacity: 1;
+    color: #ffffff;
+    background: #3b4d6b;
+}
+.pi-code-copy-tip {
+    display: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #334155;
+    color: #ffffff;
+    font-family: Source Sans Pro, Helvetica Neue, Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+.pi-code-copy:hover .pi-code-copy-tip,
+.pi-code-copy:focus-visible .pi-code-copy-tip,
+.pi-code-copy.is-copied .pi-code-copy-tip {
+    display: block;
+}
