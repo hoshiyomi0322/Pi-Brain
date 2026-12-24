@@ -43,12 +43,10 @@
 - ### [Generation of Prime](./prime-number-algorithm/generation-of-prime.md)
 - ### [Primality test](./prime-number-algorithm/primality-test.md)
 
-# Optimization Algorithm
-- ### [Iterative Improvement](iterative-improvement.md)
-
-# Heuristic Algorithm
-- ### Metaheuristic
-- ### [Iterative Improvement](iterative-improvement.md)
+# Optimization Algorithm and Heuristic Algorithm
+- ### [Iterative Improvement](./optimization-algorithm-and-heuristic-algorithm/iterative-improvement.md)
+- ### [Metaheuristic](./optimization-algorithm-and-heuristic-algorithm/metaheuristic.md)
+- ### [Local Search](./optimization-algorithm-and-heuristic-algorithm/local-search.md)
 
 # [Two Pointers](./two-pointers/two-pointers.md)
 - ### [Opposite Direction (Converging Pointers)](./two-pointers/two-pointers.md#opposite-direction-converging-pointers)
