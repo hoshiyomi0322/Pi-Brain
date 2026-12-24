@@ -33,7 +33,7 @@
 - ### 号 (ごう)
 
 # 日本の地域 (にほんのちいき)
-<div align="center"><img src="./image/regions-of-japan.png" width="70%"></div>
+<div align="center"><img src="./image/regions-of-japan.png" width="40%"></div>
 
 - ### [北海道 (ほっかいどう)](hokkaido/hokkaido.md)
 - ### 本州 (ほんしゅう)

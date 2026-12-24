@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add web/search-index.json
+          git add web/search-index.json web/name-index.json
           git diff --cached --quiet || git commit -m "chore: update search index"
           git push
 

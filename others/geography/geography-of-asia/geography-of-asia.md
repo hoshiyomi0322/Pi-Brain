@@ -1,4 +1,4 @@
-## Regions
+# Regions
 - ### North Asia
 - ### East Asia
     - #### [Geography of Japan](./geography-of-japan/geography-of-japan.md)

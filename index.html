@@ -136,13 +136,54 @@
             var target = currentFile ? await piFindParentTarget(currentFile) : null;
             if (token !== piParentToken || !target) return;
         
-            var name = target.split('/').pop().replace(/\.md$/i, '')
-                .replace(/-/g, ' ')
-                .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+            await piNamesReady;
+            if (token !== piParentToken) return;
+            var name = piDisplayName(target);
             var a = box.firstChild;
             a.textContent = '← ' + name;
             a.setAttribute('href', '#/' + target.replace(/\.md$/i, ''));
             box.style.display = '';
+        }
+
+        var piNames = {};
+        var piNamesReady = fetch('./web/name-index.json', { cache: 'no-cache' })
+            .then(function (r) { return r.ok ? r.json() : {}; })
+            .then(function (d) { piNames = d || {}; }, function () {});
+            
+        function piFallbackName(file) {
+            return file.split('/').pop().replace(/\.md$/i, '')
+                .replace(/-/g, ' ')
+                .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+        }
+        function piDisplayName(file) {
+            if (!file) return '';
+            var key = file;
+            try { key = decodeURI(file); } catch (e) {}
+            return piNames[key.toLowerCase()] || piFallbackName(key);
+        }
+        
+        function piApplyPageName(file) {
+            if (!file) return;
+            var name = piDisplayName(file);
+            document.title = 'Pi-Brain：' + name;
+        
+            var appNameContainer = document.querySelector('.app-name');
+            if (!appNameContainer) return;
+            var old = document.querySelector('.app-name-subtitle');
+            if (old) old.remove();
+        
+            var lower = file.toLowerCase();
+            if (name && lower !== 'index.md' && lower !== 'readme.md') {
+                var sub = document.createElement('div');
+                sub.className = 'app-name-subtitle';
+                sub.style.fontSize = '0.70em';
+                sub.style.fontWeight = 'normal';
+                sub.style.color = 'rgba(255, 255, 255, 0.5)';
+                sub.style.marginTop = '1px';
+                sub.style.textTransform = 'none';
+                sub.textContent = name;
+                appNameContainer.appendChild(sub);
+            }
         }
 
         window.$docsify = {
@@ -292,39 +333,8 @@
                             }
                         }
 
-                        // Set the document title based on the current file
-                        var name = '';
-                        if (vm.route.file) {
-                            var rawName = vm.route.file.split('/').pop().replace('.md', '');
-                            var spacedName = rawName.replace(/-/g, ' ');
-
-                            name = spacedName.replace(/\b\w/g, function(char) {
-                                return char.toUpperCase();
-                            });
-                            document.title = 'Pi-Brain：' + name;
-                        }
-
-                        // Update the sidebar name subtitle based on the current file
-                        var appNameContainer = document.querySelector('.app-name');
-                        if (appNameContainer) {                       
-                            var oldSubTitle = document.querySelector('.app-name-subtitle');
-                            if (oldSubTitle) {
-                                oldSubTitle.remove();
-                            }
-                            // Only add the subtitle if the current file is not index.md or readme.md
-                            var currentFile = vm.route.file.toLowerCase();
-                            if (name && currentFile !== 'index.md' && currentFile !== 'readme.md') {
-                                var subTitleElement = document.createElement('div');
-                                subTitleElement.className = 'app-name-subtitle';
-                                subTitleElement.style.fontSize = '0.70em';
-                                subTitleElement.style.fontWeight = 'normal';
-                                subTitleElement.style.color = 'rgba(255, 255, 255, 0.5)';
-                                subTitleElement.style.marginTop = '1px';
-                                subTitleElement.style.textTransform = 'none';
-                                subTitleElement.textContent = name;
-                                appNameContainer.appendChild(subTitleElement);
-                            }
-                        }
+                        piApplyPageName(vm.route.file);
+                        piNamesReady.then(function () { piApplyPageName(vm.route.file); });
 
                         // Adjust image paths to be relative to the current file's directory
                         var images = document.querySelectorAll('#main img');
@@ -580,16 +590,16 @@
                     if (this.loading) return;
                     this.loading = true;
                     try {
+                        await piNamesReady;
                         const response = await fetch('./web/search-index.json', { cache: 'no-cache' });
                         if (!response.ok) throw new Error('HTTP ' + response.status);
                         const items = await response.json();
-
+                    
                         const docs = new Map();
                         Array.from(new Set(items.map(function (i) { return i.file; }))).forEach(function (file) {
                             const rawName = file.split('/').pop().replace(/\.md$/i, '');
-                            const name = rawName
-                                .replace(/-/g, ' ')
-                                .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+                            const fallback = piFallbackName(file);
+                            const name = piDisplayName(file);
                             docs.set(file.toLowerCase(), {
                                 file: file,
                                 title: name,
@@ -597,20 +607,21 @@
                                 level: 0,
                                 linkFile: file,
                                 linkAnchor: '',
-                                searchText: (name + ' ' + rawName).toLowerCase()
+                                altTitles: [name.toLowerCase(), fallback.toLowerCase()],
+                                searchText: (name + ' ' + fallback + ' ' + rawName).toLowerCase()
                             });
                         });
-
+                    
                         const FULL_LINK = /^\[([^\]]+)\]\(\s*([^)\s]+)(?:\s+"[^"]*")?\s*\)$/;
                         const headings = [];
                         const unresolved = [];
-
+                    
                         items.forEach(function (item) {
                             if (!(item.level > 0)) return;
-
+                        
                             const displayTitle = headingSearch.cleanHeadingText(item.title);
                             if (!displayTitle) return;
-
+                        
                             const entry = {
                                 file: item.file,
                                 title: item.title,
@@ -626,7 +637,6 @@
                                 const target = headingSearch.resolveLink(item.file, full[2]);
                                 const doc = target && docs.get(target.file.toLowerCase());
                                 if (doc) {
-                                    // If the link points to a heading within the same document, we don't need to add it to the search index.
                                     if (!target.anchor && doc.searchText.indexOf(entry.searchText) === -1) {
                                         doc.searchText += ' ' + entry.searchText;
                                     }
@@ -635,7 +645,7 @@
                                 if (target) unresolved.push(item.file + '  →  ' + full[2]);
                             } else if (item.level === 1) {
                                 const self = docs.get(item.file.toLowerCase());
-                                if (self && self.displayTitle.toLowerCase() === displayTitle.toLowerCase()) {
+                                if (self && self.altTitles.indexOf(displayTitle.toLowerCase()) !== -1) {
                                     return;
                                 }
                             }
@@ -768,12 +778,7 @@
                     }
                     resultsContainer.innerHTML =
                         visibleResults.map(function (item) {
-                            const fileName = item.file
-                                .split('/')
-                                .pop()
-                                .replace(/\.md$/i, '')
-                                .replace(/-/g, ' ')
-                                .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+                            const fileName = piDisplayName(item.file);
                             return `
                                 <a href="#"
                                         class="pi-heading-search-result level-${item.level}"
