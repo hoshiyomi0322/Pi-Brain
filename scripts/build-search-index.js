@@ -38,6 +38,7 @@ function parse(markdown, file) {
 
         const bare = title.replace(/^[\s*_`\[]+/, '');
         if (!title || /\bexamples?\b/i.test(title)) continue;
+        if (/combo/i.test(title)) continue;
         if (/^definition\b/i.test(bare)) continue;
         results.push({ file, title, level: match[1].length });
     }
