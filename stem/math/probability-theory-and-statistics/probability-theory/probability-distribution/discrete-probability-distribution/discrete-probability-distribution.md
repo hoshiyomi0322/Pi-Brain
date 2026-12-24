@@ -32,5 +32,9 @@
 |[Mean](../../expected-value.md)|$λ$|
 |[Variance](../../../statistics/variance.md#variance)|$λ$|
 
-# Distributions derived from Bernoulli Trials
-- ### [Distributions derived from Bernoulli Trials](distributions-derived-from-bernoulli-trials.md)
+# [Distributions derived from Bernoulli Trials](distributions-derived-from-bernoulli-trials.md)
+- ### [Bernoulli Distribution](distributions-derived-from-bernoulli-trials.md#bernoulli-distribution)
+- ### [Binomial Distribution](distributions-derived-from-bernoulli-trials.md#binomial-distribution)
+- ### [Poisson Binomial Distribution](distributions-derived-from-bernoulli-trials.md#poisson-binomial-distribution)
+- ### [Geometric Distribution](distributions-derived-from-bernoulli-trials.md#geometric-distribution)
+- ### [Negative Binomial Distribution (Pascal Distribution)](distributions-derived-from-bernoulli-trials.md#negative-binomial-distribution-pascal-distribution)

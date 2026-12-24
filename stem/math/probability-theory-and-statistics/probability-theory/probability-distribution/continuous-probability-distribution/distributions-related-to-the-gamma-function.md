@@ -1,5 +1,5 @@
 # Distributions related to the Gamma Function
-- ### Gamma Function
+- ### [Gamma Function](/stem/math/algebra/calculus/integral-calculus/integral-calculus.md#gamma-function)
 - ### $\text{scale}\times\text{rate}=1$
 
 # Gamma Distribution (scale)

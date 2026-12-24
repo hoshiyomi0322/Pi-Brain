@@ -149,3 +149,6 @@
 - ### Barber Paradox
 
 # Cantor's Diagonal Argument
+
+# Cantor Set
+- ### [Cantor Function](/stem/math/algebra/polynomial-equation-and-function/function/pathological-function/pathological-function.md#cantor-function)

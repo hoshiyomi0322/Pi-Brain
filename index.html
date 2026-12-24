@@ -541,6 +541,7 @@
 
                         const FULL_LINK = /^\[([^\]]+)\]\(\s*([^)\s]+)(?:\s+"[^"]*")?\s*\)$/;
                         const headings = [];
+                        const unresolved = [];
 
                         items.forEach(function (item) {
                             if (!(item.level > 0)) return;
@@ -557,31 +558,34 @@
                                 linkAnchor: '',
                                 searchText: displayTitle.toLowerCase()
                             };
-
+                        
                             const full = item.title.match(FULL_LINK);
                             if (full) {
                                 const target = headingSearch.resolveLink(item.file, full[2]);
                                 const doc = target && docs.get(target.file.toLowerCase());
                                 if (doc) {
-                                    if (!target.anchor) {
-                                        if (doc.searchText.indexOf(entry.searchText) === -1) {
-                                            doc.searchText += ' ' + entry.searchText;
-                                        }
-                                        return;
+                                    // If the link points to a heading within the same document, we don't need to add it to the search index.
+                                    if (!target.anchor && doc.searchText.indexOf(entry.searchText) === -1) {
+                                        doc.searchText += ' ' + entry.searchText;
                                     }
-                                    entry.linkFile = doc.file;
-                                    entry.linkAnchor = target.anchor;
+                                    return;
                                 }
+                                if (target) unresolved.push(item.file + '  →  ' + full[2]);
                             } else if (item.level === 1) {
                                 const self = docs.get(item.file.toLowerCase());
                                 if (self && self.displayTitle.toLowerCase() === displayTitle.toLowerCase()) {
                                     return;
                                 }
                             }
-
+                        
                             headings.push(entry);
                         });
-
+                    
+                        if (unresolved.length) {
+                            console.warn('Pi-Brain search: unresolved target files for full-line link headings：\n' +
+                                unresolved.join('\n'));
+                        }
+                    
                         this.index = Array.from(docs.values()).concat(headings);
                     } catch (error) {
                         console.warn('Pi-Brain heading search: unable to load index', error);
@@ -590,19 +594,25 @@
                 },
 
                 resolveLink: function (fromFile, href) {
-                    if (!href || /^(https?:|mailto:|#|\/)/i.test(href)) return null;
+                    if (!href || /^(https?:|mailto:|#)/i.test(href)) return null;
                     const parts = href.split('#');
                     let rel = parts[0];
                     const anchor = parts[1] || '';
                     try { rel = decodeURI(rel); } catch (e) {}
                     if (!/\.md$/i.test(rel)) return null;
 
-                    const folder = fromFile.indexOf('/') === -1
-                        ? ''
-                        : fromFile.substring(0, fromFile.lastIndexOf('/'));
-                    const segments = ((folder ? folder + '/' : '') + rel).split('/');
+                    let full;
+                    if (rel.charAt(0) === '/') {
+                        full = rel;
+                    } else {
+                        const folder = fromFile.indexOf('/') === -1
+                            ? ''
+                            : fromFile.substring(0, fromFile.lastIndexOf('/'));
+                        full = (folder ? folder + '/' : '') + rel;
+                    }
+
                     const resolved = [];
-                    segments.forEach(function (s) {
+                    full.split('/').forEach(function (s) {
                         if (s === '..') resolved.pop();
                         else if (s !== '.' && s !== '') resolved.push(s);
                     });

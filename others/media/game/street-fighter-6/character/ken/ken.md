@@ -116,6 +116,7 @@
         - 5HK(PC) + [Corner 迅雷 High-Air Combo](./ken-special-move/ken-236k.md#corner-迅雷-high-air-combo)
 - ### 2HK PC Combo
     - 2HK(PC) + [47F OKI](#47f-oki)
+- 跑步中段 + [2MP Combo](#2mp-combo)
 
 # DI Combo
 - ### DI PC Combo

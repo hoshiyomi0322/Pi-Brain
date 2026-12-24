@@ -14,10 +14,10 @@
 - ### Vector
 - ### System of Linear Equations
 
-# [Expression](./expression/expression.md)
-- ### [Equation](expression/expression.md#equation)
-- ### [Conic Section](expression/expression.md#conic-section)
-- ### [Function](expression/expression.md#function)
+# Polynomial, Equation and Function
+- ### [Polynomial](./polynomial-equation-and-function/polynomial/polynomial.md)
+- ### [Equation](./polynomial-equation-and-function/equation/equation.md)
+- ### [Function](./polynomial-equation-and-function/function/function.md)
 
 # Polar Coordinate
 - ### Polar Coordinate

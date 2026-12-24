@@ -25,6 +25,7 @@
 - ### Pell's Equation：$x^2-Dy^2=N$
 
 # Riemann Hypothesis
+- ### Riemann Zeta Function
 
 # Bézout's Identity
 - ### [Extended Euclidean Algorithm](/stem/it/coding/programming-language/data-structures-and-algorithms/algorithm/euclidean-algorithm.md#extended-euclidean-algorithm)

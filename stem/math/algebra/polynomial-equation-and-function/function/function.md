@@ -1,10 +1,3 @@
-# Vector of a function
-- ### Normal Vector
-    - #### A vector that is Perpendicular to a function
-- ### Direction Vector
-    - #### A vector that is Parallel to a function
-- ### $\text{Normal Vector}\cdot \text{Direction Vector}=0$
-
 # Domain, Codomain and Range
 - ### Domain：the set of all input values that the function can accept {#domain}
 - ### Codomain：the set of all potential output values that the function is declared to target {#codomain}
@@ -49,34 +42,35 @@
 
 - $\left(f \circ g\right)\left(x\right) = f\left(g\left(x\right)\right)$
 
-# Equation
-- ### [Equation of the Line](equation/equation-of-the-line.md)
-- ### [Equation of Plane](equation/equation-of-plane.md)
-- ### [Equation of the Line in 3D](equation/equation-of-the-line-in-3d.md)
-- ### Conic Section
-    <img src="./image/conic-section.png" width="40%">
+# Vector of a function
+- ### Normal Vector
+    - #### A vector that is Perpendicular to a function
+- ### Direction Vector
+    - #### A vector that is Parallel to a function
+- ### $\text{Normal Vector}\cdot \text{Direction Vector}=0$
 
-    - ### [Equations of Circle](equation/conic-section/equations-of-circle.md)
-    - ### [Equations of Parabola](equation/conic-section/equations-of-parabola.md)
-    - ### [Equations of Ellipse](equation/conic-section/equations-of-ellipse.md)
-    - ### [Equations of Hyperbola](equation/conic-section/equations-of-hyperbola.md)
+# [Polynomial Functions](./polynomial-functions/polynomial-functions.md)
+- ### [Linear Function](../equation/equation-of-the-line.md)
+- ### [Quadratic Function](./polynomial-functions/polynomial-functions.md#quadratic-function)
+- ### [Cubic Function](./polynomial-functions/polynomial-functions.md#cubic-function)
+- ### [Characteristics of Polynomial Functions](./polynomial-functions/polynomial-functions.md#characteristics-of-polynomial-functions)
 
-# Polynomial
-- ### Polynomial Inequality
-- ### Polynomial Interpolation
+# Transcendental function
+- ### Exponential Function
+- ### Logarithmic Function
+- ### Trigonometric Functions
 
-# Function
-- ### Polynomial Functions
-    - #### [Linear Function](equation/equation-of-the-line.md)
-    - #### Quadratic Function
-    - #### Cubic Function
-- ### Transcendental function
-    - #### Exponential Function
-    - #### Logarithmic Function
-    - #### Trigonometric Functions
-- ### Piecewise Function
-    - #### Step Function
-- ### Absolute Value Function
-- ### Error Function (erf)
-- ### Kronecker Delta
+# Piecewise Function
+- ### Step Function
 
+# [Pathological Function](./pathological-function/pathological-function.md)
+- ### [Weierstrass Function](./pathological-function/pathological-function.md#weierstrass-function)
+- ### [Thomae's Function (Riemann Function)](./pathological-function/pathological-function.md#thomaes-function-riemann-function)
+- ### [Dirichlet Function](./pathological-function/pathological-function.md#dirichlet-function)
+- ### [Cantor Function](./pathological-function/pathological-function.md#cantor-function)
+
+# Absolute Value Function
+
+# Error Function (erf)
+
+# Kronecker Delta

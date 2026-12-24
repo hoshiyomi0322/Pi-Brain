@@ -45,3 +45,17 @@
 - ### [Integration by Parts](./integration-techniques/integration-by-parts.md)
 - ### [Partial Fraction Decomposition](./integration-techniques/partial-fraction-decomposition.md)
 - ### [Reduction Formula](../calculus-of-trigonometric-and-hyperbolic-functions/reduction-formula.md)
+
+# Riemann Integral
+
+# Lebesgue Integral
+- ### [Pathological Function](../../polynomial-equation-and-function/function/pathological-function/pathological-function.md)
+
+# Gaussian Integral
+- $\int^{\infty}_{-\infty}{e^{-x^2} \, dx} = \sqrt{π}$
+
+# Euler Integral
+- ### Beta Function
+    - $B\left(x,~y\right)=\frac{Γ\left(x\right)Γ\left(y\right)}{Γ\left(x+y\right)}$
+- ### Gamma Function
+    - $Γ\left(x\right) = \left(x-1\right)! = \int^{\infty}_{0}{t^{x-1}e^{-t} \, dt}$

@@ -36,6 +36,11 @@
 |[Mean](../../expected-value.md)|$\exp{\left(μ+\frac{σ^2}{2}\right)}$|
 |[Variance](../../../statistics/variance.md#variance)|$\left(\exp{\left(σ^2\right)}-1\right)\cdot\exp{\left(2μ+σ^2\right)}$|
 
-# Distributions related to the Gamma Function
-- ### [Distributions related to the Gamma Function](distributions-related-to-the-gamma-function.md)
+# [Distributions related to the Gamma Function](distributions-related-to-the-gamma-function.md)
+- ### [Gamma Distribution (scale)](distributions-related-to-the-gamma-function.md#gamma-distribution-scale)
+- ### [Gamma Distribution (rate)](distributions-related-to-the-gamma-function.md#gamma-distribution-rate)
+- ### [Exponential Distribution](distributions-related-to-the-gamma-function.md#exponential-distribution)
+- ### [Erlang Distribution](distributions-related-to-the-gamma-function.md#erlang-distribution)
+- ### [Weibull Distribution](distributions-related-to-the-gamma-function.md#weibull-distribution)
+- ### [Beta Distribution](distributions-related-to-the-gamma-function.md#beta-distribution)
 
