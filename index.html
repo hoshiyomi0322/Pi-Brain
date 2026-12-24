@@ -739,7 +739,11 @@
                                 'click',
                                 function (event) {
                                     event.preventDefault();
-
+                                    if (window.matchMedia('(max-width: 768px)').matches) {
+                                        document.body.classList.remove('close');
+                                        var searchInput = document.querySelector('.pi-heading-search-input');
+                                        if (searchInput) searchInput.blur();
+                                    }
                                     const file = this.dataset.file;
                                     const title = this.dataset.title;
 
