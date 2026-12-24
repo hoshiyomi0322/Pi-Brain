@@ -21,7 +21,7 @@
 - ### [必殺技, 特殊技 Combo](arjun-special-move.md)
 
 # Heavy Attack Combo
-- ### 5HP Cobmo
+- ### 5HP Combo
     - 5HP*2 + SA2/SA3
     - (5HP*2 + 5HK) + [5F打摔擇](#5f打摔擇-4f5f)
     - Corner
@@ -98,10 +98,10 @@
 
 # DI Combo
 - ### DI PC Combo
-    - DI(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Cobmo](#5hp-cobmo))
+    - DI(PC) + (前ステ + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Combo](#5hp-combo))
     - DI(PC) + (8 + delay + JMP + 強肩撞) + SA1/SA2
 - ### Wall Splat Combo
-    - DI(Wall spalt) + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Cobmo](#5hp-cobmo)
+    - DI(Wall spalt) + [2HP Air Combo](#2hp-air-combo)/[2HK High-Air Combo](#2hk-high-air-combo)/[5HP Combo](#5hp-combo)
     - #### 帶地刺 Wall Splat Combo
         - DI(Wall spalt) + [中地刺肩撞 Combo](arjun-special-move.md#中地刺肩撞-combo)/[OD地刺肩撞 Combo](arjun-special-move.md#od地刺肩撞-combo)
 - ### Stun Combo

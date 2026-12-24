@@ -50,7 +50,7 @@
     - OD推掌派生 + [75F 地刺 OKI](arjun.md#75f-地刺-oki-74f75f)/SA2/SA3
 
 # 強推掌 PC Combo
-- 強推掌(PC) + [2HP Air Combo](arjun.md#2hp-air-combo)/[2HK High-Air Combo](arjun.md#2hk-high-air-combo)/[5HP Cobmo](arjun.md#5hp-cobmo)
+- 強推掌(PC) + [2HP Air Combo](arjun.md#2hp-air-combo)/[2HK High-Air Combo](arjun.md#2hk-high-air-combo)/[5HP Combo](arjun.md#5hp-combo)
 
 # 肩撞 Combo
 - ### 弱肩撞 Combo

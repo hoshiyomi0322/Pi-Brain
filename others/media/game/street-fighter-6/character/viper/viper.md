@@ -95,7 +95,7 @@
     - ### 5HP PC Combo
         - 5HP(PC) + [2MP Combo](#2mp-combo)
         - 5HP(PC) + (大跳-cancel + 強Thunder-cancel + [2HP Combo](#2hp-combo))
-    - ### 5HK PC Cobmo
+    - ### 5HK PC Combo
         - Far/Corner：5HK(PC) + (前大跳 + delay + [JHK Combo](#jhk-combo))
         - Close/Corner：5HK(PC) + [2HP Combo](#2hp-combo)/[5HP Combo](#5hp-combo)/[5HK Combo](#5hk-combo)
 
