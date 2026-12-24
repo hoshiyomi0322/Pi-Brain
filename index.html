@@ -84,6 +84,67 @@
         }
         var piLinkTimer = null;
 
+        var piExistCache = {};
+        function piFileExists(path) {
+            if (!piExistCache.hasOwnProperty(path)) {
+                var url = new URL(
+                    path.split('/').map(encodeURIComponent).join('/'),
+                    location.href.split('#')[0]
+                ).href;
+                piExistCache[path] = fetch(url, { method: 'HEAD' }).then(
+                    function (r) { return r.ok; },
+                    function () { return false; }
+                );
+            }
+            return piExistCache[path];
+        }
+
+        async function piFindParentTarget(currentFile) {
+            var dirs = currentFile.split('/');
+            var fileName = dirs.pop();
+            if (!dirs.length) return null;
+        
+            var folder = dirs[dirs.length - 1];
+            if (fileName.toLowerCase() === folder.toLowerCase() + '.md') {
+                dirs.pop();
+            }
+            while (dirs.length) {
+                var candidate = dirs.join('/') + '/' + dirs[dirs.length - 1] + '.md';
+                if (await piFileExists(candidate)) return candidate;
+                dirs.pop();
+            }
+            return null;
+        }
+
+        var piParentToken = 0;
+        async function piUpdateParentLink(currentFile) {
+            var token = ++piParentToken;
+            var sidebar = document.querySelector('.sidebar');
+            if (!sidebar) return;
+        
+            var box = sidebar.querySelector('.pi-parent-link');
+            if (!box) {
+                box = document.createElement('div');
+                box.className = 'pi-parent-link';
+                box.appendChild(document.createElement('a'));
+                var search = sidebar.querySelector('.pi-heading-search');
+                if (search) sidebar.insertBefore(box, search);
+                else sidebar.appendChild(box);
+            }
+            box.style.display = 'none';
+        
+            var target = currentFile ? await piFindParentTarget(currentFile) : null;
+            if (token !== piParentToken || !target) return;
+        
+            var name = target.split('/').pop().replace(/\.md$/i, '')
+                .replace(/-/g, ' ')
+                .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+            var a = box.firstChild;
+            a.textContent = '← ' + name;
+            a.setAttribute('href', '#/' + target.replace(/\.md$/i, ''));
+            box.style.display = '';
+        }
+
         window.$docsify = {
             name: 'Pi-Brain',
             homepage: 'index.md',
@@ -362,6 +423,7 @@
                         }, 0);
 
                         if (window.piHeadingSearch) window.piHeadingSearch.scrollToTarget();
+                        piUpdateParentLink(vm.route.file);
                     });
                 }
             ]

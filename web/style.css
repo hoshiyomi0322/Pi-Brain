@@ -653,3 +653,18 @@ mjx-container::-webkit-scrollbar-thumb {
 .pi-code-copy.is-copied .pi-code-copy-tip {
     display: block;
 }
+
+.pi-parent-link {
+    margin: 0 15px 8px;
+    text-align: left;
+}
+.pi-parent-link a {
+    display: inline-block;
+    color: #ffffff !important;
+    font-size: 19px !important;
+    line-height: 2.2em !important;
+    text-decoration: underline;
+}
+.pi-parent-link a:hover {
+    opacity: 0.8;
+}
