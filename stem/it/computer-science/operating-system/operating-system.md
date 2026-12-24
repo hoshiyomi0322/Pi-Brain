@@ -6,7 +6,7 @@
     - #### Example：iOS
 
 # Operating System Services
-<div align="center"><img src="./image/operating-system-services.png" width="60%"></div>
+<div align="center"><img src="./image/operating-system-services.png" width="40%"></div>
 
 - ### User Interface (UI)：allows users to interact with the system
     - #### [Batch Interface](./process-management/process-management.md#batch-interface)
@@ -123,7 +123,7 @@
 - ### [File System](file-system.md)
 
 # [Linux](./linux/linux.md)
-<div align="center"><img src="./image/linux.png" width="30%"></div>
+<div align="center"><img src="./image/linux.png" width="20%"></div>
 
 - ### [Bash](/stem/it/cli/bash/bash.md)
 - ### Linux Distribution (Linux Distro)
