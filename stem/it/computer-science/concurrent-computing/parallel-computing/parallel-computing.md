@@ -17,7 +17,7 @@
 - ### [Distributed Memory](./multiprocessing/memory-architecture/distributed-memory.md)
 
 # [Pipeline](./pipeline/pipeline.md)
-- ### [Pipeline Hazard](./pipeline/pipeline-hazard.md)
+- ### [Pipeline Hazard](./pipeline/pipeline-hazard/pipeline-hazard.md)
 
 # Out-of-Order Execution
 - ### Scoreboarding

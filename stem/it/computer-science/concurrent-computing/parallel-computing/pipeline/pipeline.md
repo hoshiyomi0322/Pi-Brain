@@ -2,8 +2,8 @@
 - ### Instruction Pipeline
 - ### Arithmetic Pipeline
 
-# [Pipeline Hazard](pipeline-hazard.md)
-- ### [Pipeline Hazard Solution](pipeline-hazard.md#pipeline-hazard-solution)
+# [Pipeline Hazard](./pipeline-hazard/pipeline-hazard.md)
+- ### [Pipeline Hazard Solution](./pipeline-hazard/pipeline-hazard.md#pipeline-hazard-solution)
 
 # Five-Stage Pipeline
 <div align="center"><img src="./image/five-stage-pipeline.png" width="50%"></div>

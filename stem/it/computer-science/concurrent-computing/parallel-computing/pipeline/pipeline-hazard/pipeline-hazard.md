@@ -23,7 +23,7 @@
 
 # Dynamic Branch Prediction
 - ### 1-bit Predictor
-    <img src="./image/1-bit-predictor.png" width="55%">
+    <img src="./image/1-bit-predictor.png" width="30%">
 - ### 2-bit Predictor
-    <img src="./image/2-bit-predictor.png" width="55%">
+    <img src="./image/2-bit-predictor.png" width="30%">
 
