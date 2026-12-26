@@ -28,7 +28,7 @@
 - ### 弱旋風腳 Combo
     - 弱旋風腳 + [弱昇竜 Combo](#弱昇竜-combo)/[中昇竜 Combo](#中昇竜-combo)/SA2
 - ### 中旋風腳 Combo
-    - 中旋風腳 + (前ステ*2 + [5F打摔擇](../ken.md#5f打摔擇-4f5f))
+    - 中旋風腳 + [44F OKI](../ken.md#44f-oki)
 - ### 強旋風腳 Combo
     - 強旋風腳
 - ### OD旋風腳 Combo

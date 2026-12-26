@@ -59,6 +59,7 @@
     - SA2 + (2MK + 5HP + 裂縫) + (前ステ + 5HP + 中弾 + 2LP) + Reset(DI/コマ投げ)
     - SA2 + (2MK + 前ステ + 2HP + OD裂縫) + (前ステ + 中弾 + 2LP) + Reset(DI)
     - SA2 + (2HP + OD裂縫) + (4MP + 5MP + 2MP) + Reset(DI)
+    - SA2 + (5MK + 中風神) + [Corner 騙對手DI Air Reset](jp-sa2.md#corner-騙對手di-air-reset)
 
 # 投げ SA2 Reset
 - SA2 + (2MK + 5HK + 2MP + delay(no cancel) + 強裂縫) + [Midscreen 裂縫 投げ擇](../jp-special-move/jp-departure/jp-departure-mix-up.md#midscreen-裂縫-投げ擇)

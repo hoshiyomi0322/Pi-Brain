@@ -24,15 +24,15 @@
         - 強迅雷強派生 + 消費(2HK) + [5F打摔擇](../ken.md#5f打摔擇-4f5f)
 
 # Corner 弱迅雷 Air Combo
-- 弱迅雷弱派生 + [強昇竜 Air Combo](ken-special-move.md#強昇竜-air-combo)/[OD旋風腳 Combo](ken-special-move.md#od旋風腳-combo)/SA1/SA2
+- 弱迅雷弱派生 + [44F OKI](../ken.md#44f-oki)/[強昇竜 Air Combo](ken-special-move.md#強昇竜-air-combo)/[OD旋風腳 Combo](ken-special-move.md#od旋風腳-combo)/SA1/SA2
 - 弱迅雷弱派生 + (弱昇竜 + OD昇竜/SA1/[SA3 Combo](../ken.md#sa3-combo))
 - 弱迅雷強派生 + [SA3 Combo](../ken.md#sa3-combo)
-- [中迅雷中派生 OKI](../ken.md#中迅雷中派生-oki-46f48f)
+- [中迅雷中派生 OKI](../ken.md#中迅雷中派生-oki-45f48f)
 
 # Corner 弱迅雷 High-Air Combo
 - 弱迅雷delay弱派生 + [強昇竜 Air Combo](ken-special-move.md#強昇竜-air-combo)/[OD旋風腳 Combo](ken-special-move.md#od旋風腳-combo)/SA1/SA2/[SA3 Combo](../ken.md#sa3-combo)
 - 弱迅雷delay弱派生 + 消費(弱昇竜) + OD昇竜/SA1/[SA3 Combo](../ken.md#sa3-combo)
-- [中迅雷中派生 OKI](../ken.md#中迅雷中派生-oki-46f48f)
+- [中迅雷中派生 OKI](../ken.md#中迅雷中派生-oki-45f48f)
 
 # Corner OD迅雷 Air Combo
 - ### Corner OD迅雷強派生 Air Combo

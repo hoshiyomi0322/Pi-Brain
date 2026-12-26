@@ -72,6 +72,7 @@
         - (OD弾 + 中弾) + (delay(等裂縫引爆) + [Corner 地刺 Highest-Air Combo](../jp-special-move/jp-special-move.md#corner-地刺-highest-air-combo))
 - #### F式 SA2 Reset
     - SA2 + (弱風神 + 中風神) + [Corner 裂縫F式 OKI](../jp.md#corner-裂縫f式-oki-110f)
+- SA2 + 弱風神*2 + [Corner 騙對手DI Air Reset](jp-sa2.md#corner-騙對手di-air-reset)
 
 # Corner 2HP SA2 Αir Combo
 - SA2 + 消費(5LP/前ステ) + ガード(5HK + 5HP) + (5HP/5HK + [Corner 6HK 強風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-強風神-combo))

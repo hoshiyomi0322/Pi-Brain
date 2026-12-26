@@ -20,7 +20,6 @@
 # Corner OD裂縫 Air Combo
 - ### Corner 風神 OD裂縫 Air Combo
     - #### Corner 風神 OD裂縫 1裂縫 Air Combo (no delay)
-        - 消費(2HP + 2HK) + [Corner 6HK High-Air Combo](../../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-high-air-combo)
         - [Close JMK Air Combo](../../jp.md#close-jmk-air-combo)
     - #### Corner 風神 OD裂縫 2裂縫 Air Combo (need delay or 消費)
         - (OD裂縫 + 5HP + 中弾) + 消費(6HK) + [Corner 地刺 Highest-Air Combo](../jp-special-move.md#corner-地刺-highest-air-combo)
@@ -37,9 +36,9 @@
     - (OD裂縫 + delay + 6HK + 中弾) + (delay + [Corner 風神 OD裂縫 Air Combo](#corner-風神-od裂縫-air-combo)/[Corner OD裂縫 Air Reset](#corner-od裂縫-air-reset))
     - [Corner OD裂縫 Air Reset](#corner-od裂縫-air-reset)
 - ### Corner 弱弾 OD裂縫 Air Combo
-    - delay + [Corner 6HK 中風神 Combo](../../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo)
+    - 消費(2HP + 2HK) + [Corner 6HK High-Air Combo](../../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-high-air-combo)
     - 消費(5MK/2MK) + [Corner 6HK中弾 OD裂縫 Air Combo](#corner-6hk中弾-od裂縫-air-combo)
-    - (前ステ + delay) + [Corner 6HK中弾 OD裂縫 Air Combo](#corner-6hk中弾-od裂縫-air-combo)
+    - 消費(前ステ + delay) + [Corner 6HK中弾 OD裂縫 Air Combo](#corner-6hk中弾-od裂縫-air-combo)
 - ### Corner バクステ6HK OD裂縫 Air Combo
     - delay + [Corner 6HK 中風神 Combo](../../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo)
     - 前ステ + [Corner 6HK中弾 OD裂縫 Air Combo](#corner-6hk中弾-od裂縫-air-combo)

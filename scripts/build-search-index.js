@@ -38,7 +38,6 @@ function parse(markdown, file) {
 
         const bare = title.replace(/^[\s*_`\[]+/, '');
         if (!title || /\bexamples?\b/i.test(title)) continue;
-        if (/combo/i.test(title)) continue;
         if (/^definition\b/i.test(bare)) continue;
         results.push({ file, title, level: match[1].length });
     }
@@ -111,7 +110,36 @@ const sources = new Map(
   files.map((f) => [f, fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/^\uFEFF/, '')])
 );
 
-const index = files.flatMap((f) => [{ file: f, title: '', level: 0 }, ...parse(sources.get(f), f)]);
+const HIDE_PREFIX = 'others/media/game/street-fighter-6/character/';
+
+// characterRule returns 'normal', 'doc-only', or 'hidden' based on the file path.
+function characterRule(f) {
+  if (!f.toLowerCase().startsWith(HIDE_PREFIX)) return 'normal';
+  const segs = f.slice(HIDE_PREFIX.length).split('/');
+  if (segs.length < 2) return 'normal';
+  const folder = segs[0].toLowerCase();
+  return segs.length === 2 && segs[1].toLowerCase() === folder + '.md'
+    ? 'doc-only'
+    : 'hidden';
+}
+const hidden = new Set(
+  files.filter((f) => characterRule(f) === 'hidden').map((f) => f.toLowerCase())
+);
+
+const index = files.flatMap((f) => {
+  const rule = characterRule(f);
+  if (rule === 'hidden') return [];
+  const entries = [{ file: f, title: '', level: 0 }];
+  if (rule === 'doc-only') return entries;
+
+  // only include headings that don't link to hidden files
+  return entries.concat(parse(sources.get(f), f).filter((h) => {
+    const m = h.title.match(FULL_LINK);
+    if (!m) return true;
+    const target = resolveHref(f, m[2].split('#')[0]);
+    return !(target && hidden.has(target.toLowerCase()));
+  }));
+});
 
 function findParentMain(file) {
   const dirs = file.split('/');
@@ -140,7 +168,7 @@ files.forEach((f) => {
     if (!h.text) continue;
     const target = resolveHref(parent, h.href);
     if (target && target.toLowerCase() === f.toLowerCase()) {
-      names[f.toLowerCase()] = h.text;   // 取第一個
+      names[f.toLowerCase()] = h.text;
       break;
     }
   }
@@ -149,5 +177,6 @@ files.forEach((f) => {
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(index));
 fs.writeFileSync(OUT_NAMES, JSON.stringify(names));
-console.log(`Wrote ${index.length - files.length} headings to ${path.relative(ROOT, OUT)}`);
+const docCount = index.filter((i) => i.level === 0).length;
+console.log(`Wrote ${index.length - docCount} headings to ${path.relative(ROOT, OUT)}`);
 console.log(`Wrote ${Object.keys(names).length} names to ${path.relative(ROOT, OUT_NAMES)}`);

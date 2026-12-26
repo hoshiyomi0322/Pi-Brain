@@ -34,6 +34,16 @@
 # Corner F式 Extension Combo
 - 強裂縫 + 前ステ + (5HP + 地刺) + [Corner OD裂縫F式 OKI](../jp.md#corner-od裂縫f式-oki-82f)
 
+# Corner 騙對手DI Air Reset
+- (裂縫 + 地刺) + [DI擇](#di擇)/[中下擇](#中下擇)
+    - #### DI擇
+        - 消費(DI) + (delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
+        - 對手 DI：消費(DI) + 反DI
+    - #### 中下擇
+        - 消費(2LP) + Reset(中弾/強弾) + (delay + [Corner 6HK 中風神 Combo](../jp-heavy-attack-combo/jp-6hk-combo.md#corner-6hk-中風神-combo))
+    - ガード
+        - SA2 + 弱風神*2 + (裂縫 + 地刺) + ガード([DI擇](#di擇)/[中下擇](#中下擇)) + [強TC Combo](../jp.md#強tc-combo)
+
 # SA2 Combo
 - ### [General SA2 Combo](general-sa2.md)
 - ### [ガード SA2 Combo](blocked-sa2.md)

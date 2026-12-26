@@ -658,10 +658,7 @@
                                 unresolved.join('\n'));
                         }
                     
-                        const visibleDocs = Array.from(docs.values()).filter(function (d) {
-                            return !/combo/i.test(d.file) && !/combo/i.test(d.displayTitle);
-                        });
-                        this.index = visibleDocs.concat(headings);
+                        this.index = Array.from(docs.values()).concat(headings);
                     } catch (error) {
                         console.warn('Pi-Brain heading search: unable to load index', error);
                     }
