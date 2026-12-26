@@ -8,7 +8,6 @@
 - ### [Arch Linux](./linux-distro/arch-linux/arch-linux.md)
 - ### Fedora Linux
 
-
 # Linux Process
 - ### Process Creation
     - ### fork()
@@ -31,6 +30,13 @@
     - #### File Descriptor Table
         <img src="./image/file-descriptor-table.png" width="50%">
 - ### [Process Management in Bash](/stem/it/cli/bash/basic-command-in-bash/process-management-in-bash.md)
+
+# Memory Map (mmap)
+|[System Call (Syscall)](../operating-system.md#system-call-syscall)|Definition|
+|:---:|:---:|
+|`mmap()`|Memory Map|
+|`munmap()`|Memory Unmap|
+- ### [Virtual Memory](../memory-management/virtual-memory/virtual-memory.md)
 
 # Virtual File System (VFS)
 - ### Objects
