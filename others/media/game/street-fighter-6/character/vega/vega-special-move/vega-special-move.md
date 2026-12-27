@@ -10,7 +10,7 @@
 - ### 中剪刀腳 Combo
     - 中剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)
 - ### 強剪刀腳 Combo
-    - 強剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)
+    - 強剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)/SA3
 - ### OD剪刀腳 Combo
     - OD剪刀腳 + [埋炸彈 High-Air Combo](vega-214p.md#埋炸彈-high-air-combo)/[中Psycho-crusher Combo](vega-psycho-crusher.md#中psycho-crusher-combo)/[DR 5MP Air Combo](../vega.md#dr-5mp-air-combo)
     - OD剪刀腳 + [5HP Air Combo](../vega.md#5hp-air-combo)

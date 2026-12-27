@@ -48,7 +48,7 @@
     - 中埋炸彈(帶炸彈) + SA1/(delay + SA3)
     - ガード(中埋炸彈(帶炸彈)) + [帶炸彈 埋炸彈 ガード後 Combo](#帶炸彈-埋炸彈-ガード後-combo)
 - ### 帶炸彈 強埋炸彈 Combo
-    - 強埋炸彈(帶炸彈) + SA1/(delay + SA3)/[OD埋炸彈 Air Combo](#od埋炸彈-air-combo)
+    - 強埋炸彈(帶炸彈) + SA1/[弱Psycho-crusher Air Combo](vega-psycho-crusher.md#弱psycho-crusher-air-combo)/[OD埋炸彈 Air Combo](#od埋炸彈-air-combo)
     - 強埋炸彈(帶炸彈) + (3HK + [24F OKI](../vega.md#24f-oki))
     - 強埋炸彈(帶炸彈) + (DR + 2LP) + [埋炸彈 High-Air Combo](#埋炸彈-high-air-combo)/[OD剪刀腳 Air Combo](vega-special-move.md#od剪刀腳-air-combo)
     - Corner：強埋炸彈(帶炸彈) + [弱埋炸彈 Air Combo](#弱埋炸彈-air-combo)
