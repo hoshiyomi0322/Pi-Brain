@@ -32,13 +32,13 @@
 - ### 5HP Air Combo
     - 5HP + SA1/SA2/SA3
 - ### 2HP Combo
-    - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)
+    - 2HP + [Heavy Cancel Combo](#heavy-cancel-combo)/[Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-combo)
 - ### 2HP Air Combo
     - 2HP + [埋炸彈 High-Air Combo](./vega-special-move/vega-214p.md#埋炸彈-high-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)/[Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-air-combo)
 - ### 5HK Combo
     - 5HK + [2MP Combo](#2mp-combo)
 - ### 4HK Combo
-    - 4HK + [Heavy Cancel Combo](#heavy-cancel-combo)/[2LP Combo](#2lp-combo)
+    - 4HK + [Heavy Cancel Combo](#heavy-cancel-combo)/[Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-combo)/[2LP Combo](#2lp-combo)
     - ガード(4HK) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### Close 3HK Combo
     - 3HK + [DI OKI](#di-oki-25f26f)
@@ -58,7 +58,7 @@
 
 # Medium Attack Combo
 - ### 5MP Combo
-    - 5MP + [Medium Cancel Combo](#medium-cancel-combo)
+    - 5MP + [Heavy Cancel Combo](#heavy-cancel-combo)
     - (5MP + 6HP/2HK) + [3F打摔擇](#3f打摔擇-2f3f)
     - Close：5MP + [2MP Combo](#2mp-combo)
     - ガード
@@ -130,7 +130,8 @@
 
 # Cancel Combo
 - ### Heavy Cancel Combo
-    - [Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#psycho-crusher-combo)/[埋炸彈 Combo](./vega-special-move/vega-214p.md)/[剪刀腳 Combo](./vega-special-move/vega-special-move.md#剪刀腳-combo)
+    - [埋炸彈 Combo](./vega-special-move/vega-214p.md)/[剪刀腳 Combo](./vega-special-move/vega-special-move.md#剪刀腳-combo)
+    - [中Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#中psycho-crusher-combo)/[OD Psycho-crusher Combo](./vega-special-move/vega-psycho-crusher.md#od-psycho-crusher-combo)
     - CDR + [DR 5HK Combo](#dr-5hk-combo)
 - ### Medium Cancel Combo
     - [中埋炸彈 Combo](./vega-special-move/vega-214p.md#中埋炸彈-combo)/[OD埋炸彈 Combo](./vega-special-move/vega-214p.md#od埋炸彈-combo)
