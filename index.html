@@ -637,8 +637,11 @@
                                 const target = headingSearch.resolveLink(item.file, full[2]);
                                 const doc = target && docs.get(target.file.toLowerCase());
                                 if (doc) {
-                                    if (!target.anchor && doc.searchText.indexOf(entry.searchText) === -1) {
-                                        doc.searchText += ' ' + entry.searchText;
+                                    if (!target.anchor) {
+                                        if (doc.searchText.indexOf(entry.searchText) === -1) {
+                                            doc.searchText += ' ' + entry.searchText;
+                                        }
+                                        doc.altTitles.push(entry.searchText);
                                     }
                                     return;
                                 }
@@ -658,7 +661,24 @@
                                 unresolved.join('\n'));
                         }
                     
-                        this.index = Array.from(docs.values()).concat(headings);
+                        const norm = function (s) { return String(s).toLowerCase().replace(/\s+/g, ' ').trim(); };
+                        const docTitles = new Set();
+                        docs.forEach(function (d) {
+                            docTitles.add(norm(d.displayTitle));
+                            d.altTitles.forEach(function (t) { docTitles.add(norm(t)); });
+                        });
+                        let kept = headings.filter(function (h) {
+                            return !docTitles.has(norm(h.displayTitle));
+                        });
+                        const linkedTitles = new Set();
+                        kept.forEach(function (h) {
+                            if (h.linkFile) linkedTitles.add(norm(h.displayTitle));
+                        });
+                        kept = kept.filter(function (h) {
+                            return h.linkFile || !linkedTitles.has(norm(h.displayTitle));
+                        });
+                        
+                        this.index = Array.from(docs.values()).concat(kept);
                     } catch (error) {
                         console.warn('Pi-Brain heading search: unable to load index', error);
                     }
