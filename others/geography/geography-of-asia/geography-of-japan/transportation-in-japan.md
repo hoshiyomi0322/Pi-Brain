@@ -72,7 +72,7 @@
 - ### [京阪電気鉄道 (けいはんでんきてつどう)](./prefectures-of-japan/honshu/kansai/kansai.md#京阪電気鉄道-けいはんでんきてつどう)
 
 # JR (ジェイアール、Japan Railways)
-<div align="center"><img src="./image/japan-railways.png" width="35%"></div>
+<div align="center"><img src="./image/japan-railways.png" width="15%"></div>
 
 - ### JR北海道
 - ### JR東日本

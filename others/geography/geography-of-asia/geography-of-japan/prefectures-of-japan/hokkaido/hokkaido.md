@@ -1,6 +1,6 @@
 - ### 蝦夷地 (えぞち)
 - ### 北方四島 (ほっぽうよんとう)
-    <img src="./image/northern-territories.png" width="40%">
+    <img src="./image/northern-territories.png" width="20%">
 
     - #### 択捉島 (えとろふとう)
     - #### 国後島 (くなしりとう)

@@ -1,5 +1,5 @@
 # 沖縄本島 (おきなわほんとう)
-<div align="center"><img src="./image/okinawa-island.png" width="50%"></div>
+<div align="center"><img src="./image/okinawa-island.png" width="25%"></div>
 
 # 沖縄市 (おきなわし)
 
@@ -46,4 +46,4 @@
 - ### イオンモール沖縄ライカム (AEON MALL OKINAWA RYCOM)
 
 # 沖縄都市モノレール (ゆいレール)
-<div align="center"><img src="./image/yui-rail.png" width="90%"></div>
+<div align="center"><img src="./image/yui-rail.png" width="50%"></div>

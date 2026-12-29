@@ -1,5 +1,5 @@
 # 鹿児島県 (かごしまけん)
-<div align="center"><img src="./image/kagoshima.png" width="90%"></div>
+<div align="center"><img src="./image/kagoshima.png" width="50%"></div>
 
 - ### 大隅半島 (おおすみはんとう)：鹿児島県東部
     - #### 桜島 (さくらじま)

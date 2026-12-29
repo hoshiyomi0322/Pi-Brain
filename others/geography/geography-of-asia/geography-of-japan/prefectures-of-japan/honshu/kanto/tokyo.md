@@ -1,10 +1,10 @@
 # 東京都 (とうきょうと)
-<div align="center"><img src="./image/tokyo.png" width="80%"></div>
+<div align="center"><img src="./image/tokyo.png" width="40%"></div>
 
 - ### [東京23区 (特別区)](#東京23区-特別区-1)
-    <img src="./image/special-wards-of-tokyo.png" width="40%">
+    <img src="./image/special-wards-of-tokyo.png" width="20%">
 - ### 多摩地域 (たまちいき)
-    <img src="./image/tama.png" width="65%">
+    <img src="./image/tama.png" width="35%">
 
     - ### [東京26市](#東京26市-1)
     - ### [西多摩郡 (にしたまぐん)](#西多摩郡-にしたまぐん-1)

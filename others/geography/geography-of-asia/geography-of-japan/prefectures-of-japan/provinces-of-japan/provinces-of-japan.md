@@ -1,13 +1,13 @@
 # 令制国 (りょうせいこく)
 - ### 五畿七道 (ごきしちどう)
-    <img src="./image/gokishichido.png" width="80%">
+    <img src="./image/gokishichido.png" width="50%">
 
     - ### [五畿 (ごき)、畿内 (きない)](#五畿-ごき畿内-きない近畿-関西)
     - ### [七道 (しちどう)](shichido.md)
 - ### [北海道](#北海道-ほっかいどう)
 
 # 五畿 (ごき)、畿内 (きない)：[近畿 (関西)](../honshu/kansai/kansai.md)
-<div align="center"><img src="./image/kinai.png" width="30%"></div>
+<div align="center"><img src="./image/kinai.png" width="10%"></div>
 
 - ### 山城国 (やましろのくに)：[京都府](../honshu/kansai/kyoto.md)南部
 - ### 河内国 (かわちのくに)：[大阪府](../honshu/kansai/osaka.md)東部
@@ -16,7 +16,7 @@
 - ### 大和国 (やまとのくに)：[奈良県](../honshu/kansai/nara.md)
 
 # [北海道 (ほっかいどう)](../hokkaido/hokkaido.md)
-<div align="center"><img src="./image/hokkaido.png" width="60%"></div>
+<div align="center"><img src="./image/hokkaido.png" width="30%"></div>
 
 - ### 渡島国 (おしまのくに)
 - ### 後志国 (しりべしのくに)

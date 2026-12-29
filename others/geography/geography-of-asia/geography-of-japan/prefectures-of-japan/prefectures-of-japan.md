@@ -1,5 +1,18 @@
 - ### [都道府県](#1都1道2府43県) > [市区町村](#市区町村-しくちょうそん基礎自治体-きそじちたい) > [丁目](#丁目-ちょうめ) > [番地](#番地-ばんち) > [号](#号-ごう)
 
+# 日本の地域 (にほんのちいき)
+<div align="center"><img src="./image/regions-of-japan.png" width="40%"></div>
+
+- ### [北海道 (ほっかいどう)](hokkaido/hokkaido.md)
+- ### 本州 (ほんしゅう)
+    - ### [東北 (とうほく)](honshu/tohoku/tohoku.md)
+    - ### [関東 (かんとう)](honshu/kanto/kanto.md)
+    - ### [中部 (ちゅうぶ)](honshu/chubu/chubu.md)
+    - ### [近畿 (きんき)、関西 (かんさい)](honshu/kansai/kansai.md)
+    - ### [中国 (ちゅうごく)](honshu/chugoku/chugoku.md)
+- ### [四国 (しこく)](shikoku/shikoku.md)
+- ### [九州 (きゅうしゅう)](kyushu/kyushu.md)
+
 # 1都1道2府43県
 - ### 都 (と)：[東京都](honshu/kanto/tokyo.md)
     - #### [特別区 (とくべつく)](#特別区とくべつく-1)
@@ -32,21 +45,10 @@
 - ### 番地 (ばんち)
 - ### 号 (ごう)
 
-# 日本の地域 (にほんのちいき)
-<div align="center"><img src="./image/regions-of-japan.png" width="40%"></div>
-
-- ### [北海道 (ほっかいどう)](hokkaido/hokkaido.md)
-- ### 本州 (ほんしゅう)
-    - ### [東北 (とうほく)](honshu/tohoku/tohoku.md)
-    - ### [関東 (かんとう)](honshu/kanto/kanto.md)
-    - ### [中部 (ちゅうぶ)](honshu/chubu/chubu.md)
-    - ### [近畿 (きんき)、関西 (かんさい)](honshu/kansai/kansai.md)
-    - ### [中国 (ちゅうごく)](honshu/chugoku/chugoku.md)
-- ### [四国 (しこく)](shikoku/shikoku.md)
-- ### [九州 (きゅうしゅう)](kyushu/kyushu.md)
-
-# 令制国
-- ### [令制国](provinces-of-japan/provinces-of-japan.md)
+# [令制国 (りょうせいこく)](provinces-of-japan/provinces-of-japan.md)
+- ### [五畿 (ごき)、畿内 (きない)](./provinces-of-japan/provinces-of-japan.md#五畿-ごき畿内-きない近畿-関西)
+- ### [七道 (しちどう)](./provinces-of-japan/shichido.md)
+- ### [北海道](./provinces-of-japan/provinces-of-japan.md#北海道-ほっかいどう)
 
 # 住民
 - ### 都民 (とみん) = [東京都](honshu/kanto/tokyo.md)の住民

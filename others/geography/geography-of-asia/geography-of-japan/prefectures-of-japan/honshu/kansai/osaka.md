@@ -30,5 +30,5 @@
 - ### 通天閣 (つうてんかく)
 
 # 大阪市営地下鉄 (おおさかしえいちかてつ)
-<div align="center"><img src="./image/osaka-metro.png"></div>
+<div align="center"><img src="./image/osaka-metro.png" width="60%"></div>
 

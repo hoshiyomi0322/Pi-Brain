@@ -1,5 +1,5 @@
 # 南西諸島 (なんせいしょとう)
-<div align="center"><img src="./image/nansei-islands.png" width="80%"></div>
+<div align="center"><img src="./image/nansei-islands.png" width="55%"></div>
 
 - ### [鹿児島県](kagoshima.md)
     - #### [薩南諸島 (さつなん しょとう)](kagoshima.md#薩南諸島-さつなん-しょとう)

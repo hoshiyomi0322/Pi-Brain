@@ -1,5 +1,5 @@
 # 沖縄県 (おきなわけん)
-<div align="center"><img src="./image/okinawa.png" width="50%"></div>
+<div align="center"><img src="./image/okinawa.png" width="20%"></div>
 
 - ### 琉球諸島 (りゅうきゅう しょとう)
     - ### 沖縄諸島 (おきなわ しょとう)

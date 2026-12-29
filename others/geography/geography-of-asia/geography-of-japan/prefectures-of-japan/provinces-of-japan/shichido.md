@@ -24,7 +24,7 @@
 - ### 上野国 (こうずけのくに)：[群馬県](../honshu/kanto/gunma.md)
 - ### 下野国 (しもつけのくに)：[栃木県](../honshu/kanto/tochigi.md)
 - ### 奥羽 (おうう)
-    <img src="./image/ou.png" width="30%">
+    <img src="./image/ou.png" width="15%">
 
     - #### 陸奥国 (むつのくに、みちのくに)
         - 岩代国 (いわしろのくに)：[福島県](../honshu/tohoku/fukushima.md)西部、[福島県](../honshu/tohoku/fukushima.md)中部

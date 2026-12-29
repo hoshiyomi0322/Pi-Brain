@@ -14,6 +14,6 @@
 - ### [名古屋](aichi.md#名古屋市-なごやし)を中心とする都市圏
 
 # 富士急行 (ふじきゅうこう)
-<div align="center"><img src="./image/fujikyuko.png" width="60%"></div>
+<div align="center"><img src="./image/fujikyuko.png" width="30%"></div>
 
 - ### [富士急ハイランド](yamanashi.md#富士急ハイランド-ふじきゅう-はいらんど)
