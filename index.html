@@ -85,6 +85,13 @@
                 if (anchor) newHref += '?id=' + piFixId(anchor);
                 a.setAttribute('href', newHref);
             });
+            root.querySelectorAll('a[href^="#/"]').forEach(function (a) {
+                var href = a.getAttribute('href');
+                var m = href.match(/^(#\/[^?]*\?id=)(.+)$/);
+                if (!m) return;
+                var fixed = piFixId(m[2]);
+                if (fixed !== m[2]) a.setAttribute('href', m[1] + fixed);
+            });
         }
         var piLinkTimer = null;
 
