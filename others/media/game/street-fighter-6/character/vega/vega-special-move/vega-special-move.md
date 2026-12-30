@@ -6,9 +6,9 @@
 
 # 剪刀腳 Combo
 - ### 弱剪刀腳 Combo
-    - 弱剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)
+    - 弱剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)/SA3
 - ### 中剪刀腳 Combo
-    - 中剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)
+    - 中剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)/SA3
 - ### 強剪刀腳 Combo
     - 強剪刀腳 + [3F打摔擇](../vega.md#3f打摔擇-2f3f)/SA3
 - ### OD剪刀腳 Combo

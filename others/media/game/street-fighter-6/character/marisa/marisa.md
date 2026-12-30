@@ -18,7 +18,7 @@
 - [必殺技, 特殊技 Combo](marisa-special-move.md)
 
 # 溜めSA1 Combo
-- 溜めSA1 + [強Phalanx OKI](#強phalanx-oki-31f36f)
+- 溜めSA1 + [35F OKI](#35f-oki-35f36f)
 
 # Heavy Attack Combo
 - ### [5HP Combo](./marisa-heavy-attack-combo/marisa-5hp-combo.md)
@@ -38,10 +38,12 @@
 
 # Light Attack Combo
 - ### 2LP Combo
+    - 2LP + [Light Cancel Combo](#light-cancel-combo)
 
 # Jump Attack Combo
 
 # Counter Combo
+- 5HP(Counter) + [2LP Combo](#2lp-combo)
 
 # PC Combo
 - ### Light Attack PC Combo
@@ -111,7 +113,7 @@
         - 前投げ + [溜め5HP 重ね](#溜め5hp-重ね-23f)
 - ### 後ろ投げ
     - #### C-Switch 後ろ投げ
-        - 後ろ投げ + [DR溜め5HP OKI](#dr溜め5hp-oki-31f33f)
+        - 後ろ投げ + [DR 溜め5HP OKI](#dr-溜め5hp-oki-31f33f)
 
 # [OKI](../../street-fighter-6.md#oki)
 - ### 3F打摔擇 (2F/3F)
@@ -144,22 +146,28 @@
 - ### DI OKI (25F/26F)
     - DI
     - [溜め6HK OKI](#溜め6hk-oki-24f27f)
-- ### DR溜め5HP OKI (31F~33F)
+- ### DR 溜め5HP OKI (31F~33F)
     - [DR 溜め5HP Combo](./marisa-heavy-attack-combo/marisa-5hp-combo.md#dr-溜め5hp-combo)
     - [強Phalanx OKI](#強phalanx-oki-31f36f)
+- ### DR 溜め6HK OKI (35F~38F)
+    - [DR 溜め6HK Combo](./marisa-heavy-attack-combo/marisa-6hk-combo.md#dr-溜め6hk-combo)
 - ### Phalanx OKI
     - ### 弱Phalanx OKI (22F~27F)
         - [弱Phalanx Combo](marisa-special-move.md#弱phalanx-combo)
     - ### 中Phalanx OKI (28F~31F)
-        - 中Phalanx + [42F OKI](marisa.md#42f-oki)
+        - 中Phalanx + [42F OKI](#42f-oki)
         - [中Phalanx Combo](marisa-special-move.md#中phalanx-combo)
-        - ガード(中Phalanx) + [2LP Combo](marisa.md#2lp-combo)
+        - ガード(中Phalanx) + [2LP Combo](#2lp-combo)
         - 對手 Parry：消費(弱Phalanx) + [投げ](#投げ)/Scutum-コマ投げ/OD Scutum-コマ投げ
     - ### 強Phalanx OKI (31F~36F)
         - 強Phalanx + 安全飛び
         - ガード(強Phalanx) + [5MP Combo](#5mp-combo)
         - 對手 Parry：消費(弱Phalanx) + [投げ](#投げ)/Scutum-コマ投げ/OD Scutum-コマ投げ
+- ### 35F OKI (35F/36F)
+    - [DR 溜め6HK OKI](#dr-溜め6hk-oki-35f38f)
+    - [強Phalanx OKI](#強phalanx-oki-31f36f)
 - ### 37F OKI (37F/38F)
+    - [DR 溜め6HK OKI](#dr-溜め6hk-oki-35f38f)
     - delay + [強Phalanx OKI](#強phalanx-oki-31f36f)
     - 對手 Parry：消費(強Phalanx) + [投げ](#投げ)/Scutum-コマ投げ/OD Scutum-コマ投げ
 - ### 42F OKI
@@ -189,13 +197,13 @@
         - 消費(強Quadriga) + [3F打摔擇](#3f打摔擇-2f3f)
 - ### 57F OKI
     - 消費(9 + JLK) + [コマ投げ OKI](#コマ投げ-oki-9f13f)
-    - 消費(前ステ) + [強Phalanx OKI](#強phalanx-oki-31f36f)
+    - 消費(前ステ) + [35F OKI](#35f-oki-35f36f)
     - 消費(強Phalanx) + [5F打摔擇](#5f打摔擇-4f5f)
     - 消費(2LP) + [42F OKI](#42f-oki)
     - その場受け身/Corner：消費(弱Phalanx/Parry) + [コマ投げ OKI](#コマ投げ-oki-9f13f)
 - ### 58F OKI
     - 消費(9 + JLK) + [コマ投げ OKI](#コマ投げ-oki-9f13f)
-    - 消費(前ステ) + [強Phalanx OKI](#強phalanx-oki-31f36f)
+    - 消費(前ステ) + [35F OKI](#35f-oki-35f36f)
     - 消費(強Phalanx) + [5MP OKI](#5mp-oki-6f8f)
     - その場受け身/Corner
         - 消費(弱Phalanx/Parry) + [5MK 重ね](#5mk-重ね-13f)

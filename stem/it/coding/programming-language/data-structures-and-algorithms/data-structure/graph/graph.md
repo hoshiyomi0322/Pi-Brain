@@ -9,13 +9,15 @@
 - ### [Regular Graph](#regular-graph-1)
     - ### Complete Graph
 - ### Weighted Graph：edges have edge weight
+- ### Multigraph
+- ### Pseudograph
 - ### [Bipartite Graph](./bipartite-graph/bipartite-graph.md)
 - ### [Network Flow](./network-flow/network-flow.md)
 
 # Regular Graph
-- ### Regular Graph(undirected)：every vertex has the same degree
+- ### Regular Graph (undirected)：every vertex has the same degree
 
-- ### Regular Graph(directed)：every vertex has the same indegree and outdegree
+- ### Regular Graph (directed)：every vertex has the same indegree and outdegree
 - ### K-Regular Graph：(degree=k)的Regular Graph
 - ### Complete Graph：每一對vertices都由一個edge相連
 
@@ -56,5 +58,13 @@
 - ### [Graph Coloring Problem](./graph-problems/graph-coloring-problem.md)
 - ### [Travelling Salesman Problem (TSP)](/stem/it/computer-science/theory-of-computation/computational-problem/combinatorial-problem/combinatorial-optimization-problem.md#travelling-salesman-problem-tsp)
 
-# Connectivity
+# Graph Isomorphism
+
+# Graph Connectivity
+- ### Connected Graph
+- ### Articulation Point (Cut Vertex)
+- ### Bridge (Articulation Edge)
 - ### Menger's Theorem
+
+# Handshaking Lemma
+

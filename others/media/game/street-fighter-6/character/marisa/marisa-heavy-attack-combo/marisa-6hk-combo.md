@@ -17,6 +17,10 @@
 # DR 6HK Combo
 - (DR + 6HK) + [4HP Combo](marisa-4hp-combo.md#4hp-combo)
 
+# DR 溜め6HK Combo
+- (DR + 溜め6HK) + [6HK Combo](#6hk-combo)
+- ガード(DR + 溜め6HK) + [4HP Combo](marisa-4hp-combo.md#4hp-combo)
+
 # DR 6HK Air Combo
 - ### General DR 6HK Air Combo
     - (DR + 6HK*2) + SA2
