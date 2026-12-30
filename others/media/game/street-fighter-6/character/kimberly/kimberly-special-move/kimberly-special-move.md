@@ -38,7 +38,8 @@
 - ### Sprint-コマ投げ Combo
     - Sprint-コマ投げ + [DR 4HK OKI](../kimberly.md#dr-4hk-oki-30f31f)
     - #### OD Sprint-コマ投げ Combo
-        - OD Sprint-コマ投げ + [6HK Air Combo](../kimberly.md#6hk-air-combo)/SA1/SA2/SA3
+        - OD Sprint-コマ投げ + [6HK Air Combo](../kimberly.md#6hk-air-combo)/SA1/SA2/(弱一文字 + SA3)
+        - Corner：OD Sprint-コマ投げ + [OD旋風腳 Combo](#od旋風腳-combo)
 - ### Sprint-対空 Combo
     - ガード(Sprint-対空) + [3F打摔擇](../kimberly.md#3f打摔擇-2f3f)
 - ### Sprint-下段 Combo

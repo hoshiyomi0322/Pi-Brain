@@ -52,6 +52,10 @@
 <body>
     <div id="app">Loading...</div>
     <script>
+        function piFixId(id) {
+            if (!id) return id;
+            return /^\d/.test(id) ? '_' + id : id;
+        }
         function piFixMdLinks(root, currentFile) {
             if (!root || !currentFile) return;
             var folder = currentFile.indexOf('/') === -1
@@ -61,7 +65,7 @@
             root.querySelectorAll('a[href^="#"]').forEach(function (a) {
                 var href = a.getAttribute('href');
                 if (!href || href.length < 2 || href.charAt(1) === '/') return;
-                a.setAttribute('href', '#/' + currentRoute + '?id=' + href.slice(1));
+                a.setAttribute('href', '#/' + currentRoute + '?id=' + piFixId(href.slice(1)));
             });
             root.querySelectorAll('a[href*=".md"]').forEach(function (a) {
                 var href = a.getAttribute('href');
@@ -78,7 +82,7 @@
                     else if (segment !== '.' && segment !== '') resolved.push(segment);
                 });
                 var newHref = '#/' + resolved.join('/').replace(/\.md$/, '');
-                if (anchor) newHref += '?id=' + anchor;
+                if (anchor) newHref += '?id=' + piFixId(anchor);
                 a.setAttribute('href', newHref);
             });
         }
@@ -840,7 +844,7 @@
                                         window.location.hash =
                                             '#/' + linkFile.replace(/\.md$/i, '') +
                                             (this.dataset.linkAnchor
-                                                ? '?id=' + encodeURIComponent(this.dataset.linkAnchor)
+                                                ? '?id=' + encodeURIComponent(piFixId(this.dataset.linkAnchor))
                                                 : '');
                                         return;
                                     }
@@ -858,10 +862,9 @@
                                     const displayTitle =
                                         headingSearch.cleanHeadingText(title);
 
-                                    const headingId =
-                                        headingSearch.createHeadingId(
-                                            displayTitle
-                                        );
+                                    const headingId = piFixId(
+                                        headingSearch.createHeadingId(displayTitle)
+                                    );
 
                                     window.location.hash =
                                         '#/' +
