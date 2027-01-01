@@ -18,11 +18,6 @@
 - ### Retrieve
 - ### Process
 
-# Modes of Data Transfer
-- ### Direct Memory Access (DMA)
-- ### Programmed Input/Output (PIO)
-- ### Interrupt-Driven Input/Output (Interrupt-Driven I/O)
-
 # [System Clock](./system-clock/system-clock.md)
 - ### [CPU Clock](./system-clock/system-clock.md#cpu-clock)
 - ### [Memory Clock](./system-clock/system-clock.md#memory-clock)
