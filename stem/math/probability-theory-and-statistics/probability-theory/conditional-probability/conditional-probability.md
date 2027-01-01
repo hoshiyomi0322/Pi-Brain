@@ -1,6 +1,6 @@
 # Conditional Probability
 - ### Conditional Probability：$P\left(A|B\right)=\frac{P\left(A\cap B\right)}{P\left(B\right)}$
-    - $P\left(A|B\right)$ ＝ the probability of $A$ under the condition $B$
+    - $P\left(A|B\right)$ = the probability of $A$ under the condition $B$
 - ### Bayes' Theorem
     - $P\left(A|B\right)=\frac{P\left(A\cap B\right)}{P\left(B\right)}=\frac{P\left(B|A\right)P\left(A\right)}{P\left(B\right)}$
 

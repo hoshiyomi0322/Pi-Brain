@@ -10,8 +10,9 @@
 # [Computer Organization and Architecture](./computer-organization-and-architecture/computer-organization-and-architecture.md)
 - ### [Computer Architecture](./computer-hardware/computer-hardware.md#computer-architecture)
 - ### [Instruction Set Architecture (ISA)](./computer-organization-and-architecture/isa/isa.md)
-- ### [System Clock](./computer-organization-and-architecture/system-clock.md)
+- ### [System Clock](./computer-organization-and-architecture/system-clock/system-clock.md)
 - ### [Virtualization](./computer-organization-and-architecture/virtualization/virtualization.md)
+- ### [Power Management](./computer-organization-and-architecture/power-management/power-management.md)
 
 # [Computer Hardware](./computer-hardware/computer-hardware.md)
 - ### [Datapath](./computer-hardware/datapath/datapath.md)

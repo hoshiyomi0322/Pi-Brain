@@ -34,3 +34,15 @@
     - #### [Magnetic Storage](./non-volatile-memory/magnetic-storage.md)
     - #### [Disk Storage](./non-volatile-memory/non-volatile-memory.md#disk-storage)
     - #### [3D XPoint](./non-volatile-memory/non-volatile-memory.md#3d-xpoint)
+
+# Memory Bandwidth
+- ### Data Rate
+    <img src="./image/data-rate.png" width="40%">
+
+    - Single Data Rate (SDR)
+    - Double Data Rate (DDR)
+    - Quad Data Rate (QDR)
+- ### Multi-Channel Memory Architecture
+    - Dual-Channel
+    - Triple-Channel
+    - Quad-Channel

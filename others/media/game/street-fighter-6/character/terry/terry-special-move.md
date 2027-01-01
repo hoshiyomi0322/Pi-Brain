@@ -39,6 +39,7 @@
     - 中Power-charge + [42F OKI](terry.md#42f-oki)
 - ### 強Power-charge Combo
     - 強Power-charge + delay(cancel) + 強Crack-shoot + [弱Quick-burn Air Combo](#弱quick-burn-air-combo)/[強昇竜 Combo](#強昇竜-combo)/SA1
+    - 強Power-charge + delay(cancel) + 消費(中Crack-shoot) + [DI OKI](terry.md#di-oki-25f26f)
 - ### OD Power-charge Combo
 
 # Crack-shoot Combo

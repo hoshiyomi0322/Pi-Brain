@@ -112,9 +112,9 @@
         - 5HP(PC) + [DR 2MP Combo](#dr-2mp-combo)
     - ### 2HP PC Combo
         - 2HP(PC) + delay(cancel) + [強埋炸彈 Combo](./vega-special-move/vega-214p.md#強埋炸彈-combo)/[中Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#中psycho-crusher-air-combo)/[OD剪刀腳 Air Combo](./vega-special-move/vega-special-move.md#od剪刀腳-air-combo)/[DR 5MP Air Combo](#dr-5mp-air-combo)
-        - 2HP(PC) + [5HP Air Combo](#5hp-air-combo)
+        - 2HP(PC) + (JMP + delay + JMP) + [5HP Air Combo](#5hp-air-combo)/[弱Psycho-crusher Air Combo](./vega-special-move/vega-psycho-crusher.md#弱psycho-crusher-air-combo)
         - Corner
-            - 2HP(PC) + [Corner 6HP Air Combo](#corner-6hp-air-combo)
+            - 2HP(PC) + (9 + [JMP Air Combo](#jmp-air-combo))
             - 帶炸彈
                 - 2HP(PC) + 強Psycho-crusher + [5HP Air Combo](#5hp-air-combo)/[Corner 6HP Air Combo](#corner-6hp-air-combo)
                 - 2HP(PC) + (OD Shadowrise-惡魔倒轉 + [5HP Air Combo](#5hp-air-combo))

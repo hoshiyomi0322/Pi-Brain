@@ -44,6 +44,8 @@
 # Convergence Tests
 - ### [Convergence Tests](./algebra/calculus/limit/convergence-tests.md)
 
+# Ramanujan Summation
+
 # Total Amount
 - ### Total Amount($A$)
     - $P=\text{principal}$

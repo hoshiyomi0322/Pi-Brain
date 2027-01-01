@@ -19,6 +19,7 @@
 
 # Medium Attack Combo
 - ### 5MP Combo
+- ### 2MP Combo
 - ### DR 5MP Combo
     - DR + (5MP + 5HK + 5HK) + [DI OKI](#di-oki-25f26f)
 - ### 5MP Air Combo
@@ -27,6 +28,8 @@
 - ### DR 5MP Air Combo
     - DR + [5MP Air Combo](#5mp-air-combo)
     - (DR + 5MP + 5MK + 6MK) + [強Burning-knuckle OKI](#強burning-knuckle-oki-34f)
+- ### 5MK Combo
+    - 5MK + (5LK + 弱Power-charge + 2LP + [Light Cancel Combo](#light-cancel-combo))
 - ### 2MK Combo
     - Corner：(2MK + 2HK) + SA1*2
 
@@ -81,6 +84,12 @@
 - ### 5F打摔擇 (4F/5F)
     - [投げ](#投げ)
     - [5MP Combo](#5mp-combo)
+- ### 5MK OKI (6F~8F)
+    - [5HP OKI](#5hp-oki-6f11f)
+    - [5MK Combo](#5mk-combo)
+- ### 5MK 重ね (9F~10F)
+    - [5HP OKI](#5hp-oki-6f11f)
+    - 5MK + [2MP Combo](#2mp-combo)
 - ### 5HP OKI (6F~11F)
     - [5HP Combo](#5hp-combo)
     - delay + [投げ](#投げ)
@@ -88,10 +97,10 @@
     - 6HP + [2LP Combo](#2lp-combo)
 - ### 42F OKI
     - 安全飛び
-    - (前ステ + 前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
+    - 消費(前ステ + 前ステ) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### DI OKI (25F~26F)
     - DI
-    - 前ステ + [5HP OKI](#5hp-oki-6f11f)
+    - 前ステ + [5MK OKI](#5mk-oki-6f8f)
 - ### 強弾 OKI
     - ### 28F 強弾 OKI (27F~29F)
         - [強弾 Combo](terry-special-move.md#強弾-combo)
@@ -99,7 +108,7 @@
         - Corner：消費(2MP) + [5F打摔擇](#5f打摔擇-4f5f)
     - ### 30F 強弾 OKI
         - [強弾 Combo](terry-special-move.md#強弾-combo)
-        - 前ステ + [5HP OKI](#5hp-oki-6f11f)
+        - 前ステ + [5MK 重ね](#5mk-重ね-9f10f)
         - [DR 6HP Combo](#dr-6hp-combo)
         - Corner：消費(5MP) + [5F打摔擇](#5f打摔擇-4f5f)
 - ### 弱Crack-shoot OKI (18F)

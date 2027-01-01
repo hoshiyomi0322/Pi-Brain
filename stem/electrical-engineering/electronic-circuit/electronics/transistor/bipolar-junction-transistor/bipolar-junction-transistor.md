@@ -5,3 +5,6 @@
 |**Emitter**|發射電洞|發射電子|
 
 # Bipolar Junction Transistor (BJT)
+
+
+# Voltage Divider Bias

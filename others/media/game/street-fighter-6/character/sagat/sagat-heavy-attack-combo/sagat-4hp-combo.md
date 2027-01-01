@@ -8,6 +8,7 @@
 
 # DR 4HP Combo
 - (DR + 4HP) + (中迅雷強派生 + [6HK Highest-Air Combo](sagat-6hk-combo.md#6hk-highest-air-combo))
+- (DR + 4HP) + (中迅雷強派生 + 強Tiger-knee + [43F OKI](../sagat.md#43f-oki))
 - (DR + 4HP) + (CDR + [DR 5HK Highest-Air Combo](sagat-5hk-combo.md#dr-5hk-highest-air-combo))
 - その場受け身/Corner：(DR + 4HP) + 中迅雷弱派生 + [6MP 重ね](#6mp-重ね-22f23f)
 - Corner

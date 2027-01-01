@@ -1,16 +1,16 @@
 - ### Elementary Charge：$e=1.602176\times{10}^{-19}(C)$
 - ### Electric Charge：$Q=It=CV$
-    - ### [Unit](/stem/unit.md)：$C$ (Coulomb)
-    - ### $t$＝time($s$)
+    - [Unit](/stem/unit.md)：$C$ (Coulomb)
+    - $t$ = time($s$)
 - ### Electric Current：$I=\frac{Q}{t}=\frac{V}{R}$
-    - ### [Unit](/stem/unit.md)：$A$ (Ampere)
+    - [Unit](/stem/unit.md)：$A$ (Ampere)
 - ### Voltage：$V=IR=\frac{Q}{C}$
-    - ### [Unit](/stem/unit.md)：$V$ (Volt)
+    - [Unit](/stem/unit.md)：$V$ (Volt)
 - ### Electrical Energy：$E=QV=ItV$
-    - ### [Unit](/stem/unit.md)：$J$ (Joule)
-    - ### $E\left(t\right)=\int_{t_0}^{t}{I\left(t\right)\cdot V\left(t\right)\,dx}$
+    - [Unit](/stem/unit.md)：$J$ (Joule)
+    - $E\left(t\right)=\int_{t_0}^{t}{I\left(t\right)\cdot V\left(t\right)\,dx}$
 - ### Electric Power：$P=\frac{E}{t}=\frac{QV}{t}=IV$
-    - ### [Unit](/stem/unit.md)：$W$ (Watt)
+    - [Unit](/stem/unit.md)：$W$ (Watt)
 
 # Electric Current and Electron Flow
 - ### Electric Current (Current)：正電荷的移動方向
@@ -44,7 +44,7 @@
 # Electric Battery
 - ### Electromotive Force(EMF)：$\varepsilon=\frac{E}{Q}=IR$
     - #### [Unit](/stem/unit.md)：$V$ (Volt)
-    - #### $R$＝總電阻
+    - #### $R$ = 總電阻
 - ### 內電阻(電池內部的電阻)：$r$
 - ### 端電壓：$V=\varepsilon-Ir=I\left(R-r\right)$
     - #### $R-r=電池外部的電阻$

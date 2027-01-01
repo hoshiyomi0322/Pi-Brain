@@ -674,7 +674,10 @@
                     
                         const norm = function (s) { return String(s).toLowerCase().replace(/\s+/g, ' ').trim(); };
                         const docTitles = new Set();
-                        docs.forEach(function (d) {
+                        const docList = Array.from(docs.values()).filter(function (d) {
+                            return d.file.toLowerCase() !== 'index.md';
+                        });
+                        docList.forEach(function (d) {
                             docTitles.add(norm(d.displayTitle));
                             d.altTitles.forEach(function (t) { docTitles.add(norm(t)); });
                         });
@@ -689,7 +692,7 @@
                             return h.linkFile || !linkedTitles.has(norm(h.displayTitle));
                         });
                         
-                        this.index = Array.from(docs.values()).concat(kept);
+                        this.index = docList.concat(kept);
                     } catch (error) {
                         console.warn('Pi-Brain heading search: unable to load index', error);
                     }

@@ -44,12 +44,13 @@
 # Linear Component
 - ## Resistor (R) {#resistor}
     - ### Resistor Color Code
-        <img src="./image/resistor-color-code.png" width="40%">
+        <img src="./image/resistor-color-code.png" width="30%">
 
         - 3 Band Resistor：$\text{Digit}\times 2,~\text{Multiplier}$
         - 4 Band Resistor：$\text{Digit}\times 2,~\text{Multiplier},~\text{Tolerance}$
         - 5 Band Resistor：$\text{Digit}\times 3,~\text{Multiplier},~\text{Tolerance}$
-        - 6 Band Resistor：$\text{Digit}\times 3,~\text{Multiplier},~\text{Tolerance},~\text{Temperature Coefficient}$
+        - 6 Band Resistor：$\text{Digit}\times 3,~\text{Multiplier},~\text{Tolerance},~\href{#tcr}{\text{Temperature Coefficient of Resistance}}$
+    - ### Temperature Coefficient of Resistance (TCR) {#tcr}
     - ### Ohm's Law：$V=IR$
     - ### 電阻器電位能：$E=QV=ItV=I^2Rt=\frac{V^2}{R}t$
 - ## Capacitor (C)：$Q=CV$ {#capacitor}

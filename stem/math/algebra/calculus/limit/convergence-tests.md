@@ -6,7 +6,7 @@
     - $B=\sum\limits_{n=1}^{\infty}{b_n},~\int_{a}^{b}{g\left(x\right)\, dx}$
 
 # Convergent, Divergent
-- ### $Convergent+Divergent＝Divergent$
+- ### $\text{Convergent} + \text{Divergent} = \text{Divergent}$
 
 # Absolute Convergence, Conditional Convergence
 - ### Absolute Value

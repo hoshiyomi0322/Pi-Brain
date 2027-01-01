@@ -127,6 +127,7 @@ const hidden = new Set(
 );
 
 const index = files.flatMap((f) => {
+  if (f.toLowerCase() === 'readme.md') return [];
   const rule = characterRule(f);
   if (rule === 'hidden') return [];
   const entries = [{ file: f, title: '', level: 0 }];

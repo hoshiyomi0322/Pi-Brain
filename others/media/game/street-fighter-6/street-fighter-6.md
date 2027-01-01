@@ -164,6 +164,7 @@
 - ### Throw Escape (投げ抜け, グラップ)
 - ### Command Throw (コマ投げ)
 - ### Shimmy (シミー)：後退騙對手解摔，以此攻擊對手的解摔硬直
+    - #### 投げスカ (投げシケ)
 
 # Knocked Down (Down, ダウン, 倒地)
 - ### Hard Knockdown (ハードダウン)

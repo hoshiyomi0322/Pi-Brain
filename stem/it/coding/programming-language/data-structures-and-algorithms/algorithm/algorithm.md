@@ -5,9 +5,12 @@
 - ### Definiteness：each step must be clear, precise, and unambiguous
 - ### Effectiveness：each step must be sufficiently simple, basic, and feasible
 
-# [Complexity](./complexity/complexity.md)
+# [Algorithm Analysis](./algorithm-analysis/algorithm-analysis.md)
+- ### [Time Complexity](./algorithm-analysis/algorithm-analysis.md#time-complexity)
+- ### [Space Complexity](./algorithm-analysis/algorithm-analysis.md#space-complexity)
 - ### [Computational Complexity Theory](/stem/it/computer-science/theory-of-computation/computational-complexity-theory/computational-complexity-theory.md)
-- ### [Solving Recurrence Relations](./complexity/solving-recurrence-relations.md)
+- ### [Solving Recurrence Relations](./algorithm-analysis//solving-recurrence-relations.md)
+- ### [Amortized Analysis](./algorithm-analysis/algorithm-analysis.md#amortized-analysis)
 
 # Algorithm Design Techniques
 - ### [Recursion](./algorithm-design-techniques/recursion.md)

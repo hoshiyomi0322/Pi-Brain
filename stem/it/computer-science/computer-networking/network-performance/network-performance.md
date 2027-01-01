@@ -1,11 +1,11 @@
 # Network Performance Measures
 - ### [Data Transfer Rate](data-transfer-rate.md)
-    - ### [Bandwidth](data-transfer-rate.md#bandwidth-1)
-    - ### [Throughput](data-transfer-rate.md#throughput-1)
+    - #### [Bandwidth](data-transfer-rate.md#bandwidth-1)
+    - #### [Throughput](data-transfer-rate.md#throughput-1)
 - ### [Latency](#latency-1)
-    - ### [Delay](#delay-2)
+    - #### [Delay](#delay-2)
 - ### Jitter：Variation in [Latency](#latency-1)
-    - ### [Unit](/stem/unit.md)：s (second), ms (millisecond)
+    - [Unit](/stem/unit.md)：s (second), ms (millisecond)
 - ### [Traffic Intensity](#traffic-intensity-1)
 - ### Quality of Service (QoS)
 
